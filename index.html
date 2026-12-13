@@ -3,163 +3,60 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PS3 Revival & Trophy Hub — XMB Edition</title>
+  <title>PS3 Revival &amp; Trophy Hub</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./assets/css/xmb.css" />
 </head>
 <body>
-
-  <!-- Animated PS3 Fat XMB Wave Background -->
   <canvas id="xmb-canvas"></canvas>
-  <div class="vignette-overlay"></div>
+  <div class="bg-scrim"></div>
 
-  <!-- Top Status Bar -->
-  <header class="xmb-topbar">
-    <div class="brand-pill">
-      <span class="ps3-logo-mark">PS3</span>
+  <header class="xmb-header">
+    <div class="brand">
+      <span class="ps3-badge">PS3</span>
       <div>
-        <div class="brand-title">Revival &amp; Trophy Hub</div>
-        <div class="brand-subtitle" id="dbSyncLabel">Connecting to database...</div>
+        <div class="brand-name">Revival &amp; Trophy Hub</div>
+        <div class="brand-meta" id="dbMeta">Loading titles...</div>
       </div>
     </div>
 
-    <div class="topbar-right">
-      <div class="search-box">
+    <div class="header-controls">
+      <div class="search-wrap">
         <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"></circle>
           <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
         </svg>
-        <input type="text" id="xmbSearchInput" placeholder="Search game, title ID, project..." />
+        <input type="text" id="searchInput" placeholder="Search game or ID..." />
       </div>
-
-      <button class="icon-btn" id="themeSwitchBtn">Theme: PS3 Midnight</button>
-      <button class="icon-btn" id="soundToggleBtn">SFX: ON</button>
-      <button class="icon-btn" id="openDnsGuideBtn">DNS Setup</button>
-      <button class="icon-btn" id="openSubmitBtn">+ Add Game</button>
-
-      <div class="ps3-clock-box">
+      <button class="ghost-btn" id="paletteBtn">Wave: Midnight</button>
+      <div class="clock-pill">
         <span class="clock-dot"></span>
-        <span id="ps3Clock">12/13 08:00</span>
+        <span id="clockText">12/13 08:20</span>
       </div>
     </div>
   </header>
 
-  <!-- Main XrossMediaBar Interface -->
-  <main class="xmb-stage">
-    <section class="xmb-nav-area" aria-label="XMB Navigation">
-      <div class="xmb-categories-wrapper">
-        <div class="xmb-categories-track" id="xmbCategoriesTrack"></div>
-      </div>
-
-      <div class="xmb-items-viewport" id="xmbItemsViewport">
-        <div class="xmb-items-track" id="xmbItemsTrack"></div>
+  <main class="xmb-layout">
+    <section class="xmb-sidebar" aria-label="XMB Menu">
+      <div class="cat-strip" id="catStrip"></div>
+      <div class="game-list-mask" id="gameListMask">
+        <div class="game-list-track" id="gameListTrack"></div>
       </div>
     </section>
 
-    <aside class="xmb-inspector" id="inspectorContainer" aria-label="Selected Game Details"></aside>
+    <aside class="inspector-pane" id="inspectorPane" aria-label="Game Details"></aside>
   </main>
 
-  <!-- Controller Navigation Legend -->
-  <footer class="xmb-footer-legend">
-    <div class="legend-keys">
-      <span><span class="key-cap">←</span><span class="key-cap">→</span> Category</span>
-      <span><span class="key-cap">↑</span><span class="key-cap">↓</span> Select Title</span>
-      <span><span class="key-cap">Enter</span> Copy Primary DNS</span>
+  <footer class="xmb-footer">
+    <div class="hints">
+      <span><span class="kbd">←</span><span class="kbd">→</span> Category</span>
+      <span><span class="kbd">↑</span><span class="kbd">↓</span> Game</span>
+      <span><span class="kbd">Enter</span> Copy DNS</span>
     </div>
-    <div>Community Preservation Directory for PlayStation 3</div>
+    <div>PS3 Revival &amp; Trophy Directory</div>
   </footer>
-
-  <!-- DNS Setup Modal -->
-  <div class="modal-overlay" id="dnsGuideModal">
-    <div class="modal-window">
-      <div class="modal-top">
-        <h3>How to Connect to PS3 Revival Servers</h3>
-        <button class="modal-close" data-close-modal="dnsGuideModal">&times;</button>
-      </div>
-      <div class="step-card">
-        <strong>1. Open Network Settings on your PS3</strong>
-        On the XMB home menu, go to <em>Settings → Network Settings → Internet Connection Settings</em> and choose <em>Custom</em>.
-      </div>
-      <div class="step-card">
-        <strong>2. Configure DNS Manually</strong>
-        Keep IP Address, DHCP, MTU, and Proxy Server on default (Automatic / Do Not Use). Under <strong>DNS Setting</strong>, choose <em>Manual</em> and enter the Primary and Secondary DNS shown for your game.
-      </div>
-      <div class="step-card">
-        <strong>3. Test Connection &amp; Launch</strong>
-        Save settings and run <em>Test Connection</em>. Sign in to PSN and launch your game. Titles marked <em>CFW / HEN Required</em> need a patched EBOOT or plugin — follow the game's Setup Guide link.
-      </div>
-    </div>
-  </div>
-
-  <!-- Submit Game JSON Generator Modal -->
-  <div class="modal-overlay" id="submitGameModal">
-    <div class="modal-window">
-      <div class="modal-top">
-        <h3>Generate Entry for data/games.json</h3>
-        <button class="modal-close" data-close-modal="submitGameModal">&times;</button>
-      </div>
-      <form id="submitGameForm" class="form-grid">
-        <div class="field">
-          <label>Game Title *</label>
-          <input type="text" id="gTitle" placeholder="e.g. Resistance 2" required />
-        </div>
-        <div class="field">
-          <label>Disc Title IDs (comma-separated)</label>
-          <input type="text" id="gSerials" placeholder="BCES00226, BCUS98120" />
-        </div>
-        <div class="field">
-          <label>Revival Project *</label>
-          <input type="text" id="gProject" placeholder="PSONE / PS Rewired / Beacon" required />
-        </div>
-        <div class="field">
-          <label>Firmware Requirement</label>
-          <select id="gCfw">
-            <option value="false">Stock OFW Compatible</option>
-            <option value="true">CFW / HEN Required</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Primary DNS *</label>
-          <input type="text" id="gDns1" placeholder="185.194.142.4" required />
-        </div>
-        <div class="field">
-          <label>Secondary DNS</label>
-          <input type="text" id="gDns2" value="1.1.1.1" />
-        </div>
-        <div class="field">
-          <label>Trophy Status</label>
-          <select id="gTrophies">
-            <option value="full">Platinum Obtainable</option>
-            <option value="partial">Partial Trophies</option>
-            <option value="none">Trophies Unavailable</option>
-          </select>
-        </div>
-        <div class="field">
-          <label>Setup Guide / Discord URL</label>
-          <input type="url" id="gUrl" placeholder="https://..." />
-        </div>
-        <div class="field full">
-          <label>Trophy &amp; Gameplay Notes</label>
-          <input type="text" id="gNotes" placeholder="Working modes, trophy requirements, matchmaking tips..." />
-        </div>
-        <div class="field full" style="margin-top: 4px;">
-          <button type="submit" class="xmb-btn" style="justify-content: center; padding: 10px;">
-            Preview in XMB &amp; Generate JSON
-          </button>
-        </div>
-      </form>
-
-      <div id="generatedJsonWrap" style="display: none;">
-        <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
-          <span style="font-size:12px; color:var(--text-dim);">Paste this object into <code>data/games.json</code>:</span>
-          <button class="xmb-btn" id="copyGeneratedJsonBtn">Copy JSON</button>
-        </div>
-        <pre class="code-preview" id="generatedJsonBox"></pre>
-      </div>
-    </div>
-  </div>
 
   <script type="module" src="./assets/js/app.js"></script>
 </body>
