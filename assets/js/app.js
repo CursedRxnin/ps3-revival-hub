@@ -11,7 +11,7 @@ const FALLBACK_GAMES = [
     requires_cfw: false,
     online_status: 'online',
     trophies_status: 'full',
-    trophies_notes: 'Supported via PS Rewired on stock OFW; check project guide for current matchmaking and trophy details.',
+    trophies_notes: 'Supported via PS Rewired on stock OFW. Check the project guide for current online status and trophy details.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://psrewired.com/guides/ps3'
   },
@@ -25,7 +25,7 @@ const FALLBACK_GAMES = [
     requires_cfw: false,
     online_status: 'partial',
     trophies_status: 'partial',
-    trophies_notes: 'Supported via PS Rewired on stock OFW; refer to the project guide for supported modes and trophies.',
+    trophies_notes: 'Supported via PS Rewired on stock OFW. See the project guide for active modes and trophy availability.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://psrewired.com/guides/ps3'
   },
@@ -39,7 +39,7 @@ const FALLBACK_GAMES = [
     requires_cfw: false,
     online_status: 'online',
     trophies_status: 'full',
-    trophies_notes: 'Supported via PSONE on stock OFW; check the PSONE guide for setup and server details.',
+    trophies_notes: 'Supported via PSONE on stock OFW. Follow the PSONE guide for network setup and server info.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://www.psone.online/getting-started'
   },
@@ -53,7 +53,7 @@ const FALLBACK_GAMES = [
     requires_cfw: true,
     online_status: 'online',
     trophies_status: 'full',
-    trophies_notes: 'Requires game patch (CFW/HEN); verify online features and trophy requirements on Beacon docs.',
+    trophies_notes: 'Requires a custom game patch on CFW or HEN. Check Beacon documentation for setup and online features.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://www.lbpunion.com/beacon'
   },
@@ -67,96 +67,58 @@ const FALLBACK_GAMES = [
     requires_cfw: false,
     online_status: 'online',
     trophies_status: 'full',
-    trophies_notes: 'Configured via DNS 142.93.245.186 on stock OFW; world tendency and online features available.',
+    trophies_notes: 'Connect via DNS 142.93.245.186 on stock OFW. World tendency controls and online play are available.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://thearchstones.com/serverinfo.html'
   }
 ];
 
-// Subtle Web Audio API PS3 XMB navigation click synthesizer
-class XmbSound {
-  constructor() {
-    this.enabled = true;
-    this.ctx = null;
-  }
-
-  playTick(pitch = 620) {
-    if (!this.enabled) return;
-    try {
-      if (!this.ctx) {
-        this.ctx = new (window.AudioContext || window.webkitAudioContext)();
-      }
-      if (this.ctx.state === 'suspended') {
-        this.ctx.resume();
-      }
-      const osc = this.ctx.createOscillator();
-      const gain = this.ctx.createGain();
-      osc.type = 'sine';
-      osc.frequency.setValueAtTime(pitch, this.ctx.currentTime);
-      osc.frequency.exponentialRampToValueAtTime(pitch * 0.55, this.ctx.currentTime + 0.045);
-
-      gain.gain.setValueAtTime(0.06, this.ctx.currentTime);
-      gain.gain.exponentialRampToValueAtTime(0.001, this.ctx.currentTime + 0.05);
-
-      osc.connect(gain);
-      gain.connect(this.ctx.destination);
-      osc.start();
-      osc.stop(this.ctx.currentTime + 0.055);
-    } catch (_) {
-      // Ignore autoplay restrictions before first interaction
-    }
-  }
-}
-
-const waveEngine = new XmbWaveEngine('xmb-canvas');
-const xmbSound = new XmbSound();
-
-let allGames = [];
-let activeCatIndex = 0;
-let activeItemIndex = 0;
-let searchQuery = '';
-
 const CATEGORIES = [
   {
     id: 'all',
-    label: 'All Games',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg>`,
-    filter: (g) => true
+    label: 'All Titles',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="6" width="20" height="12" rx="4"/><path d="M6 12h4M8 10v4M15 11h.01M18 13h.01"/></svg>`,
+    filter: () => true
   },
   {
     id: 'ofw',
-    label: 'OFW Ready',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`,
+    label: 'Stock OFW',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>`,
     filter: (g) => !g.requires_cfw
   },
   {
     id: 'platinum',
     label: 'Platinum Ready',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`,
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6"/><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18"/><path d="M4 22h16"/><path d="M10 14.66V17c0 .55-.47.98-.97 1.21C7.85 18.75 7 20.24 7 22"/><path d="M14 14.66V17c0 .55.47.98.97 1.21C16.15 18.75 17 20.24 17 22"/><path d="M18 2H6v7a6 6 0 0 0 12 0V2Z"/></svg>`,
     filter: (g) => g.trophies_status === 'full'
   },
   {
     id: 'online',
-    label: 'Online Now',
-    icon: `<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
+    label: 'Online',
+    icon: `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>`,
     filter: (g) => g.online_status === 'online'
   }
 ];
 
+const waveEngine = new XmbWaveEngine('xmb-canvas');
+
+let games = [];
+let catIdx = 0;
+let itemIdx = 0;
+let query = '';
+
 function updateClock() {
   const now = new Date();
-  const datePart = now.toLocaleDateString('en-US', { month: 'numeric', day: 'numeric' });
-  const timePart = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
-  document.getElementById('ps3Clock').textContent = `${datePart}  ${timePart}`;
+  const d = now.toLocaleDateString('en-US', { month: 'numeric', day: 'numeric' });
+  const t = now.toLocaleTimeString('en-US', { hour: '2-digit', minute: '2-digit' });
+  document.getElementById('clockText').textContent = `${d}  ${t}`;
 }
 
-function getFilteredGames() {
-  const cat = CATEGORIES[activeCatIndex];
-  const q = searchQuery.trim().toLowerCase();
-
-  return allGames.filter((g) => {
-    const inCat = cat.filter(g);
-    if (!inCat) return false;
+function getFiltered() {
+  const fn = CATEGORIES[catIdx].filter;
+  const q = query.trim().toLowerCase();
+  return games.filter((g) => {
+    if (!fn(g)) return false;
     if (!q) return true;
     return (
       g.title.toLowerCase().includes(q) ||
@@ -166,11 +128,11 @@ function getFilteredGames() {
   });
 }
 
-function formatCheckedTime(iso) {
-  if (!iso) return 'Unknown';
-  const d = new Date(iso);
-  if (isNaN(d.getTime())) return iso;
-  return d.toLocaleString('en-US', {
+function formatDate(iso) {
+  if (!iso) return '—';
+  const dt = new Date(iso);
+  if (isNaN(dt.getTime())) return iso;
+  return dt.toLocaleString('en-US', {
     month: 'short',
     day: '2-digit',
     year: 'numeric',
@@ -180,183 +142,164 @@ function formatCheckedTime(iso) {
 }
 
 function renderCategories() {
-  const track = document.getElementById('xmbCategoriesTrack');
-  track.innerHTML = CATEGORIES.map((cat, idx) => {
-    const count = allGames.filter(cat.filter).length;
-    const isActive = idx === activeCatIndex;
+  const strip = document.getElementById('catStrip');
+  strip.innerHTML = CATEGORIES.map((c, i) => {
+    const count = games.filter(c.filter).length;
     return `
-      <div class="xmb-cat ${isActive ? 'active' : ''}" data-cat-idx="${idx}">
-        <div class="xmb-cat-icon">${cat.icon}</div>
-        <div class="xmb-cat-label">${cat.label}</div>
-        <div class="xmb-cat-count">${count} titles</div>
+      <div class="cat-tab ${i === catIdx ? 'active' : ''}" data-cat="${i}">
+        <div class="cat-icon">${c.icon}</div>
+        <div class="cat-title">${c.label}</div>
+        <div class="cat-sub">${count} games</div>
       </div>
     `;
   }).join('');
-
-  // Slide horizontal XMB bar smoothly
-  const offset = activeCatIndex * 140;
-  track.style.transform = `translateX(-${offset}px)`;
+  strip.style.transform = `translateX(-${catIdx * 120}px)`;
 }
 
-function renderItems() {
-  const games = getFilteredGames();
-  const track = document.getElementById('xmbItemsTrack');
+function renderList() {
+  const list = getFiltered();
+  const track = document.getElementById('gameListTrack');
 
-  if (games.length === 0) {
+  if (!list.length) {
     track.innerHTML = `
-      <div class="xmb-item active">
-        <div class="xmb-item-disc">PS3</div>
-        <div class="xmb-item-info">
-          <div class="xmb-item-title">No titles match your filter</div>
-          <div class="xmb-item-sub">Try clearing the search query or switching category</div>
+      <div class="game-row active">
+        <div class="row-code">PS3</div>
+        <div class="row-info">
+          <div class="row-name">No matching games</div>
+          <div class="row-meta">Clear search or change category</div>
         </div>
       </div>
     `;
-    renderInspector(null);
+    renderDetail(null);
     return;
   }
 
-  if (activeItemIndex >= games.length) {
-    activeItemIndex = Math.max(0, games.length - 1);
-  }
+  if (itemIdx >= list.length) itemIdx = list.length - 1;
 
-  track.innerHTML = games.map((game, idx) => {
-    const isActive = idx === activeItemIndex;
-    const dotClass =
-      game.online_status === 'online'
+  track.innerHTML = list.map((g, i) => {
+    const dot =
+      g.online_status === 'online'
         ? 'dot-online'
-        : game.online_status === 'partial'
+        : g.online_status === 'partial'
         ? 'dot-partial'
         : 'dot-offline';
-    const discCode = (game.serials && game.serials[0]) ? game.serials[0].slice(0, 4) : 'PS3';
-
+    const code = g.serials && g.serials[0] ? g.serials[0].slice(0, 4) : 'PS3';
     return `
-      <div class="xmb-item ${isActive ? 'active' : ''}" data-item-idx="${idx}">
-        <div class="xmb-item-disc">${discCode}</div>
-        <div class="xmb-item-info">
-          <div class="xmb-item-title">${game.title}</div>
-          <div class="xmb-item-sub">
-            <span class="status-dot-inline ${dotClass}"></span>
-            <span>${game.project}</span>
+      <div class="game-row ${i === itemIdx ? 'active' : ''}" data-item="${i}">
+        <div class="row-code">${code}</div>
+        <div class="row-info">
+          <div class="row-name">${g.title}</div>
+          <div class="row-meta">
+            <span class="dot ${dot}"></span>
+            <span>${g.project}</span>
             <span>•</span>
-            <span>${game.requires_cfw ? 'CFW / HEN' : 'OFW'}</span>
+            <span>${g.requires_cfw ? 'CFW / HEN' : 'OFW'}</span>
           </div>
         </div>
       </div>
     `;
   }).join('');
 
-  // Keep selected item comfortably positioned in viewport
-  const scrollStep = Math.max(0, activeItemIndex - 1) * 78;
-  track.style.transform = `translateY(-${scrollStep}px)`;
+  const offset = Math.max(0, itemIdx - 1) * 66;
+  track.style.transform = `translateY(-${offset}px)`;
 
-  renderInspector(games[activeItemIndex]);
+  renderDetail(list[itemIdx]);
 }
 
-function renderInspector(game) {
-  const container = document.getElementById('inspectorContainer');
-  if (!game) {
-    container.innerHTML = `
-      <div class="inspector-card">
-        <div class="inspector-project">PS3 Revival & Trophy Hub</div>
-        <h2 class="inspector-title">No Game Selected</h2>
-        <p class="notes-box" style="margin-top:14px;">
-          Use Left/Right arrows to switch XMB categories, Up/Down arrows to browse games, or add a new revival server to the database.
-        </p>
-      </div>
-    `;
+function renderDetail(g) {
+  const pane = document.getElementById('inspectorPane');
+  if (!g) {
+    pane.innerHTML = '';
     return;
   }
 
-  const statusLabel =
-    game.online_status === 'online'
+  const statusText =
+    g.online_status === 'online'
       ? 'Online'
-      : game.online_status === 'partial'
+      : g.online_status === 'partial'
       ? 'Partial'
       : 'Offline';
-  const statusPillClass =
-    game.online_status === 'online'
-      ? 'pill-online'
-      : game.online_status === 'partial'
-      ? 'pill-partial'
-      : 'pill-offline';
+  const statusClass =
+    g.online_status === 'online'
+      ? 'tag-online'
+      : g.online_status === 'partial'
+      ? 'tag-partial'
+      : 'tag-offline';
+  const dotClass =
+    g.online_status === 'online'
+      ? 'dot-online'
+      : g.online_status === 'partial'
+      ? 'dot-partial'
+      : 'dot-offline';
 
-  const trophyTag =
-    game.trophies_status === 'full'
-      ? `<span class="feature-tag tag-plat-full">Platinum Obtainable</span>`
-      : game.trophies_status === 'partial'
-      ? `<span class="feature-tag tag-plat-part">Partial Trophies</span>`
-      : `<span class="feature-tag tag-plat-none">Trophies Unavailable</span>`;
+  const trophyBadge =
+    g.trophies_status === 'full'
+      ? `<span class="pill-badge badge-plat">Platinum Obtainable</span>`
+      : g.trophies_status === 'partial'
+      ? `<span class="pill-badge badge-part">Partial Trophies</span>`
+      : `<span class="pill-badge badge-none">No Online Trophies</span>`;
 
-  const isIp = /^\d+\.\d+\.\d+\.\d+$/.test(game.dns_primary);
-  const serialChips = (game.serials || [])
-    .map((s) => `<span class="serial-chip">${s}</span>`)
-    .join('');
+  const isIp = /^\d+\.\d+\.\d+\.\d+$/.test(g.dns_primary);
+  const serials = (g.serials || []).map((s) => `<span class="mono-chip">${s}</span>`).join('');
 
-  container.innerHTML = `
-    <div class="inspector-card">
-      <div class="inspector-header">
+  pane.innerHTML = `
+    <div class="detail-card">
+      <div class="detail-top">
         <div>
-          <div class="inspector-project">${game.project}</div>
-          <h2 class="inspector-title">${game.title}</h2>
+          <div class="detail-project">${g.project}</div>
+          <h1 class="detail-title">${g.title}</h1>
         </div>
-        <span class="status-pill ${statusPillClass}">
-          <span class="status-dot-inline ${
-            game.online_status === 'online'
-              ? 'dot-online'
-              : game.online_status === 'partial'
-              ? 'dot-partial'
-              : 'dot-offline'
-          }"></span>
-          ${statusLabel}
+        <span class="status-tag ${statusClass}">
+          <span class="dot ${dotClass}"></span>
+          ${statusText}
         </span>
       </div>
 
-      <div class="serials-row">${serialChips}</div>
+      <div class="chips-line">${serials}</div>
 
-      <div class="tags-row">
+      <div class="chips-line" style="margin-bottom: 16px;">
         ${
-          game.requires_cfw
-            ? `<span class="feature-tag tag-cfw">CFW / HEN Required</span>`
-            : `<span class="feature-tag tag-ofw">Stock OFW Compatible</span>`
+          g.requires_cfw
+            ? `<span class="pill-badge badge-cfw">CFW / HEN</span>`
+            : `<span class="pill-badge badge-ofw">Stock OFW</span>`
         }
-        ${trophyTag}
+        ${trophyBadge}
       </div>
 
-      <div class="notes-box">${game.trophies_notes || 'No additional notes provided.'}</div>
+      <div class="detail-notes">${g.trophies_notes || ''}</div>
 
-      <div class="dns-panel">
-        <div class="dns-line">
+      <div class="dns-box">
+        <div class="dns-row">
           <div>
-            <div class="dns-meta-label">Primary DNS / Connection Method</div>
-            <div class="dns-ip">${game.dns_primary}</div>
+            <div class="dns-label">Primary DNS</div>
+            <div class="dns-val">${g.dns_primary}</div>
           </div>
           ${
             isIp
-              ? `<button class="xmb-btn" data-copy="${game.dns_primary}">Copy DNS</button>`
-              : `<span style="font-size:12px; color:var(--text-dim);">EBOOT / Patch</span>`
+              ? `<button class="action-btn" data-copy="${g.dns_primary}">Copy</button>`
+              : `<span class="dns-label">Patch</span>`
           }
         </div>
         ${
-          game.dns_secondary && game.dns_secondary !== '—'
+          g.dns_secondary && g.dns_secondary !== '—'
             ? `
-          <div class="dns-line">
+          <div class="dns-row">
             <div>
-              <div class="dns-meta-label">Secondary DNS</div>
-              <div class="dns-ip">${game.dns_secondary}</div>
+              <div class="dns-label">Secondary DNS</div>
+              <div class="dns-val">${g.dns_secondary}</div>
             </div>
-            <button class="xmb-btn" data-copy="${game.dns_secondary}">Copy DNS</button>
+            <button class="action-btn" data-copy="${g.dns_secondary}">Copy</button>
           </div>
         `
             : ''
         }
       </div>
 
-      <div class="inspector-footer">
-        <span>Checked: ${formatCheckedTime(game.last_checked)}</span>
+      <div class="detail-foot">
+        <span>Updated: ${formatDate(g.last_checked)}</span>
         ${
-          game.guide_url
-            ? `<a href="${game.guide_url}" target="_blank" rel="noopener" class="xmb-btn">Setup Guide ↗</a>`
+          g.guide_url
+            ? `<a class="action-btn" href="${g.guide_url}" target="_blank" rel="noopener">Guide ↗</a>`
             : ''
         }
       </div>
@@ -364,212 +307,114 @@ function renderInspector(game) {
   `;
 }
 
-function selectCategory(idx) {
-  if (idx < 0) idx = CATEGORIES.length - 1;
-  if (idx >= CATEGORIES.length) idx = 0;
-  if (idx === activeCatIndex) return;
-  activeCatIndex = idx;
-  activeItemIndex = 0;
-  xmbSound.playTick(740);
+function setCategory(next) {
+  const total = CATEGORIES.length;
+  catIdx = ((next % total) + total) % total;
+  itemIdx = 0;
   renderCategories();
-  renderItems();
+  renderList();
 }
 
-function selectItem(idx) {
-  const games = getFilteredGames();
-  if (games.length === 0) return;
-  if (idx < 0) idx = games.length - 1;
-  if (idx >= games.length) idx = 0;
-  if (idx === activeItemIndex) return;
-  activeItemIndex = idx;
-  xmbSound.playTick(560);
-  renderItems();
+function setItem(next) {
+  const list = getFiltered();
+  if (!list.length) return;
+  itemIdx = ((next % list.length) + list.length) % list.length;
+  renderList();
 }
 
-async function initDatabase() {
-  const statusEl = document.getElementById('dbSyncLabel');
+async function loadGames() {
+  const metaEl = document.getElementById('dbMeta');
   try {
     const res = await fetch(`./data/games.json?t=${Date.now()}`);
-    if (!res.ok) throw new Error(`HTTP ${res.status}`);
+    if (!res.ok) throw new Error('HTTP ' + res.status);
     const data = await res.json();
-    if (!Array.isArray(data) || data.length === 0) throw new Error('Empty JSON');
-    allGames = data;
-    statusEl.textContent = `Live DB (${allGames.length} titles)`;
+    if (!Array.isArray(data) || !data.length) throw new Error('Empty');
+    games = data;
+    metaEl.textContent = `${games.length} titles • XMB Revival Index`;
   } catch (_) {
-    allGames = [...FALLBACK_GAMES];
-    statusEl.textContent = `Fallback DB (${allGames.length} titles)`;
+    games = [...FALLBACK_GAMES];
+    metaEl.textContent = `${games.length} titles • Local Cache`;
   }
   renderCategories();
-  renderItems();
+  renderList();
 }
 
-// Event Listeners
 document.addEventListener('click', (e) => {
-  const catEl = e.target.closest('.xmb-cat');
-  if (catEl) {
-    selectCategory(Number(catEl.dataset.catIdx));
+  const cat = e.target.closest('.cat-tab');
+  if (cat) {
+    setCategory(Number(cat.dataset.cat));
     return;
   }
 
-  const itemEl = e.target.closest('.xmb-item');
-  if (itemEl && itemEl.dataset.itemIdx !== undefined) {
-    selectItem(Number(itemEl.dataset.itemIdx));
+  const row = e.target.closest('.game-row');
+  if (row && row.dataset.item !== undefined) {
+    setItem(Number(row.dataset.item));
     return;
   }
 
   const copyBtn = e.target.closest('[data-copy]');
   if (copyBtn) {
-    const val = copyBtn.dataset.copy;
-    navigator.clipboard.writeText(val).then(() => {
-      xmbSound.playTick(880);
-      const prev = copyBtn.textContent;
-      copyBtn.textContent = 'Copied!';
+    navigator.clipboard.writeText(copyBtn.dataset.copy).then(() => {
+      const old = copyBtn.textContent;
+      copyBtn.textContent = 'Copied';
       copyBtn.classList.add('copied');
       setTimeout(() => {
-        copyBtn.textContent = prev;
+        copyBtn.textContent = old;
         copyBtn.classList.remove('copied');
-      }, 1400);
+      }, 1200);
     });
-    return;
-  }
-
-  if (e.target.dataset.closeModal) {
-    document.getElementById(e.target.dataset.closeModal).classList.remove('open');
-  }
-  if (e.target.classList.contains('modal-overlay')) {
-    e.target.classList.remove('open');
   }
 });
 
-// Mouse wheel scrolling on XMB list
-document.getElementById('xmbItemsViewport').addEventListener(
+document.getElementById('gameListMask').addEventListener(
   'wheel',
   (e) => {
     e.preventDefault();
-    if (e.deltaY > 0) selectItem(activeItemIndex + 1);
-    else if (e.deltaY < 0) selectItem(activeItemIndex - 1);
+    if (e.deltaY > 0) setItem(itemIdx + 1);
+    else if (e.deltaY < 0) setItem(itemIdx - 1);
   },
   { passive: false }
 );
 
-// DualShock-style Keyboard Navigation
 document.addEventListener('keydown', (e) => {
-  const isTyping = ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName);
-  const anyModalOpen = document.querySelector('.modal-overlay.open');
-
-  if (e.key === 'Escape') {
-    if (anyModalOpen) {
-      anyModalOpen.classList.remove('open');
-    } else if (isTyping) {
-      document.activeElement.blur();
-    }
+  const typing = ['INPUT', 'TEXTAREA', 'SELECT'].includes(document.activeElement.tagName);
+  if (e.key === 'Escape' && typing) {
+    document.activeElement.blur();
     return;
   }
-
-  if (isTyping || anyModalOpen) return;
+  if (typing) return;
 
   if (e.key === 'ArrowRight') {
     e.preventDefault();
-    selectCategory(activeCatIndex + 1);
+    setCategory(catIdx + 1);
   } else if (e.key === 'ArrowLeft') {
     e.preventDefault();
-    selectCategory(activeCatIndex - 1);
+    setCategory(catIdx - 1);
   } else if (e.key === 'ArrowDown') {
     e.preventDefault();
-    selectItem(activeItemIndex + 1);
+    setItem(itemIdx + 1);
   } else if (e.key === 'ArrowUp') {
     e.preventDefault();
-    selectItem(activeItemIndex - 1);
+    setItem(itemIdx - 1);
   } else if (e.key === 'Enter') {
-    const games = getFilteredGames();
-    const current = games[activeItemIndex];
+    const current = getFiltered()[itemIdx];
     if (current && /^\d+\.\d+\.\d+\.\d+$/.test(current.dns_primary)) {
       navigator.clipboard.writeText(current.dns_primary);
-      xmbSound.playTick(880);
     }
   }
 });
 
-document.getElementById('xmbSearchInput').addEventListener('input', (e) => {
-  searchQuery = e.target.value;
-  activeItemIndex = 0;
-  renderItems();
+document.getElementById('searchInput').addEventListener('input', (e) => {
+  query = e.target.value;
+  itemIdx = 0;
+  renderList();
 });
 
-document.getElementById('themeSwitchBtn').addEventListener('click', () => {
-  const themeName = waveEngine.nextTheme();
-  xmbSound.playTick(820);
-  document.getElementById('themeSwitchBtn').textContent = `Theme: ${themeName}`;
-});
-
-document.getElementById('soundToggleBtn').addEventListener('click', (e) => {
-  xmbSound.enabled = !xmbSound.enabled;
-  if (xmbSound.enabled) xmbSound.playTick(760);
-  e.currentTarget.textContent = xmbSound.enabled ? 'SFX: ON' : 'SFX: OFF';
-});
-
-document.getElementById('openDnsGuideBtn').addEventListener('click', () => {
-  xmbSound.playTick(700);
-  document.getElementById('dnsGuideModal').classList.add('open');
-});
-
-document.getElementById('openSubmitBtn').addEventListener('click', () => {
-  xmbSound.playTick(700);
-  document.getElementById('submitGameModal').classList.add('open');
-});
-
-document.getElementById('submitGameForm').addEventListener('submit', (e) => {
-  e.preventDefault();
-  const title = document.getElementById('gTitle').value.trim();
-  const serialsRaw = document.getElementById('gSerials').value.trim();
-  const project = document.getElementById('gProject').value.trim();
-  const requiresCfw = document.getElementById('gCfw').value === 'true';
-  const dns1 = document.getElementById('gDns1').value.trim();
-  const dns2 = document.getElementById('gDns2').value.trim() || '1.1.1.1';
-  const trophyStatus = document.getElementById('gTrophies').value;
-  const guideUrl = document.getElementById('gUrl').value.trim();
-  const notes = document.getElementById('gNotes').value.trim();
-
-  const entry = {
-    id: title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
-    title,
-    serials: serialsRaw ? serialsRaw.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean) : [],
-    project,
-    dns_primary: dns1,
-    dns_secondary: dns2,
-    test_domain: '',
-    requires_cfw: requiresCfw,
-    online_status: 'online',
-    trophies_status: trophyStatus,
-    trophies_notes: notes || 'Community submission.',
-    last_checked: new Date().toISOString(),
-    guide_url: guideUrl
-  };
-
-  allGames.unshift(entry);
-  activeCatIndex = 0;
-  activeItemIndex = 0;
-  renderCategories();
-  renderItems();
-
-  const jsonFormatted = JSON.stringify(entry, null, 2);
-  document.getElementById('generatedJsonBox').textContent = jsonFormatted;
-  document.getElementById('generatedJsonWrap').style.display = 'block';
-  xmbSound.playTick(920);
-});
-
-document.getElementById('copyGeneratedJsonBtn').addEventListener('click', function () {
-  const txt = document.getElementById('generatedJsonBox').textContent;
-  navigator.clipboard.writeText(txt).then(() => {
-    this.textContent = 'Copied!';
-    this.classList.add('copied');
-    setTimeout(() => {
-      this.textContent = 'Copy JSON';
-      this.classList.remove('copied');
-    }, 1400);
-  });
+document.getElementById('paletteBtn').addEventListener('click', (e) => {
+  const name = waveEngine.cyclePalette();
+  e.currentTarget.textContent = `Wave: ${name}`;
 });
 
 updateClock();
 setInterval(updateClock, 15000);
-initDatabase();
+loadGames();
