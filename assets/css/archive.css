@@ -43,6 +43,7 @@ body {
   overflow-x: hidden;
 }
 
+/* Slow XMB wave canvas */
 #xmb-canvas {
   position: fixed;
   inset: 0;
@@ -52,6 +53,7 @@ body {
   pointer-events: none;
 }
 
+/* Soft depth vignette so text always stays crisp over waves */
 .depth-veil {
   position: fixed;
   inset: 0;
@@ -100,11 +102,13 @@ body {
   font-size: 12px;
   font-weight: 600;
   letter-spacing: 0.06em;
+  color: var(--text-primary);
 }
 
 .brand-name {
   font-size: 15px;
   font-weight: 600;
+  letter-spacing: -0.01em;
 }
 
 .brand-sub {
@@ -214,6 +218,7 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  gap: 8px;
   font-size: 13.5px;
   font-weight: 600;
 }
@@ -341,6 +346,7 @@ body {
   background: rgba(16, 26, 46, 0.92);
   border-color: rgba(56, 189, 248, 0.55);
   color: var(--text-primary);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
 }
 
 .dot {
@@ -455,6 +461,7 @@ body {
   color: var(--text-secondary);
 }
 
+/* Connection Box */
 .connection-box {
   background: rgba(5, 8, 16, 0.65);
   border: 1px solid var(--border);
@@ -669,6 +676,7 @@ body {
   .folio-body {
     grid-template-columns: 1fr;
   }
+
   .folio-panel {
     padding: 22px;
   }
