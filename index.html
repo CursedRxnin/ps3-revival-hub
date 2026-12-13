@@ -19,7 +19,7 @@
         <span class="ps-mark">PS3</span>
         <div>
           <div class="brand-name">Revival &amp; Trophy Hub</div>
-          <div class="brand-sub">Community server &amp; trophy reference</div>
+          <div class="brand-sub">Platinum &amp; server status index</div>
         </div>
       </div>
 
@@ -30,28 +30,13 @@
     </header>
 
     <section class="hero">
-      <div class="hero-text">
-        <h1>PS3 Revival Servers &amp; Trophies</h1>
-        <p>Current revival DNS routes, stock OFW vs. CFW/HEN compatibility, and online trophy availability for PlayStation 3.</p>
-      </div>
-
-      <div class="summary-row">
-        <div class="summary-stat">
-          <span class="summary-num" id="sumTotal">0</span>
-          <span class="summary-lbl">Titles</span>
-        </div>
-        <div class="summary-stat">
-          <span class="summary-num" id="sumOnline" style="color: var(--ok);">0</span>
-          <span class="summary-lbl">Online</span>
-        </div>
-        <div class="summary-stat">
-          <span class="summary-num" id="sumPlatinum" style="color: var(--accent);">0</span>
-          <span class="summary-lbl">Platinum Ready</span>
-        </div>
-      </div>
+      <h1>PS3 Platinum &amp; Server Status</h1>
+      <p>Browse titles by server and platinum availability: active official servers, restored community servers, active server restorations, and unobtainable platinums.</p>
     </section>
 
-    <section class="toolbar" aria-label="Filters">
+    <nav class="section-tabs" id="sectionTabs" aria-label="Status categories"></nav>
+
+    <section class="toolbar" aria-label="Search and firmware filter">
       <div class="search-wrap">
         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
           <circle cx="11" cy="11" r="8"></circle>
@@ -60,16 +45,10 @@
         <input type="text" id="searchInput" placeholder="Search title, serial (BCES00081), or project..." />
       </div>
 
-      <select id="projectSelect" class="select-control">
-        <option value="all">All Projects</option>
-      </select>
-
-      <button class="filter-chip" data-filter="ofw">Stock OFW</button>
-      <button class="filter-chip" data-filter="platinum">Platinum Ready</button>
-      <button class="filter-chip" data-filter="online">Online Only</button>
+      <button class="filter-chip" id="ofwChip">Stock OFW Only</button>
     </section>
 
-    <nav class="disc-strip" id="discStrip" aria-label="Game selector"></nav>
+    <nav class="disc-strip" id="discStrip" aria-label="Titles in section"></nav>
 
     <main class="folio-panel" id="folioPanel"></main>
   </div>
@@ -106,15 +85,24 @@
       <form id="addGameForm" class="form-grid">
         <div class="field">
           <label>Game Title *</label>
-          <input type="text" id="fTitle" placeholder="Resistance 2" required />
+          <input type="text" id="fTitle" placeholder="Game Title" required />
+        </div>
+        <div class="field">
+          <label>Section / Status *</label>
+          <select id="fCategory">
+            <option value="official">Official Servers</option>
+            <option value="restored" selected>Restored Servers</option>
+            <option value="restoring">In Restoration</option>
+            <option value="unobtainable">Unobtainable Platinum</option>
+          </select>
         </div>
         <div class="field">
           <label>Disc Serials (comma-separated)</label>
-          <input type="text" id="fSerials" placeholder="BCES00226, BCUS98120" />
+          <input type="text" id="fSerials" placeholder="BCES00081, BCUS98116" />
         </div>
         <div class="field">
-          <label>Project *</label>
-          <input type="text" id="fProject" placeholder="PS Rewired" required />
+          <label>Project / Source *</label>
+          <input type="text" id="fProject" placeholder="PS Rewired / Official / Research" required />
         </div>
         <div class="field">
           <label>Firmware</label>
@@ -124,28 +112,28 @@
           </select>
         </div>
         <div class="field">
-          <label>Primary DNS *</label>
+          <label>Trophies</label>
+          <select id="fTrophies">
+            <option value="full">Platinum Obtainable</option>
+            <option value="partial">Partial Trophies</option>
+            <option value="none">Platinum Unobtainable</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Primary DNS / Status *</label>
           <input type="text" id="fDns1" placeholder="67.222.156.250" required />
         </div>
         <div class="field">
           <label>Secondary DNS</label>
           <input type="text" id="fDns2" value="1.1.1.1" />
         </div>
-        <div class="field">
-          <label>Trophies</label>
-          <select id="fTrophies">
-            <option value="full">Platinum Obtainable</option>
-            <option value="partial">Partial Trophies</option>
-            <option value="none">No Online Trophies</option>
-          </select>
-        </div>
-        <div class="field">
+        <div class="field full">
           <label>Guide URL</label>
           <input type="url" id="fUrl" placeholder="https://..." />
         </div>
         <div class="field full">
           <label>Notes</label>
-          <input type="text" id="fNotes" placeholder="Working modes, trophy notes..." />
+          <input type="text" id="fNotes" placeholder="Trophy and server details..." />
         </div>
         <div class="field full" style="margin-top: 4px;">
           <button type="submit" class="btn btn-accent" style="width: 100%;">Generate JSON &amp; Preview</button>
