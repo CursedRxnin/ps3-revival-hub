@@ -2,7 +2,10 @@
   {
     "id": "killzone-2",
     "title": "Killzone 2",
-    "serials": ["BCES00081", "BCUS98116"],
+    "serials": [
+      "BCES00081",
+      "BCUS98116"
+    ],
     "project": "PS Rewired",
     "dns_primary": "67.222.156.250",
     "dns_secondary": "1.1.1.1",
@@ -11,13 +14,16 @@
     "online_status": "online",
     "trophies_status": "full",
     "trophies_notes": "Поддерживается через PS Rewired на OFW; актуальность сетевых функций и трофеев проверяй по гайду проекта.",
-    "last_checked": "2026-12-13T08:04:00Z",
+    "last_checked": "2026-12-13T07:07:21.210Z",
     "guide_url": "https://psrewired.com/guides/ps3"
   },
   {
     "id": "motorstorm-pacific-rift",
     "title": "MotorStorm: Pacific Rift",
-    "serials": ["BCES00129", "BCUS98155"],
+    "serials": [
+      "BCES00129",
+      "BCUS98155"
+    ],
     "project": "PS Rewired",
     "dns_primary": "67.222.156.250",
     "dns_secondary": "1.1.1.1",
@@ -26,13 +32,17 @@
     "online_status": "partial",
     "trophies_status": "partial",
     "trophies_notes": "Поддерживается через PS Rewired на OFW; состав рабочих режимов и трофеев уточняй в инструкции проекта.",
-    "last_checked": "2026-12-13T08:04:00Z",
+    "last_checked": "2026-12-13T07:07:21.240Z",
     "guide_url": "https://psrewired.com/guides/ps3"
   },
   {
     "id": "warhawk",
     "title": "Warhawk",
-    "serials": ["BCES00008", "BCUS98117", "NPEA03017"],
+    "serials": [
+      "BCES00008",
+      "BCUS98117",
+      "NPEA03017"
+    ],
     "project": "PSONE",
     "dns_primary": "185.194.142.4",
     "dns_secondary": "1.1.1.1",
@@ -41,13 +51,16 @@
     "online_status": "online",
     "trophies_status": "full",
     "trophies_notes": "Поддерживается через PSONE на OFW; детали подключения и актуальный статус серверов смотри в гайде проекта.",
-    "last_checked": "2026-12-13T08:04:00Z",
+    "last_checked": "2026-12-13T07:07:21.267Z",
     "guide_url": "https://www.psone.online/getting-started"
   },
   {
     "id": "littlebigplanet-2",
     "title": "LittleBigPlanet 2",
-    "serials": ["BCES00850", "BCUS98245"],
+    "serials": [
+      "BCES00850",
+      "BCUS98245"
+    ],
     "project": "Beacon / Project Lighthouse",
     "dns_primary": "Custom Patch",
     "dns_secondary": "—",
@@ -56,13 +69,17 @@
     "online_status": "online",
     "trophies_status": "full",
     "trophies_notes": "Требуется патч игры (CFW/HEN); статус сетевых функций и трофеев сверяй с документацией проекта.",
-    "last_checked": "2026-12-13T08:04:00Z",
+    "last_checked": "2026-12-13T07:07:21.403Z",
     "guide_url": "https://www.lbpunion.com/beacon"
   },
   {
     "id": "demons-souls",
     "title": "Demon's Souls",
-    "serials": ["BLES00932", "BLUS30443", "BCJS30022"],
+    "serials": [
+      "BLES00932",
+      "BLUS30443",
+      "BCJS30022"
+    ],
     "project": "The Archstones",
     "dns_primary": "142.93.245.186",
     "dns_secondary": "1.1.1.1",
@@ -71,7 +88,7 @@
     "online_status": "online",
     "trophies_status": "full",
     "trophies_notes": "Сервер The Archstones настраивается через DNS `142.93.245.186` на PS3 (OFW); сетевые возможности и тенденции миров описаны на сайте проекта.",
-    "last_checked": "2026-12-13T08:04:00Z",
+    "last_checked": "2026-12-13T07:07:21.403Z",
     "guide_url": "https://thearchstones.com/serverinfo.html"
   }
 ]
