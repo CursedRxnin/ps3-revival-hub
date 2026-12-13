@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Projects · PS3 Revival &amp; Trophy Hub</title>
+  <meta name="description" content="Revival teams, custom DNS operators, and official publishers keeping PlayStation 3 multiplayer alive." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/archive.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="ps-mark">PS3</span>
+        <div>
+          <div class="brand-name">Revival &amp; Trophy Hub</div>
+          <div class="brand-sub">Server preservation &amp; Platinum index</div>
+        </div>
+      </a>
+
+      <div class="topbar-actions">
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html">Catalog</a>
+          <a href="guide.html">Setup Guide</a>
+          <a href="projects.html" aria-current="page">Projects</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <div class="prose">
+        <h1>Revival Teams &amp; Server Operators</h1>
+        <p class="lead">Community reverse-engineering groups and official publishers keeping PlayStation 3 online multiplayer accessible. Click any title chip to jump straight to its DNS and trophy details.</p>
+      </div>
+
+      <div class="cards" id="projectGrid">
+        <div class="empty-notice">Loading projects...</div>
+      </div>
+    </main>
+
+    <footer class="site-foot">
+      Community-maintained PlayStation 3 preservation index. Not affiliated with Sony Interactive Entertainment.
+    </footer>
+  </div>
+
+  <script type="module" src="./assets/js/projects.js"></script>
+</body>
+</html>
