@@ -3,145 +3,150 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PS3 Revival &amp; Trophy Hub</title>
+  <title>PS3 Revival &amp; Trophy Archive</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="./assets/css/site.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/archive.css" />
 </head>
 <body>
   <canvas id="xmb-canvas"></canvas>
+  <div class="atmos-layer"></div>
 
-  <div class="page-wrap">
-    <header class="site-header">
-      <div class="container header-inner">
-        <a href="#" class="brand">
-          <span class="brand-tag">PS3</span>
-          <div>
-            <div class="brand-title">Revival &amp; Trophy Hub</div>
-            <div class="brand-sub">Community server &amp; trophy index</div>
-          </div>
-        </a>
-
-        <div class="header-actions">
-          <button class="btn btn-ghost" id="waveBtn">Wave: Midnight</button>
-          <button class="btn btn-ghost" id="openGuideBtn">DNS Setup</button>
-          <button class="btn btn-primary" id="openAddBtn">+ Add Game</button>
+  <div class="shell">
+    <header class="top-bar">
+      <div class="identity">
+        <div class="ps-glyphs" aria-hidden="true">
+          <span class="g-tri">▲</span>
+          <span class="g-cir">●</span>
+          <span class="g-crs">✕</span>
+          <span class="g-sqr">■</span>
         </div>
+        <div>
+          <div class="brand-label">PS3 Revival Archive</div>
+          <div class="brand-sub">Community server &amp; trophy index</div>
+        </div>
+      </div>
+
+      <div class="top-actions">
+        <button class="cmd-btn" id="paletteCycleBtn">Wave: Midnight</button>
+        <button class="cmd-btn" id="openGuideModal">DNS Guide</button>
+        <button class="cmd-btn primary" id="openSubmitModal">+ Add Title</button>
       </div>
     </header>
 
-    <main class="container">
-      <section class="hero">
-        <div class="hero-top">
-          <div class="hero-copy">
-            <h1>PS3 Revival Servers &amp; Trophy Status</h1>
-            <p>DNS addresses, stock OFW vs. CFW/HEN compatibility, and online trophy status for revived PlayStation 3 titles.</p>
-            <div class="db-status" id="dbStatus">Loading database...</div>
-          </div>
+    <section class="masthead">
+      <div>
+        <div class="kicker">
+          <span class="pulse-led"></span>
+          <span id="dbFeedLabel">INITIALIZING FEED</span>
+        </div>
+        <h1><span>Revived PlayStation 3</span> Online &amp; Trophies</h1>
+        <p>Curated revival routes, stock OFW vs. CFW/HEN requirements, and online trophy availability for classic PS3 titles.</p>
+      </div>
 
-          <div class="stats">
-            <div class="stat-card">
-              <span class="stat-num" id="statTotal">0</span>
-              <span class="stat-label">Total Titles</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num" id="statOnline" style="color: #34d399;">0</span>
-              <span class="stat-label">Online</span>
-            </div>
-            <div class="stat-card">
-              <span class="stat-num" id="statPlatinum" style="color: #93c5fd;">0</span>
-              <span class="stat-label">Platinum Ready</span>
-            </div>
-          </div>
+      <div class="telemetry-strip">
+        <div class="tele-cell">
+          <span class="tele-value" id="metricTotal">0</span>
+          <span class="tele-label">Archived Titles</span>
+        </div>
+        <div class="tele-cell">
+          <span class="tele-value" id="metricOnline" style="color: var(--ps-emerald);">0</span>
+          <span class="tele-label">Online Routes</span>
+        </div>
+        <div class="tele-cell">
+          <span class="tele-value" id="metricPlatinum" style="color: var(--ps-blue);">0</span>
+          <span class="tele-label">Platinum Ready</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="filter-dock" aria-label="Filter catalog">
+      <div class="dock-top">
+        <div class="query-box">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+            <circle cx="11" cy="11" r="8"></circle>
+            <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+          </svg>
+          <input type="text" id="searchInput" placeholder="Search title, disc ID (BCES00081), or revival project..." />
         </div>
 
-        <div class="filters-box">
-          <div class="search-row">
-            <div class="search-field">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-                <circle cx="11" cy="11" r="8"></circle>
-                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-              </svg>
-              <input type="text" id="searchInput" placeholder="Search by title, disc ID (BCES00081), or project..." />
-            </div>
+        <select id="projectFilter" class="dock-select">
+          <option value="all">All Revival Projects</option>
+        </select>
+      </div>
 
-            <select id="projectSelect" class="project-select">
-              <option value="all">All Projects</option>
-            </select>
-          </div>
-
-          <div class="pill-row">
-            <span class="pill-label">Filters:</span>
-            <button class="filter-pill" data-key="ofw">Stock OFW Only</button>
-            <button class="filter-pill" data-key="platinum">Platinum Obtainable</button>
-            <button class="filter-pill" data-key="online">Online Only</button>
-          </div>
+      <div class="dock-modes">
+        <div class="mode-pills">
+          <button class="mode-btn" data-mode="ofw">Stock OFW</button>
+          <button class="mode-btn" data-mode="platinum">Platinum Obtainable</button>
+          <button class="mode-btn" data-mode="online">Online Only</button>
         </div>
-      </section>
+        <span class="result-counter" id="resultCounter">SHOWING 0 / 0</span>
+      </div>
+    </section>
 
-      <section class="cards-grid" id="cardsGrid"></section>
-    </main>
+    <main class="archive-grid" id="archiveGrid"></main>
   </div>
 
   <!-- DNS Guide Modal -->
-  <div class="modal-bg" id="guideModal">
-    <div class="modal-box">
-      <div class="modal-head">
-        <h2>How to Set Custom DNS on PS3</h2>
-        <button class="modal-x" data-close="guideModal">&times;</button>
+  <div class="overlay" id="guideOverlay">
+    <div class="drawer-card">
+      <div class="drawer-head">
+        <h2>PS3 Custom DNS Setup</h2>
+        <button class="drawer-close" data-close="guideOverlay">&times;</button>
       </div>
-      <div class="guide-item">
-        <strong>1. Open Network Settings</strong>
-        Go to <em>Settings &rarr; Network Settings &rarr; Internet Connection Settings</em> and choose <em>Custom</em>.
+      <div class="setup-step">
+        <strong>01 / Open Network Settings</strong>
+        Navigate to <em>Settings &rarr; Network Settings &rarr; Internet Connection Settings</em> and choose <em>Custom</em>.
       </div>
-      <div class="guide-item">
-        <strong>2. Enter DNS Manually</strong>
-        Leave IP, DHCP, MTU, and Proxy on default settings. Under <strong>DNS Setting</strong>, choose <em>Manual</em> and enter the Primary and Secondary DNS from the game card.
+      <div class="setup-step">
+        <strong>02 / Set Primary &amp; Secondary DNS</strong>
+        Leave IP Address, DHCP, MTU, and Proxy Server on default. Under <strong>DNS Setting</strong>, pick <em>Manual</em> and paste the DNS values from the title plate.
       </div>
-      <div class="guide-item">
-        <strong>3. Test Connection</strong>
-        Save the settings and test connection. If a game requires a patch (<em>CFW / HEN Required</em>), follow its <em>Guide</em> link.
+      <div class="setup-step">
+        <strong>03 / Verify &amp; Patch if Needed</strong>
+        Save and test connection. If a title is marked <em>CFW / HEN Patch</em>, check its <em>Guide</em> link before launching.
       </div>
     </div>
   </div>
 
-  <!-- Add Game JSON Modal -->
-  <div class="modal-bg" id="addModal">
-    <div class="modal-box">
-      <div class="modal-head">
-        <h2>Generate Entry for data/games.json</h2>
-        <button class="modal-x" data-close="addModal">&times;</button>
+  <!-- Submit Entry Modal -->
+  <div class="overlay" id="submitOverlay">
+    <div class="drawer-card">
+      <div class="drawer-head">
+        <h2>Generate JSON for data/games.json</h2>
+        <button class="drawer-close" data-close="submitOverlay">&times;</button>
       </div>
-      <form id="addForm" class="form-grid">
-        <div class="form-field">
+      <form id="submitForm" class="grid-form">
+        <div class="f-item">
           <label>Game Title *</label>
           <input type="text" id="inTitle" placeholder="Resistance 2" required />
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Disc IDs (comma-separated)</label>
           <input type="text" id="inSerials" placeholder="BCES00226, BCUS98120" />
         </div>
-        <div class="form-field">
-          <label>Project *</label>
+        <div class="f-item">
+          <label>Revival Project *</label>
           <input type="text" id="inProject" placeholder="PS Rewired" required />
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Firmware</label>
           <select id="inCfw">
-            <option value="false">Stock OFW Ready</option>
-            <option value="true">CFW / HEN Required</option>
+            <option value="false">Stock OFW</option>
+            <option value="true">CFW / HEN Patch</option>
           </select>
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Primary DNS *</label>
           <input type="text" id="inDns1" placeholder="67.222.156.250" required />
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Secondary DNS</label>
           <input type="text" id="inDns2" value="1.1.1.1" />
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Trophies</label>
           <select id="inTrophies">
             <option value="full">Platinum Obtainable</option>
@@ -149,25 +154,25 @@
             <option value="none">No Online Trophies</option>
           </select>
         </div>
-        <div class="form-field">
+        <div class="f-item">
           <label>Guide URL</label>
           <input type="url" id="inUrl" placeholder="https://..." />
         </div>
-        <div class="form-field full">
+        <div class="f-item span-2">
           <label>Notes</label>
           <input type="text" id="inNotes" placeholder="Working modes, trophy notes..." />
         </div>
-        <div class="form-field full" style="margin-top: 4px;">
-          <button type="submit" class="btn btn-primary">Generate JSON &amp; Preview</button>
+        <div class="f-item span-2" style="margin-top: 4px;">
+          <button type="submit" class="cmd-btn primary">Generate JSON &amp; Preview</button>
         </div>
       </form>
 
-      <div id="jsonWrap" style="display: none;">
-        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 12px;">
-          <span style="font-size: 12px; color: var(--text-muted);">Add to <code>data/games.json</code>:</span>
-          <button class="copy-btn" id="copyJsonBtn">Copy JSON</button>
+      <div id="snippetWrap" style="display: none;">
+        <div style="display: flex; justify-content: space-between; align-items: center; margin-top: 14px;">
+          <span style="font-size: 12px; color: var(--ink-dim);">Add to <code>data/games.json</code>:</span>
+          <button class="grab-btn" id="copySnippetBtn">Copy JSON</button>
         </div>
-        <pre class="json-box" id="jsonOutput"></pre>
+        <pre class="json-snippet" id="snippetBox"></pre>
       </div>
     </div>
   </div>
