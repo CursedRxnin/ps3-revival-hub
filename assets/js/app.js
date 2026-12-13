@@ -334,11 +334,6 @@ document.querySelectorAll('.chip-toggle').forEach((btn) => {
   });
 });
 
-document.getElementById('waveCycleBtn').addEventListener('click', (e) => {
-  const name = waveEngine.cyclePalette();
-  e.currentTarget.textContent = `Wave: ${name}`;
-});
-
 document.getElementById('guideBtn').addEventListener('click', () => {
   document.getElementById('guideModal').classList.add('open');
 });
