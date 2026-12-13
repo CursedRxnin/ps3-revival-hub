@@ -1,93 +1,59 @@
 import { XmbWaveEngine } from './xmb-wave.js';
 
+const SECTIONS = [
+  {
+    id: 'official',
+    title: 'Official Servers',
+    desc: 'Platinum still obtainable on official servers'
+  },
+  {
+    id: 'restored',
+    title: 'Restored Servers',
+    desc: 'Platinum obtainable via revival servers'
+  },
+  {
+    id: 'restoring',
+    title: 'In Restoration',
+    desc: 'Servers currently being revived'
+  },
+  {
+    id: 'unobtainable',
+    title: 'Unobtainable Platinum',
+    desc: 'Online trophies currently unattainable'
+  }
+];
+
 const FALLBACK_GAMES = [
   {
     id: 'killzone-2',
     title: 'Killzone 2',
     serials: ['BCES00081', 'BCUS98116'],
     project: 'PS Rewired',
+    category: 'restored',
     dns_primary: '67.222.156.250',
     dns_secondary: '1.1.1.1',
     requires_cfw: false,
     online_status: 'online',
     trophies_status: 'full',
-    trophies_notes: 'Supported via PS Rewired on stock OFW. Check the project guide for current online status and trophy details.',
+    trophies_notes: 'Platinum obtainable via PS Rewired on stock OFW.',
     last_checked: '2026-12-13T08:04:00Z',
     guide_url: 'https://psrewired.com/guides/ps3'
-  },
-  {
-    id: 'motorstorm-pacific-rift',
-    title: 'MotorStorm: Pacific Rift',
-    serials: ['BCES00129', 'BCUS98155'],
-    project: 'PS Rewired',
-    dns_primary: '67.222.156.250',
-    dns_secondary: '1.1.1.1',
-    requires_cfw: false,
-    online_status: 'partial',
-    trophies_status: 'partial',
-    trophies_notes: 'Supported via PS Rewired on stock OFW. See the project guide for active modes and trophy availability.',
-    last_checked: '2026-12-13T08:04:00Z',
-    guide_url: 'https://psrewired.com/guides/ps3'
-  },
-  {
-    id: 'warhawk',
-    title: 'Warhawk',
-    serials: ['BCES00008', 'BCUS98117', 'NPEA03017'],
-    project: 'PSONE',
-    dns_primary: '185.194.142.4',
-    dns_secondary: '1.1.1.1',
-    requires_cfw: false,
-    online_status: 'online',
-    trophies_status: 'full',
-    trophies_notes: 'Supported via PSONE on stock OFW. Follow the PSONE guide for network setup and server info.',
-    last_checked: '2026-12-13T08:04:00Z',
-    guide_url: 'https://www.psone.online/getting-started'
-  },
-  {
-    id: 'littlebigplanet-2',
-    title: 'LittleBigPlanet 2',
-    serials: ['BCES00850', 'BCUS98245'],
-    project: 'Beacon / Project Lighthouse',
-    dns_primary: 'Custom Patch',
-    dns_secondary: '—',
-    requires_cfw: true,
-    online_status: 'online',
-    trophies_status: 'full',
-    trophies_notes: 'Requires a custom game patch on CFW or HEN. Check Beacon documentation for setup and online features.',
-    last_checked: '2026-12-13T08:04:00Z',
-    guide_url: 'https://www.lbpunion.com/beacon'
-  },
-  {
-    id: 'demons-souls',
-    title: "Demon's Souls",
-    serials: ['BLES00932', 'BLUS30443', 'BCJS30022'],
-    project: 'The Archstones',
-    dns_primary: '142.93.245.186',
-    dns_secondary: '1.1.1.1',
-    requires_cfw: false,
-    online_status: 'online',
-    trophies_status: 'full',
-    trophies_notes: 'Connect via DNS 142.93.245.186 on stock OFW. World tendency controls and online play are available.',
-    last_checked: '2026-12-13T08:04:00Z',
-    guide_url: 'https://thearchstones.com/serverinfo.html'
   }
 ];
 
 new XmbWaveEngine('xmb-canvas');
 
 let games = [];
+let activeCategory = 'restored';
 let selectedId = null;
 const filters = {
   search: '',
-  project: 'all',
-  ofw: false,
-  platinum: false,
-  online: false
+  ofw: false
 };
 
+const tabsEl = document.getElementById('sectionTabs');
 const stripEl = document.getElementById('discStrip');
 const folioEl = document.getElementById('folioPanel');
-const projectSelect = document.getElementById('projectSelect');
 
 function formatDate(iso) {
   if (!iso) return 'N/A';
@@ -117,47 +83,47 @@ function badgeClass(status) {
 function trophyTag(status) {
   if (status === 'full') return `<span class="tag tag-plat">Platinum Obtainable</span>`;
   if (status === 'partial') return `<span class="tag tag-part">Partial Trophies</span>`;
-  return `<span class="tag tag-none">No Online Trophies</span>`;
+  return `<span class="tag tag-none">Platinum Unobtainable</span>`;
+}
+
+function renderSectionTabs() {
+  tabsEl.innerHTML = SECTIONS.map((sec) => {
+    const count = games.filter((g) => (g.category || 'restored') === sec.id).length;
+    const isActive = sec.id === activeCategory;
+    return `
+      <button class="sec-tab ${isActive ? 'active' : ''}" data-category="${sec.id}">
+        <div class="sec-tab-top">
+          <span>${sec.title}</span>
+          <span class="sec-count">${count}</span>
+        </div>
+        <span class="sec-desc">${sec.desc}</span>
+      </button>
+    `;
+  }).join('');
 }
 
 function getFilteredGames() {
   const q = filters.search.trim().toLowerCase();
   return games.filter((g) => {
-    const matchText =
-      !q ||
+    const cat = g.category || 'restored';
+    if (cat !== activeCategory) return false;
+    if (filters.ofw && g.requires_cfw) return false;
+    if (!q) return true;
+    return (
       g.title.toLowerCase().includes(q) ||
       g.project.toLowerCase().includes(q) ||
-      (g.serials || []).some((s) => s.toLowerCase().includes(q));
-    const matchProj = filters.project === 'all' || g.project === filters.project;
-    const matchOfw = !filters.ofw || !g.requires_cfw;
-    const matchPlat = !filters.platinum || g.trophies_status === 'full';
-    const matchOnline = !filters.online || g.online_status === 'online';
-    return matchText && matchProj && matchOfw && matchPlat && matchOnline;
+      (g.serials || []).some((s) => s.toLowerCase().includes(q))
+    );
   });
-}
-
-function populateProjectFilter() {
-  projectSelect.innerHTML = '<option value="all">All Projects</option>';
-  [...new Set(games.map((g) => g.project))].sort().forEach((proj) => {
-    const opt = document.createElement('option');
-    opt.value = proj;
-    opt.textContent = proj;
-    projectSelect.appendChild(opt);
-  });
-}
-
-function updateSummary() {
-  document.getElementById('sumTotal').textContent = games.length;
-  document.getElementById('sumOnline').textContent = games.filter((g) => g.online_status === 'online').length;
-  document.getElementById('sumPlatinum').textContent = games.filter((g) => g.trophies_status === 'full').length;
 }
 
 function renderView() {
+  renderSectionTabs();
   const list = getFilteredGames();
 
   if (!list.length) {
     stripEl.innerHTML = '';
-    folioEl.innerHTML = `<div class="empty-notice">No titles match the selected filters.</div>`;
+    folioEl.innerHTML = `<div class="empty-notice">No titles in this category match your current filter.</div>`;
     return;
   }
 
@@ -210,13 +176,13 @@ function renderView() {
       <div class="connection-box">
         <div class="conn-row">
           <div>
-            <div class="conn-label">Primary DNS</div>
+            <div class="conn-label">Primary DNS / Status</div>
             <div class="conn-value">${current.dns_primary}</div>
           </div>
           ${
             isIp
               ? `<button class="copy-btn" data-copy="${current.dns_primary}">Copy</button>`
-              : `<span class="conn-label">Patch</span>`
+              : `<span class="conn-label">Info</span>`
           }
         </div>
         ${
@@ -256,12 +222,18 @@ async function init() {
   } catch (_) {
     games = [...FALLBACK_GAMES];
   }
-  populateProjectFilter();
-  updateSummary();
   renderView();
 }
 
 document.addEventListener('click', (e) => {
+  const catBtn = e.target.closest('[data-category]');
+  if (catBtn) {
+    activeCategory = catBtn.dataset.category;
+    selectedId = null;
+    renderView();
+    return;
+  }
+
   const pick = e.target.closest('[data-select]');
   if (pick) {
     selectedId = pick.dataset.select;
@@ -295,18 +267,10 @@ document.getElementById('searchInput').addEventListener('input', (e) => {
   renderView();
 });
 
-projectSelect.addEventListener('change', (e) => {
-  filters.project = e.target.value;
+document.getElementById('ofwChip').addEventListener('click', (e) => {
+  e.currentTarget.classList.toggle('active');
+  filters.ofw = e.currentTarget.classList.contains('active');
   renderView();
-});
-
-document.querySelectorAll('.filter-chip').forEach((chip) => {
-  chip.addEventListener('click', () => {
-    const key = chip.dataset.filter;
-    chip.classList.toggle('active');
-    filters[key] = chip.classList.contains('active');
-    renderView();
-  });
 });
 
 document.getElementById('guideBtn').addEventListener('click', () => {
@@ -322,6 +286,7 @@ document.getElementById('addGameForm').addEventListener('submit', (e) => {
   const title = document.getElementById('fTitle').value.trim();
   const serialsRaw = document.getElementById('fSerials').value.trim();
   const project = document.getElementById('fProject').value.trim();
+  const category = document.getElementById('fCategory').value;
   const requiresCfw = document.getElementById('fCfw').value === 'true';
   const dns1 = document.getElementById('fDns1').value.trim();
   const dns2 = document.getElementById('fDns2').value.trim() || '1.1.1.1';
@@ -334,11 +299,12 @@ document.getElementById('addGameForm').addEventListener('submit', (e) => {
     title,
     serials: serialsRaw ? serialsRaw.split(',').map((s) => s.trim().toUpperCase()).filter(Boolean) : [],
     project,
+    category,
     dns_primary: dns1,
     dns_secondary: dns2,
     test_domain: '',
     requires_cfw: requiresCfw,
-    online_status: 'online',
+    online_status: category === 'unobtainable' ? 'offline' : category === 'restoring' ? 'partial' : 'online',
     trophies_status: trophies,
     trophies_notes: notes || 'Added manually.',
     last_checked: new Date().toISOString(),
@@ -346,9 +312,8 @@ document.getElementById('addGameForm').addEventListener('submit', (e) => {
   };
 
   games.unshift(entry);
+  activeCategory = category;
   selectedId = entry.id;
-  populateProjectFilter();
-  updateSummary();
   renderView();
 
   document.getElementById('jsonOut').textContent = JSON.stringify(entry, null, 2);
