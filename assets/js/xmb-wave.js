@@ -1,64 +1,82 @@
-const PALETTES = [
+// Calm, slow-drifting PS3 XMB ribbon wave with automatic soft color transitions
+const SOFT_PALETTES = [
   {
-    name: 'Midnight',
-    top: '#060913',
-    bottom: '#0e2140',
-    wave1: 'rgba(96, 165, 250, 0.20)',
-    wave2: 'rgba(186, 230, 253, 0.12)',
-    wave3: 'rgba(59, 130, 246, 0.16)',
-    glow: 'rgba(96, 165, 250, 0.45)'
+    top: [5, 8, 18],
+    bottom: [12, 28, 56],
+    wave1: [76, 138, 214, 0.16],
+    wave2: [138, 186, 232, 0.09],
+    wave3: [48, 102, 184, 0.13]
   },
   {
-    name: 'Classic Blue',
-    top: '#041126',
-    bottom: '#0b3875',
-    wave1: 'rgba(56, 189, 248, 0.24)',
-    wave2: 'rgba(224, 242, 254, 0.14)',
-    wave3: 'rgba(37, 99, 235, 0.18)',
-    glow: 'rgba(56, 189, 248, 0.5)'
+    top: [5, 11, 22],
+    bottom: [11, 44, 66],
+    wave1: [56, 156, 186, 0.15],
+    wave2: [126, 204, 214, 0.09],
+    wave3: [36, 116, 152, 0.12]
   },
   {
-    name: 'Emerald',
-    top: '#041410',
-    bottom: '#083f32',
-    wave1: 'rgba(52, 211, 153, 0.20)',
-    wave2: 'rgba(209, 250, 229, 0.12)',
-    wave3: 'rgba(16, 185, 129, 0.15)',
-    glow: 'rgba(52, 211, 153, 0.42)'
+    top: [8, 7, 20],
+    bottom: [26, 20, 58],
+    wave1: [112, 118, 214, 0.15],
+    wave2: [168, 162, 232, 0.09],
+    wave3: [76, 82, 174, 0.12]
   },
   {
-    name: 'Crimson',
-    top: '#14050a',
-    bottom: '#3f0c1d',
-    wave1: 'rgba(251, 113, 133, 0.20)',
-    wave2: 'rgba(255, 228, 230, 0.11)',
-    wave3: 'rgba(225, 29, 72, 0.16)',
-    glow: 'rgba(251, 113, 133, 0.42)'
+    top: [6, 14, 18],
+    bottom: [12, 42, 46],
+    wave1: [64, 168, 154, 0.14],
+    wave2: [132, 208, 192, 0.08],
+    wave3: [42, 124, 118, 0.11]
+  },
+  {
+    top: [12, 9, 16],
+    bottom: [38, 24, 44],
+    wave1: [148, 108, 178, 0.14],
+    wave2: [196, 164, 214, 0.08],
+    wave3: [104, 74, 138, 0.11]
   }
 ];
+
+function lerp(a, b, t) {
+  return a + (b - a) * t;
+}
+
+function easeInOutSine(t) {
+  return -(Math.cos(Math.PI * t) - 1) / 2;
+}
+
+function lerpRgb(c1, c2, t) {
+  return [
+    Math.round(lerp(c1[0], c2[0], t)),
+    Math.round(lerp(c1[1], c2[1], t)),
+    Math.round(lerp(c1[2], c2[2], t))
+  ];
+}
+
+function lerpRgba(c1, c2, t) {
+  const r = Math.round(lerp(c1[0], c2[0], t));
+  const g = Math.round(lerp(c1[1], c2[1], t));
+  const b = Math.round(lerp(c1[2], c2[2], t));
+  const a = lerp(c1[3], c2[3], t).toFixed(3);
+  return `rgba(${r}, ${g}, ${b}, ${a})`;
+}
 
 export class XmbWaveEngine {
   constructor(canvasId) {
     this.canvas = document.getElementById(canvasId);
     this.ctx = this.canvas.getContext('2d');
-    this.index = 0;
     this.t = 0;
+    this.colorClock = 0;
+    this.cycleDuration = 28; // seconds per smooth color transition
+    this.paletteIdx = 0;
     this.motes = [];
+    this.lastTimestamp = null;
+
     this.onResize();
     this.initMotes();
     window.addEventListener('resize', () => this.onResize());
     this.loop = this.loop.bind(this);
     requestAnimationFrame(this.loop);
-  }
-
-  get current() {
-    return PALETTES[this.index];
-  }
-
-  cyclePalette() {
-    this.index = (this.index + 1) % PALETTES.length;
-    document.documentElement.style.setProperty('--accent-glow', this.current.glow);
-    return this.current.name;
   }
 
   onResize() {
@@ -67,14 +85,34 @@ export class XmbWaveEngine {
   }
 
   initMotes() {
-    this.motes = Array.from({ length: 28 }, () => ({
+    this.motes = Array.from({ length: 24 }, () => ({
       x: Math.random() * window.innerWidth,
       y: Math.random() * window.innerHeight,
-      r: Math.random() * 1.5 + 0.5,
-      vx: (Math.random() - 0.5) * 0.15,
-      vy: -Math.random() * 0.18 - 0.04,
-      a: Math.random() * 0.4 + 0.1
+      r: Math.random() * 1.4 + 0.4,
+      vx: (Math.random() - 0.5) * 0.08,
+      vy: -Math.random() * 0.09 - 0.02,
+      a: Math.random() * 0.28 + 0.08
     }));
+  }
+
+  getBlendedPalette() {
+    const count = SOFT_PALETTES.length;
+    const progress = this.colorClock / this.cycleDuration;
+    const idxA = Math.floor(progress) % count;
+    const idxB = (idxA + 1) % count;
+    const rawFrac = progress - Math.floor(progress);
+    const blend = easeInOutSine(rawFrac);
+
+    const a = SOFT_PALETTES[idxA];
+    const b = SOFT_PALETTES[idxB];
+
+    return {
+      top: lerpRgb(a.top, b.top, blend),
+      bottom: lerpRgb(a.bottom, b.bottom, blend),
+      wave1: lerpRgba(a.wave1, b.wave1, blend),
+      wave2: lerpRgba(a.wave2, b.wave2, blend),
+      wave3: lerpRgba(a.wave3, b.wave3, blend)
+    };
   }
 
   drawWave(phase, amp, freq, yRatio, color, bandHeight) {
@@ -84,19 +122,19 @@ export class XmbWaveEngine {
     ctx.beginPath();
     ctx.moveTo(0, h);
 
-    for (let x = 0; x <= w; x += 16) {
+    for (let x = 0; x <= w; x += 18) {
       const y =
         centerY +
         Math.sin(x * freq + t + phase) * amp +
-        Math.cos(x * (freq * 0.5) - t * 0.65 + phase) * (amp * 0.4);
+        Math.cos(x * (freq * 0.48) - t * 0.55 + phase) * (amp * 0.38);
       ctx.lineTo(x, y);
     }
 
-    for (let x = w; x >= 0; x -= 16) {
+    for (let x = w; x >= 0; x -= 18) {
       const y =
         centerY +
-        Math.sin(x * freq + t + phase + 0.3) * amp +
-        Math.cos(x * (freq * 0.5) - t * 0.65 + phase) * (amp * 0.4) +
+        Math.sin(x * freq + t + phase + 0.32) * amp +
+        Math.cos(x * (freq * 0.48) - t * 0.55 + phase) * (amp * 0.38) +
         bandHeight;
       ctx.lineTo(x, y);
     }
@@ -122,19 +160,27 @@ export class XmbWaveEngine {
     }
   }
 
-  loop() {
-    this.t += 0.0075;
-    const p = this.current;
+  loop(timestamp) {
+    if (this.lastTimestamp === null) {
+      this.lastTimestamp = timestamp;
+    }
+    const dt = Math.min((timestamp - this.lastTimestamp) / 1000, 0.1);
+    this.lastTimestamp = timestamp;
 
+    // Slow, calm PS3-like wave drift
+    this.t += dt * 0.18;
+    this.colorClock += dt;
+
+    const pal = this.getBlendedPalette();
     const bg = this.ctx.createLinearGradient(0, 0, this.w * 0.35, this.h);
-    bg.addColorStop(0, p.top);
-    bg.addColorStop(1, p.bottom);
+    bg.addColorStop(0, `rgb(${pal.top[0]}, ${pal.top[1]}, ${pal.top[2]})`);
+    bg.addColorStop(1, `rgb(${pal.bottom[0]}, ${pal.bottom[1]}, ${pal.bottom[2]})`);
     this.ctx.fillStyle = bg;
     this.ctx.fillRect(0, 0, this.w, this.h);
 
-    this.drawWave(0.0, 52, 0.002, 0.52, p.wave1, 90);
-    this.drawWave(1.8, 40, 0.0026, 0.56, p.wave2, 58);
-    this.drawWave(3.5, 64, 0.0015, 0.48, p.wave3, 115);
+    this.drawWave(0.0, 46, 0.0018, 0.53, pal.wave1, 86);
+    this.drawWave(1.9, 34, 0.0023, 0.57, pal.wave2, 54);
+    this.drawWave(3.7, 56, 0.0014, 0.49, pal.wave3, 110);
 
     this.drawMotes();
     requestAnimationFrame(this.loop);
