@@ -14,7 +14,7 @@
     "online_status": "offline",
     "trophies_status": "full",
     "trophies_notes": "Все онлайн-трофеи и платина полностью достижимы. Статистика и ранги сохраняются.",
-    "last_checked": "2026-12-13T07:01:31.473Z",
+    "last_checked": "2026-12-13T07:04:04.198Z",
     "guide_url": "https://psone.online"
   },
   {
@@ -32,7 +32,7 @@
     "online_status": "offline",
     "trophies_status": "partial",
     "trophies_notes": "Работает подбор игроков, ранговые гонки и основные онлайн-трофеи; часть лидербордов в разработке.",
-    "last_checked": "2026-12-13T07:01:31.784Z",
+    "last_checked": "2026-12-13T07:04:04.525Z",
     "guide_url": "https://psone.online"
   },
   {
@@ -50,7 +50,7 @@
     "online_status": "offline",
     "trophies_status": "full",
     "trophies_notes": "Платина полностью достижима, работают ранги, кланы и пользовательские серверы.",
-    "last_checked": "2026-12-13T07:01:32.087Z",
+    "last_checked": "2026-12-13T07:04:04.849Z",
     "guide_url": "https://psone.online"
   },
   {
@@ -68,7 +68,7 @@
     "online_status": "online",
     "trophies_status": "full",
     "trophies_notes": "Требуется патч EBOOT.BIN (CFW/HEN). Все сетевые трофеи, уровни сообщества и платина работают.",
-    "last_checked": "2026-12-13T07:01:32.395Z",
+    "last_checked": "2026-12-13T07:04:05.183Z",
     "guide_url": "https://www.lbpunion.com/beacon"
   },
   {
@@ -87,7 +87,7 @@
     "online_status": "offline",
     "trophies_status": "full",
     "trophies_notes": "В игре нет чисто онлайн-трофеев, но сервер позволяет менять тенденцию мира и играть в коопе/PvP.",
-    "last_checked": "2026-12-13T07:01:32.395Z",
+    "last_checked": "2026-12-13T07:04:05.183Z",
     "guide_url": "https://thearchstones.com"
   }
 ]
