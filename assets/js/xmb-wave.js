@@ -1,49 +1,39 @@
-// PS3 Fat XMB Silk Ribbon Wave & Particle Engine
-const THEMES = [
+const PALETTES = [
   {
-    name: 'PS3 Midnight',
-    bgTop: '#060913',
-    bgBottom: '#102447',
-    ribbon1: 'rgba(95, 175, 255, 0.22)',
-    ribbon2: 'rgba(165, 220, 255, 0.14)',
-    ribbon3: 'rgba(55, 130, 240, 0.18)',
-    glow: 'rgba(110, 190, 255, 0.55)'
+    name: 'Midnight',
+    top: '#060913',
+    bottom: '#0e2140',
+    wave1: 'rgba(96, 165, 250, 0.20)',
+    wave2: 'rgba(186, 230, 253, 0.12)',
+    wave3: 'rgba(59, 130, 246, 0.16)',
+    glow: 'rgba(96, 165, 250, 0.45)'
   },
   {
-    name: 'Classic XMB Blue',
-    bgTop: '#041229',
-    bgBottom: '#0c3b7a',
-    ribbon1: 'rgba(80, 200, 255, 0.26)',
-    ribbon2: 'rgba(200, 240, 255, 0.16)',
-    ribbon3: 'rgba(40, 150, 255, 0.2)',
-    glow: 'rgba(80, 205, 255, 0.6)'
+    name: 'Classic Blue',
+    top: '#041126',
+    bottom: '#0b3875',
+    wave1: 'rgba(56, 189, 248, 0.24)',
+    wave2: 'rgba(224, 242, 254, 0.14)',
+    wave3: 'rgba(37, 99, 235, 0.18)',
+    glow: 'rgba(56, 189, 248, 0.5)'
   },
   {
-    name: 'Emerald Wave',
-    bgTop: '#041612',
-    bgBottom: '#0a4638',
-    ribbon1: 'rgba(65, 235, 180, 0.22)',
-    ribbon2: 'rgba(190, 255, 230, 0.14)',
-    ribbon3: 'rgba(30, 180, 135, 0.18)',
-    glow: 'rgba(65, 235, 180, 0.5)'
+    name: 'Emerald',
+    top: '#041410',
+    bottom: '#083f32',
+    wave1: 'rgba(52, 211, 153, 0.20)',
+    wave2: 'rgba(209, 250, 229, 0.12)',
+    wave3: 'rgba(16, 185, 129, 0.15)',
+    glow: 'rgba(52, 211, 153, 0.42)'
   },
   {
-    name: 'Crimson Velvet',
-    bgTop: '#16050a',
-    bgBottom: '#4a0e22',
-    ribbon1: 'rgba(255, 105, 145, 0.22)',
-    ribbon2: 'rgba(255, 200, 215, 0.13)',
-    ribbon3: 'rgba(215, 55, 100, 0.18)',
-    glow: 'rgba(255, 110, 150, 0.5)'
-  },
-  {
-    name: 'Gold Anniversary',
-    bgTop: '#141005',
-    bgBottom: '#45350c',
-    ribbon1: 'rgba(255, 210, 95, 0.22)',
-    ribbon2: 'rgba(255, 245, 200, 0.14)',
-    ribbon3: 'rgba(215, 165, 45, 0.18)',
-    glow: 'rgba(255, 210, 95, 0.5)'
+    name: 'Crimson',
+    top: '#14050a',
+    bottom: '#3f0c1d',
+    wave1: 'rgba(251, 113, 133, 0.20)',
+    wave2: 'rgba(255, 228, 230, 0.11)',
+    wave3: 'rgba(225, 29, 72, 0.16)',
+    glow: 'rgba(251, 113, 133, 0.42)'
   }
 ];
 
@@ -51,61 +41,64 @@ export class XmbWaveEngine {
   constructor(canvasId) {
     this.canvas = document.getElementById(canvasId);
     this.ctx = this.canvas.getContext('2d');
-    this.themeIndex = 0;
-    this.time = 0;
-    this.particles = [];
-    this.resize();
-    this.initParticles();
-    window.addEventListener('resize', () => this.resize());
-    this.animate = this.animate.bind(this);
-    requestAnimationFrame(this.animate);
+    this.index = 0;
+    this.t = 0;
+    this.motes = [];
+    this.onResize();
+    this.initMotes();
+    window.addEventListener('resize', () => this.onResize());
+    this.loop = this.loop.bind(this);
+    requestAnimationFrame(this.loop);
   }
 
-  get currentTheme() {
-    return THEMES[this.themeIndex];
+  get current() {
+    return PALETTES[this.index];
   }
 
-  nextTheme() {
-    this.themeIndex = (this.themeIndex + 1) % THEMES.length;
-    document.documentElement.style.setProperty('--accent-glow', this.currentTheme.glow);
-    return this.currentTheme.name;
+  cyclePalette() {
+    this.index = (this.index + 1) % PALETTES.length;
+    document.documentElement.style.setProperty('--accent-glow', this.current.glow);
+    return this.current.name;
   }
 
-  resize() {
-    this.width = this.canvas.width = window.innerWidth;
-    this.height = this.canvas.height = window.innerHeight;
+  onResize() {
+    this.w = this.canvas.width = window.innerWidth;
+    this.h = this.canvas.height = window.innerHeight;
   }
 
-  initParticles() {
-    this.particles = Array.from({ length: 42 }, () => ({
+  initMotes() {
+    this.motes = Array.from({ length: 28 }, () => ({
       x: Math.random() * window.innerWidth,
       y: Math.random() * window.innerHeight,
-      r: Math.random() * 1.8 + 0.5,
-      vx: (Math.random() - 0.5) * 0.22,
-      vy: -Math.random() * 0.25 - 0.05,
-      alpha: Math.random() * 0.55 + 0.15
+      r: Math.random() * 1.5 + 0.5,
+      vx: (Math.random() - 0.5) * 0.15,
+      vy: -Math.random() * 0.18 - 0.04,
+      a: Math.random() * 0.4 + 0.1
     }));
   }
 
-  drawRibbon(offsetPhase, amplitude, frequency, yCenterRatio, color, thickness) {
-    const ctx = this.ctx;
-    const w = this.width;
-    const h = this.height;
-    const baseY = h * yCenterRatio;
+  drawWave(phase, amp, freq, yRatio, color, bandHeight) {
+    const { ctx, w, h, t } = this;
+    const centerY = h * yRatio;
 
     ctx.beginPath();
     ctx.moveTo(0, h);
 
-    for (let x = 0; x <= w; x += 14) {
-      const wave1 = Math.sin(x * frequency + this.time + offsetPhase) * amplitude;
-      const wave2 = Math.cos(x * (frequency * 0.55) - this.time * 0.7 + offsetPhase) * (amplitude * 0.45);
-      ctx.lineTo(x, baseY + wave1 + wave2);
+    for (let x = 0; x <= w; x += 16) {
+      const y =
+        centerY +
+        Math.sin(x * freq + t + phase) * amp +
+        Math.cos(x * (freq * 0.5) - t * 0.65 + phase) * (amp * 0.4);
+      ctx.lineTo(x, y);
     }
 
-    for (let x = w; x >= 0; x -= 14) {
-      const wave1 = Math.sin(x * frequency + this.time + offsetPhase + 0.35) * amplitude;
-      const wave2 = Math.cos(x * (frequency * 0.55) - this.time * 0.7 + offsetPhase) * (amplitude * 0.45);
-      ctx.lineTo(x, baseY + wave1 + wave2 + thickness);
+    for (let x = w; x >= 0; x -= 16) {
+      const y =
+        centerY +
+        Math.sin(x * freq + t + phase + 0.3) * amp +
+        Math.cos(x * (freq * 0.5) - t * 0.65 + phase) * (amp * 0.4) +
+        bandHeight;
+      ctx.lineTo(x, y);
     }
 
     ctx.closePath();
@@ -113,43 +106,37 @@ export class XmbWaveEngine {
     ctx.fill();
   }
 
-  drawParticles() {
-    const ctx = this.ctx;
-    for (const p of this.particles) {
-      p.x += p.vx;
-      p.y += p.vy;
-
-      if (p.y < -10) {
-        p.y = this.height + 10;
-        p.x = Math.random() * this.width;
+  drawMotes() {
+    const { ctx, motes, w, h } = this;
+    for (const m of motes) {
+      m.x += m.vx;
+      m.y += m.vy;
+      if (m.y < -10) {
+        m.y = h + 10;
+        m.x = Math.random() * w;
       }
-      if (p.x < -10) p.x = this.width + 10;
-      if (p.x > this.width + 10) p.x = -10;
-
       ctx.beginPath();
-      ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
-      ctx.fillStyle = `rgba(255, 255, 255, ${p.alpha})`;
+      ctx.arc(m.x, m.y, m.r, 0, Math.PI * 2);
+      ctx.fillStyle = `rgba(255, 255, 255, ${m.a})`;
       ctx.fill();
     }
   }
 
-  animate() {
-    this.time += 0.0085;
-    const theme = this.currentTheme;
+  loop() {
+    this.t += 0.0075;
+    const p = this.current;
 
-    const grad = this.ctx.createLinearGradient(0, 0, this.width * 0.4, this.height);
-    grad.addColorStop(0, theme.bgTop);
-    grad.addColorStop(1, theme.bgBottom);
-    this.ctx.fillStyle = grad;
-    this.ctx.fillRect(0, 0, this.width, this.height);
+    const bg = this.ctx.createLinearGradient(0, 0, this.w * 0.35, this.h);
+    bg.addColorStop(0, p.top);
+    bg.addColorStop(1, p.bottom);
+    this.ctx.fillStyle = bg;
+    this.ctx.fillRect(0, 0, this.w, this.h);
 
-    // Three layered silk ribbons inspired by PS3 Fat XMB
-    this.drawRibbon(0.0, 56, 0.0021, 0.52, theme.ribbon1, 95);
-    this.drawRibbon(1.9, 44, 0.0027, 0.56, theme.ribbon2, 65);
-    this.drawRibbon(3.6, 68, 0.0016, 0.48, theme.ribbon3, 120);
+    this.drawWave(0.0, 52, 0.002, 0.52, p.wave1, 90);
+    this.drawWave(1.8, 40, 0.0026, 0.56, p.wave2, 58);
+    this.drawWave(3.5, 64, 0.0015, 0.48, p.wave3, 115);
 
-    this.drawParticles();
-
-    requestAnimationFrame(this.animate);
+    this.drawMotes();
+    requestAnimationFrame(this.loop);
   }
 }
