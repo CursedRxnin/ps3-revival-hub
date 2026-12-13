@@ -2,10 +2,7 @@
   {
     "id": "killzone-2",
     "title": "Killzone 2",
-    "serials": [
-      "BCES00081",
-      "BCUS98116"
-    ],
+    "serials": ["BCES00081", "BCUS98116"],
     "project": "PS Rewired",
     "dns_primary": "67.222.156.250",
     "dns_secondary": "1.1.1.1",
@@ -13,17 +10,14 @@
     "requires_cfw": false,
     "online_status": "online",
     "trophies_status": "full",
-    "trophies_notes": "Поддерживается через PS Rewired на OFW; актуальность сетевых функций и трофеев проверяй по гайду проекта.",
-    "last_checked": "2026-12-13T07:07:21.210Z",
+    "trophies_notes": "Supported via PS Rewired on stock OFW. Check the project guide for current online status and trophy details.",
+    "last_checked": "2026-12-13T08:04:00Z",
     "guide_url": "https://psrewired.com/guides/ps3"
   },
   {
     "id": "motorstorm-pacific-rift",
     "title": "MotorStorm: Pacific Rift",
-    "serials": [
-      "BCES00129",
-      "BCUS98155"
-    ],
+    "serials": ["BCES00129", "BCUS98155"],
     "project": "PS Rewired",
     "dns_primary": "67.222.156.250",
     "dns_secondary": "1.1.1.1",
@@ -31,18 +25,14 @@
     "requires_cfw": false,
     "online_status": "partial",
     "trophies_status": "partial",
-    "trophies_notes": "Поддерживается через PS Rewired на OFW; состав рабочих режимов и трофеев уточняй в инструкции проекта.",
-    "last_checked": "2026-12-13T07:07:21.240Z",
+    "trophies_notes": "Supported via PS Rewired on stock OFW. See the project guide for active modes and trophy availability.",
+    "last_checked": "2026-12-13T08:04:00Z",
     "guide_url": "https://psrewired.com/guides/ps3"
   },
   {
     "id": "warhawk",
     "title": "Warhawk",
-    "serials": [
-      "BCES00008",
-      "BCUS98117",
-      "NPEA03017"
-    ],
+    "serials": ["BCES00008", "BCUS98117", "NPEA03017"],
     "project": "PSONE",
     "dns_primary": "185.194.142.4",
     "dns_secondary": "1.1.1.1",
@@ -50,17 +40,14 @@
     "requires_cfw": false,
     "online_status": "online",
     "trophies_status": "full",
-    "trophies_notes": "Поддерживается через PSONE на OFW; детали подключения и актуальный статус серверов смотри в гайде проекта.",
-    "last_checked": "2026-12-13T07:07:21.267Z",
+    "trophies_notes": "Supported via PSONE on stock OFW. Follow the PSONE guide for network setup and server info.",
+    "last_checked": "2026-12-13T08:04:00Z",
     "guide_url": "https://www.psone.online/getting-started"
   },
   {
     "id": "littlebigplanet-2",
     "title": "LittleBigPlanet 2",
-    "serials": [
-      "BCES00850",
-      "BCUS98245"
-    ],
+    "serials": ["BCES00850", "BCUS98245"],
     "project": "Beacon / Project Lighthouse",
     "dns_primary": "Custom Patch",
     "dns_secondary": "—",
@@ -68,18 +55,14 @@
     "requires_cfw": true,
     "online_status": "online",
     "trophies_status": "full",
-    "trophies_notes": "Требуется патч игры (CFW/HEN); статус сетевых функций и трофеев сверяй с документацией проекта.",
-    "last_checked": "2026-12-13T07:07:21.403Z",
+    "trophies_notes": "Requires a custom game patch on CFW or HEN. Check Beacon documentation for setup and online features.",
+    "last_checked": "2026-12-13T08:04:00Z",
     "guide_url": "https://www.lbpunion.com/beacon"
   },
   {
     "id": "demons-souls",
     "title": "Demon's Souls",
-    "serials": [
-      "BLES00932",
-      "BLUS30443",
-      "BCJS30022"
-    ],
+    "serials": ["BLES00932", "BLUS30443", "BCJS30022"],
     "project": "The Archstones",
     "dns_primary": "142.93.245.186",
     "dns_secondary": "1.1.1.1",
@@ -87,8 +70,8 @@
     "requires_cfw": false,
     "online_status": "online",
     "trophies_status": "full",
-    "trophies_notes": "Сервер The Archstones настраивается через DNS `142.93.245.186` на PS3 (OFW); сетевые возможности и тенденции миров описаны на сайте проекта.",
-    "last_checked": "2026-12-13T07:07:21.403Z",
+    "trophies_notes": "Connect via DNS 142.93.245.186 on stock OFW. World tendency controls and online play are available.",
+    "last_checked": "2026-12-13T08:04:00Z",
     "guide_url": "https://thearchstones.com/serverinfo.html"
   }
 ]
