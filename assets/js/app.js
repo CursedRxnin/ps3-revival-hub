@@ -73,7 +73,7 @@ const FALLBACK_GAMES = [
   }
 ];
 
-const waveEngine = new XmbWaveEngine('xmb-canvas');
+new XmbWaveEngine('xmb-canvas');
 
 let games = [];
 let selectedId = null;
@@ -85,12 +85,11 @@ const filters = {
   online: false
 };
 
-const railEl = document.getElementById('discRail');
-const folioEl = document.getElementById('folioCard');
-const queueEl = document.getElementById('queueList');
+const stripEl = document.getElementById('discStrip');
+const folioEl = document.getElementById('folioPanel');
 const projectSelect = document.getElementById('projectSelect');
 
-function formatStamp(iso) {
+function formatDate(iso) {
   if (!iso) return 'N/A';
   const dt = new Date(iso);
   if (isNaN(dt.getTime())) return iso;
@@ -103,25 +102,25 @@ function formatStamp(iso) {
   });
 }
 
-function ledClass(status) {
-  if (status === 'online') return 'led-online';
-  if (status === 'partial') return 'led-partial';
-  return 'led-offline';
+function dotClass(status) {
+  if (status === 'online') return 'dot-online';
+  if (status === 'partial') return 'dot-partial';
+  return 'dot-offline';
 }
 
-function pillClass(status) {
-  if (status === 'online') return 'sp-online';
-  if (status === 'partial') return 'sp-partial';
-  return 'sp-offline';
+function badgeClass(status) {
+  if (status === 'online') return 'sb-online';
+  if (status === 'partial') return 'sb-partial';
+  return 'sb-offline';
 }
 
-function trophyHtml(status) {
-  if (status === 'full') return `<span class="badge b-full">Platinum Obtainable</span>`;
-  if (status === 'partial') return `<span class="badge b-part">Partial Trophies</span>`;
-  return `<span class="badge b-none">No Online Trophies</span>`;
+function trophyTag(status) {
+  if (status === 'full') return `<span class="tag tag-plat">Platinum Obtainable</span>`;
+  if (status === 'partial') return `<span class="tag tag-part">Partial Trophies</span>`;
+  return `<span class="tag tag-none">No Online Trophies</span>`;
 }
 
-function getFiltered() {
+function getFilteredGames() {
   const q = filters.search.trim().toLowerCase();
   return games.filter((g) => {
     const matchText =
@@ -137,29 +136,28 @@ function getFiltered() {
   });
 }
 
-function buildProjectSelect() {
+function populateProjectFilter() {
   projectSelect.innerHTML = '<option value="all">All Projects</option>';
-  [...new Set(games.map((g) => g.project))].sort().forEach((p) => {
+  [...new Set(games.map((g) => g.project))].sort().forEach((proj) => {
     const opt = document.createElement('option');
-    opt.value = p;
-    opt.textContent = p;
+    opt.value = proj;
+    opt.textContent = proj;
     projectSelect.appendChild(opt);
   });
 }
 
-function updateCounters() {
-  document.getElementById('cntTotal').textContent = games.length;
-  document.getElementById('cntOnline').textContent = games.filter((g) => g.online_status === 'online').length;
-  document.getElementById('cntPlat').textContent = games.filter((g) => g.trophies_status === 'full').length;
+function updateSummary() {
+  document.getElementById('sumTotal').textContent = games.length;
+  document.getElementById('sumOnline').textContent = games.filter((g) => g.online_status === 'online').length;
+  document.getElementById('sumPlatinum').textContent = games.filter((g) => g.trophies_status === 'full').length;
 }
 
-function renderAll() {
-  const list = getFiltered();
+function renderView() {
+  const list = getFilteredGames();
 
   if (!list.length) {
-    railEl.innerHTML = '';
-    queueEl.innerHTML = '';
-    folioEl.innerHTML = `<div style="color:var(--ink-dim); text-align:center; padding:32px;">No titles match your filters.</div>`;
+    stripEl.innerHTML = '';
+    folioEl.innerHTML = `<div class="empty-notice">No titles match the selected filters.</div>`;
     return;
   }
 
@@ -167,100 +165,85 @@ function renderAll() {
     selectedId = list[0].id;
   }
 
-  const active = list.find((g) => g.id === selectedId) || list[0];
+  const current = list.find((g) => g.id === selectedId) || list[0];
 
-  railEl.innerHTML = list.map((g) => {
-    const serial = g.serials && g.serials[0] ? g.serials[0] : 'PS3';
-    return `
-      <button class="disc-tab ${g.id === active.id ? 'selected' : ''}" data-pick="${g.id}">
-        <div class="disc-tab-top">
-          <span>${serial}</span>
-          <span class="led ${ledClass(g.online_status)}"></span>
-        </div>
-        <div class="disc-tab-name">${g.title}</div>
-      </button>
-    `;
-  }).join('');
+  stripEl.innerHTML = list.map((g) => `
+    <button class="disc-pill ${g.id === current.id ? 'active' : ''}" data-select="${g.id}">
+      <span class="dot ${dotClass(g.online_status)}"></span>
+      <span>${g.title}</span>
+    </button>
+  `).join('');
 
-  const isIp = /^\d+\.\d+\.\d+\.\d+$/.test(active.dns_primary);
-  const serialTags = (active.serials || []).map((s) => `<span class="serial-tag">${s}</span>`).join('');
-  const statusLabel = active.online_status.toUpperCase();
+  const isIp = /^\d+\.\d+\.\d+\.\d+$/.test(current.dns_primary);
+  const serialsHtml = (current.serials || [])
+    .map((s) => `<span class="serial-code">${s}</span>`)
+    .join('');
 
   folioEl.innerHTML = `
-    <div>
-      <div class="folio-head">
-        <div>
-          <div class="folio-project">${active.project}</div>
-          <h2 class="folio-title">${active.title}</h2>
-        </div>
-        <span class="status-pill ${pillClass(active.online_status)}">
-          <span class="led ${ledClass(active.online_status)}"></span>
-          ${statusLabel}
-        </span>
+    <div class="folio-top">
+      <div>
+        <div class="folio-project">${current.project}</div>
+        <h2 class="folio-title">${current.title}</h2>
       </div>
-
-      <div class="serials">${serialTags}</div>
-
-      <div class="badges">
-        ${
-          active.requires_cfw
-            ? `<span class="badge b-cfw">CFW / HEN Required</span>`
-            : `<span class="badge b-ofw">Stock OFW Ready</span>`
-        }
-        ${trophyHtml(active.trophies_status)}
-      </div>
-
-      <p class="folio-notes">${active.trophies_notes || ''}</p>
+      <span class="status-badge ${badgeClass(current.online_status)}">
+        <span class="dot ${dotClass(current.online_status)}"></span>
+        ${current.online_status.charAt(0).toUpperCase() + current.online_status.slice(1)}
+      </span>
     </div>
 
-    <div>
-      <div class="dns-box">
-        <div class="dns-row">
+    <div class="folio-body">
+      <div>
+        <div class="meta-tags">
+          ${
+            current.requires_cfw
+              ? `<span class="tag tag-cfw">CFW / HEN Required</span>`
+              : `<span class="tag tag-ofw">Stock OFW Ready</span>`
+          }
+          ${trophyTag(current.trophies_status)}
+        </div>
+
+        <div class="serial-list">${serialsHtml}</div>
+
+        <p class="folio-notes">${current.trophies_notes || ''}</p>
+      </div>
+
+      <div class="connection-box">
+        <div class="conn-row">
           <div>
-            <div class="dns-lbl">Primary DNS</div>
-            <div class="dns-addr">${active.dns_primary}</div>
+            <div class="conn-label">Primary DNS</div>
+            <div class="conn-value">${current.dns_primary}</div>
           </div>
           ${
             isIp
-              ? `<button class="copy-btn" data-copy="${active.dns_primary}">Copy</button>`
-              : `<span class="dns-lbl">PATCH</span>`
+              ? `<button class="copy-btn" data-copy="${current.dns_primary}">Copy</button>`
+              : `<span class="conn-label">Patch</span>`
           }
         </div>
         ${
-          active.dns_secondary && active.dns_secondary !== '—'
+          current.dns_secondary && current.dns_secondary !== '—'
             ? `
-          <div class="dns-row">
+          <div class="conn-row">
             <div>
-              <div class="dns-lbl">Secondary DNS</div>
-              <div class="dns-addr">${active.dns_secondary}</div>
+              <div class="conn-label">Secondary DNS</div>
+              <div class="conn-value">${current.dns_secondary}</div>
             </div>
-            <button class="copy-btn" data-copy="${active.dns_secondary}">Copy</button>
+            <button class="copy-btn" data-copy="${current.dns_secondary}">Copy</button>
           </div>
         `
             : ''
         }
       </div>
+    </div>
 
-      <div class="folio-foot">
-        <span>Checked: ${formatStamp(active.last_checked)}</span>
-        ${
-          active.guide_url
-            ? `<a href="${active.guide_url}" target="_blank" rel="noopener" class="guide-ref">Setup Guide ↗</a>`
-            : ''
-        }
-      </div>
+    <div class="folio-footer">
+      <span>Last checked: ${formatDate(current.last_checked)}</span>
+      ${
+        current.guide_url
+          ? `<a href="${current.guide_url}" target="_blank" rel="noopener" class="guide-link">Setup Guide ↗</a>`
+          : ''
+      }
     </div>
   `;
-
-  queueEl.innerHTML = `<div class="queue-heading">Titles in View (${list.length})</div>` + list.map((g) => `
-    <div class="queue-item ${g.id === active.id ? 'active' : ''}" data-pick="${g.id}">
-      <div>
-        <div class="q-title">${g.title}</div>
-        <div class="q-sub">${g.project} • ${g.requires_cfw ? 'CFW/HEN' : 'OFW'}</div>
-      </div>
-      <span class="led ${ledClass(g.online_status)}"></span>
-    </div>
-  `).join('');
 }
 
 async function init() {
@@ -273,24 +256,16 @@ async function init() {
   } catch (_) {
     games = [...FALLBACK_GAMES];
   }
-  buildProjectSelect();
-  updateCounters();
-  renderAll();
+  populateProjectFilter();
+  updateSummary();
+  renderView();
 }
 
-folioEl.addEventListener('mousemove', (e) => {
-  const rect = folioEl.getBoundingClientRect();
-  const x = ((e.clientX - rect.left) / rect.width) * 100;
-  const y = ((e.clientY - rect.top) / rect.height) * 100;
-  folioEl.style.setProperty('--mx', `${x}%`);
-  folioEl.style.setProperty('--my', `${y}%`);
-});
-
 document.addEventListener('click', (e) => {
-  const pick = e.target.closest('[data-pick]');
+  const pick = e.target.closest('[data-select]');
   if (pick) {
-    selectedId = pick.dataset.pick;
-    renderAll();
+    selectedId = pick.dataset.select;
+    renderView();
     return;
   }
 
@@ -310,27 +285,27 @@ document.addEventListener('click', (e) => {
   if (e.target.dataset.close) {
     document.getElementById(e.target.dataset.close).classList.remove('open');
   }
-  if (e.target.classList.contains('modal-bg')) {
+  if (e.target.classList.contains('modal-backdrop')) {
     e.target.classList.remove('open');
   }
 });
 
 document.getElementById('searchInput').addEventListener('input', (e) => {
   filters.search = e.target.value;
-  renderAll();
+  renderView();
 });
 
 projectSelect.addEventListener('change', (e) => {
   filters.project = e.target.value;
-  renderAll();
+  renderView();
 });
 
-document.querySelectorAll('.chip-toggle').forEach((btn) => {
-  btn.addEventListener('click', () => {
-    const k = btn.dataset.filter;
-    btn.classList.toggle('active');
-    filters[k] = btn.classList.contains('active');
-    renderAll();
+document.querySelectorAll('.filter-chip').forEach((chip) => {
+  chip.addEventListener('click', () => {
+    const key = chip.dataset.filter;
+    chip.classList.toggle('active');
+    filters[key] = chip.classList.contains('active');
+    renderView();
   });
 });
 
@@ -372,9 +347,9 @@ document.getElementById('addGameForm').addEventListener('submit', (e) => {
 
   games.unshift(entry);
   selectedId = entry.id;
-  buildProjectSelect();
-  updateCounters();
-  renderAll();
+  populateProjectFilter();
+  updateSummary();
+  renderView();
 
   document.getElementById('jsonOut').textContent = JSON.stringify(entry, null, 2);
   document.getElementById('jsonWrap').style.display = 'block';
