@@ -1,1214 +1,166 @@
 <!DOCTYPE html>
-<html lang="ru">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>PS3 Revival & Trophy Hub — База возрожденных серверов PlayStation 3</title>
+  <title>PS3 Revival & Trophy Hub — XMB Edition</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    :root {
-      --bg-main: #090d16;
-      --bg-card: #111827;
-      --bg-card-hover: #162033;
-      --bg-input: #0d1320;
-      --border: #1e293b;
-      --border-light: #334155;
-      --text-primary: #f8fafc;
-      --text-secondary: #94a3b8;
-      --text-muted: #64748b;
-      --accent-blue: #3b82f6;
-      --accent-blue-hover: #2563eb;
-      --accent-cyan: #06b6d4;
-      --status-green: #10b981;
-      --status-green-bg: rgba(16, 185, 129, 0.12);
-      --status-yellow: #f59e0b;
-      --status-yellow-bg: rgba(245, 158, 11, 0.12);
-      --status-red: #ef4444;
-      --status-red-bg: rgba(239, 68, 68, 0.12);
-      --status-purple: #a855f7;
-      --status-purple-bg: rgba(168, 85, 247, 0.12);
-      --radius-lg: 14px;
-      --radius-md: 10px;
-      --radius-sm: 6px;
-    }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    body {
-      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-      background-color: var(--bg-main);
-      color: var(--text-primary);
-      line-height: 1.5;
-      min-height: 100vh;
-      background-image:
-        radial-gradient(circle at 15% 0%, rgba(59, 130, 246, 0.14), transparent 35%),
-        radial-gradient(circle at 85% 10%, rgba(6, 182, 212, 0.1), transparent 35%);
-    }
-
-    .container {
-      max-width: 1200px;
-      margin: 0 auto;
-      padding: 0 20px;
-    }
-
-    header {
-      border-bottom: 1px solid var(--border);
-      background: rgba(9, 13, 22, 0.85);
-      backdrop-filter: blur(12px);
-      position: sticky;
-      top: 0;
-      z-index: 50;
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      height: 68px;
-      gap: 16px;
-    }
-
-    .logo {
-      display: flex;
-      align-items: center;
-      gap: 12px;
-      text-decoration: none;
-      color: var(--text-primary);
-    }
-
-    .logo-badge {
-      background: linear-gradient(135deg, #2563eb, #06b6d4);
-      color: #fff;
-      font-weight: 700;
-      font-size: 13px;
-      padding: 6px 10px;
-      border-radius: 8px;
-      letter-spacing: 0.5px;
-      box-shadow: 0 4px 14px rgba(37, 99, 235, 0.35);
-    }
-
-    .logo-text h1 {
-      font-size: 17px;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-    }
-
-    .logo-text span {
-      font-size: 12px;
-      color: var(--text-secondary);
-      display: block;
-    }
-
-    .header-actions {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-    }
-
-    .btn {
-      display: inline-flex;
-      align-items: center;
-      justify-content: center;
-      gap: 8px;
-      padding: 9px 15px;
-      border-radius: var(--radius-md);
-      font-size: 13px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.18s ease;
-      border: 1px solid transparent;
-      font-family: inherit;
-      text-decoration: none;
-    }
-
-    .btn-secondary {
-      background: var(--bg-card);
-      color: var(--text-primary);
-      border-color: var(--border-light);
-    }
-
-    .btn-secondary:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--accent-blue);
-    }
-
-    .btn-primary {
-      background: var(--accent-blue);
-      color: #fff;
-    }
-
-    .btn-primary:hover {
-      background: var(--accent-blue-hover);
-    }
-
-    .hero {
-      padding: 40px 0 28px;
-    }
-
-    .hero-top {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-end;
-      flex-wrap: wrap;
-      gap: 24px;
-      margin-bottom: 28px;
-    }
-
-    .hero-title {
-      max-width: 660px;
-    }
-
-    .hero-title h2 {
-      font-size: clamp(24px, 4vw, 34px);
-      font-weight: 700;
-      letter-spacing: -0.03em;
-      line-height: 1.2;
-      margin-bottom: 10px;
-    }
-
-    .hero-title p {
-      color: var(--text-secondary);
-      font-size: 15px;
-    }
-
-    .sync-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      margin-top: 10px;
-      font-size: 12px;
-      color: var(--text-secondary);
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      padding: 5px 10px;
-      border-radius: 999px;
-    }
-
-    .stats-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .stat-box {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 12px 16px;
-      min-width: 120px;
-    }
-
-    .stat-box .num {
-      font-size: 20px;
-      font-weight: 700;
-      color: var(--text-primary);
-      display: block;
-    }
-
-    .stat-box .label {
-      font-size: 12px;
-      color: var(--text-secondary);
-    }
-
-    .controls-panel {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 18px;
-      margin-bottom: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 14px;
-    }
-
-    .search-row {
-      display: flex;
-      gap: 12px;
-      flex-wrap: wrap;
-    }
-
-    .search-input-wrap {
-      position: relative;
-      flex: 1;
-      min-width: 240px;
-    }
-
-    .search-input-wrap svg {
-      position: absolute;
-      left: 14px;
-      top: 50%;
-      transform: translateY(-50%);
-      color: var(--text-muted);
-      pointer-events: none;
-    }
-
-    .search-input {
-      width: 100%;
-      background: var(--bg-input);
-      border: 1px solid var(--border-light);
-      color: var(--text-primary);
-      padding: 11px 14px 11px 40px;
-      border-radius: var(--radius-md);
-      font-size: 14px;
-      font-family: inherit;
-      outline: none;
-      transition: border-color 0.15s;
-    }
-
-    .search-input:focus {
-      border-color: var(--accent-blue);
-    }
-
-    .select-filter {
-      background: var(--bg-input);
-      border: 1px solid var(--border-light);
-      color: var(--text-primary);
-      padding: 10px 14px;
-      border-radius: var(--radius-md);
-      font-size: 13px;
-      font-family: inherit;
-      outline: none;
-      cursor: pointer;
-    }
-
-    .filter-pills {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-      align-items: center;
-    }
-
-    .filter-label {
-      font-size: 12px;
-      color: var(--text-muted);
-      margin-right: 4px;
-      font-weight: 500;
-    }
-
-    .pill {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      color: var(--text-secondary);
-      padding: 6px 12px;
-      border-radius: 999px;
-      font-size: 12px;
-      font-weight: 500;
-      cursor: pointer;
-      transition: all 0.15s;
-      user-select: none;
-    }
-
-    .pill:hover {
-      border-color: var(--border-light);
-      color: var(--text-primary);
-    }
-
-    .pill.active {
-      background: rgba(59, 130, 246, 0.16);
-      border-color: var(--accent-blue);
-      color: #60a5fa;
-    }
-
-    .games-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(350px, 1fr));
-      gap: 18px;
-      padding-bottom: 60px;
-    }
-
-    .game-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-lg);
-      padding: 20px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 16px;
-      transition: transform 0.18s ease, border-color 0.18s ease, box-shadow 0.18s ease;
-    }
-
-    .game-card:hover {
-      transform: translateY(-2px);
-      border-color: var(--border-light);
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
-    }
-
-    .card-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 12px;
-    }
-
-    .game-title {
-      font-size: 18px;
-      font-weight: 700;
-      color: var(--text-primary);
-      margin-bottom: 4px;
-    }
-
-    .game-meta {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 6px;
-      align-items: center;
-      font-size: 12px;
-      color: var(--text-secondary);
-    }
-
-    .serial-tag {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 11px;
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      padding: 2px 6px;
-      border-radius: 4px;
-      color: var(--text-secondary);
-    }
-
-    .status-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 6px;
-      padding: 4px 10px;
-      border-radius: 999px;
-      font-size: 11px;
-      font-weight: 600;
-      white-space: nowrap;
-    }
-
-    .status-dot {
-      width: 7px;
-      height: 7px;
-      border-radius: 50%;
-    }
-
-    .status-online {
-      background: var(--status-green-bg);
-      color: var(--status-green);
-    }
-    .status-online .status-dot {
-      background: var(--status-green);
-      box-shadow: 0 0 8px var(--status-green);
-    }
-
-    .status-partial {
-      background: var(--status-yellow-bg);
-      color: var(--status-yellow);
-    }
-    .status-partial .status-dot {
-      background: var(--status-yellow);
-    }
-
-    .status-offline {
-      background: var(--status-red-bg);
-      color: var(--status-red);
-    }
-    .status-offline .status-dot {
-      background: var(--status-red);
-    }
-
-    .badges-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 8px;
-    }
-
-    .info-chip {
-      font-size: 12px;
-      font-weight: 500;
-      padding: 4px 9px;
-      border-radius: var(--radius-sm);
-      display: inline-flex;
-      align-items: center;
-      gap: 5px;
-    }
-
-    .chip-ofw {
-      background: rgba(6, 182, 212, 0.12);
-      color: #22d3ee;
-      border: 1px solid rgba(6, 182, 212, 0.25);
-    }
-
-    .chip-cfw {
-      background: var(--status-purple-bg);
-      color: #c084fc;
-      border: 1px solid rgba(168, 85, 247, 0.25);
-    }
-
-    .chip-trophy-full {
-      background: var(--status-green-bg);
-      color: #34d399;
-      border: 1px solid rgba(16, 185, 129, 0.25);
-    }
-
-    .chip-trophy-partial {
-      background: var(--status-yellow-bg);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.25);
-    }
-
-    .chip-trophy-none {
-      background: var(--status-red-bg);
-      color: #f87171;
-      border: 1px solid rgba(239, 68, 68, 0.25);
-    }
-
-    .trophy-notes {
-      font-size: 13px;
-      color: var(--text-secondary);
-      background: rgba(15, 23, 42, 0.6);
-      padding: 10px 12px;
-      border-radius: var(--radius-md);
-      border-left: 3px solid var(--border-light);
-    }
-
-    .dns-box {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-md);
-      padding: 10px 12px;
-      display: flex;
-      flex-direction: column;
-      gap: 8px;
-    }
-
-    .dns-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      gap: 8px;
-    }
-
-    .dns-label {
-      font-size: 11px;
-      color: var(--text-muted);
-      text-transform: uppercase;
-      letter-spacing: 0.04em;
-    }
-
-    .dns-value {
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 13px;
-      font-weight: 600;
-      color: #e2e8f0;
-    }
-
-    .copy-btn {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      color: var(--text-secondary);
-      padding: 4px 9px;
-      border-radius: 6px;
-      font-size: 11px;
-      font-weight: 600;
-      cursor: pointer;
-      transition: all 0.15s;
-      font-family: inherit;
-    }
-
-    .copy-btn:hover {
-      color: var(--text-primary);
-      border-color: var(--accent-blue);
-    }
-
-    .copy-btn.copied {
-      background: var(--status-green-bg);
-      border-color: var(--status-green);
-      color: var(--status-green);
-    }
-
-    .card-footer {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      padding-top: 10px;
-      border-top: 1px solid var(--border);
-      font-size: 12px;
-      color: var(--text-muted);
-    }
-
-    .guide-link {
-      color: #60a5fa;
-      text-decoration: none;
-      font-weight: 600;
-      display: inline-flex;
-      align-items: center;
-      gap: 4px;
-    }
-
-    .guide-link:hover {
-      text-decoration: underline;
-    }
-
-    .empty-state {
-      grid-column: 1 / -1;
-      text-align: center;
-      padding: 60px 20px;
-      background: var(--bg-card);
-      border: 1px dashed var(--border-light);
-      border-radius: var(--radius-lg);
-      color: var(--text-secondary);
-    }
-
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(0, 0, 0, 0.72);
-      backdrop-filter: blur(4px);
-      display: none;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-      z-index: 100;
-    }
-
-    .modal-backdrop.open {
-      display: flex;
-    }
-
-    .modal {
-      background: var(--bg-card);
-      border: 1px solid var(--border-light);
-      border-radius: var(--radius-lg);
-      max-width: 600px;
-      width: 100%;
-      max-height: 90vh;
-      overflow-y: auto;
-      padding: 24px;
-      box-shadow: 0 24px 48px rgba(0, 0, 0, 0.5);
-    }
-
-    .modal-header {
-      display: flex;
-      justify-content: space-between;
-      align-items: center;
-      margin-bottom: 16px;
-      padding-bottom: 12px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .modal-header h3 {
-      font-size: 18px;
-    }
-
-    .close-modal {
-      background: none;
-      border: none;
-      color: var(--text-secondary);
-      font-size: 22px;
-      cursor: pointer;
-      line-height: 1;
-    }
-
-    .guide-steps {
-      display: flex;
-      flex-direction: column;
-      gap: 12px;
-      font-size: 14px;
-      color: var(--text-secondary);
-    }
-
-    .guide-step {
-      background: var(--bg-input);
-      border: 1px solid var(--border);
-      padding: 12px 14px;
-      border-radius: var(--radius-md);
-    }
-
-    .guide-step strong {
-      color: var(--text-primary);
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    .form-grid {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 12px;
-    }
-
-    .form-group {
-      display: flex;
-      flex-direction: column;
-      gap: 5px;
-    }
-
-    .form-group.full {
-      grid-column: 1 / -1;
-    }
-
-    .form-group label {
-      font-size: 12px;
-      color: var(--text-secondary);
-      font-weight: 500;
-    }
-
-    .form-control {
-      background: var(--bg-input);
-      border: 1px solid var(--border-light);
-      color: var(--text-primary);
-      padding: 9px 11px;
-      border-radius: var(--radius-sm);
-      font-size: 13px;
-      font-family: inherit;
-    }
-
-    .json-output {
-      margin-top: 14px;
-      background: #05080f;
-      border: 1px solid var(--border);
-      padding: 12px;
-      border-radius: var(--radius-md);
-      font-family: 'JetBrains Mono', monospace;
-      font-size: 12px;
-      color: #34d399;
-      white-space: pre-wrap;
-      word-break: break-all;
-    }
-
-    @media (max-width: 640px) {
-      .games-grid {
-        grid-template-columns: 1fr;
-      }
-      .form-grid {
-        grid-template-columns: 1fr;
-      }
-      .header-inner {
-        height: auto;
-        padding: 12px 0;
-        flex-wrap: wrap;
-      }
-    }
-  </style>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/xmb.css" />
 </head>
 <body>
 
-  <header>
-    <div class="container header-inner">
-      <a href="#" class="logo">
-        <span class="logo-badge">PS3</span>
-        <div class="logo-text">
-          <h1>Revival & Trophy Hub</h1>
-          <span>Каталог возрожденных серверов и DNS</span>
-        </div>
-      </a>
-      <div class="header-actions">
-        <button class="btn btn-secondary" id="openGuideBtn">Как подключиться (DNS)</button>
-        <button class="btn btn-primary" id="openAddBtn">+ Добавить игру</button>
+  <!-- Animated PS3 Fat XMB Wave Background -->
+  <canvas id="xmb-canvas"></canvas>
+  <div class="vignette-overlay"></div>
+
+  <!-- Top Status Bar -->
+  <header class="xmb-topbar">
+    <div class="brand-pill">
+      <span class="ps3-logo-mark">PS3</span>
+      <div>
+        <div class="brand-title">Revival &amp; Trophy Hub</div>
+        <div class="brand-subtitle" id="dbSyncLabel">Connecting to database...</div>
+      </div>
+    </div>
+
+    <div class="topbar-right">
+      <div class="search-box">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="xmbSearchInput" placeholder="Search game, title ID, project..." />
+      </div>
+
+      <button class="icon-btn" id="themeSwitchBtn">Theme: PS3 Midnight</button>
+      <button class="icon-btn" id="soundToggleBtn">SFX: ON</button>
+      <button class="icon-btn" id="openDnsGuideBtn">DNS Setup</button>
+      <button class="icon-btn" id="openSubmitBtn">+ Add Game</button>
+
+      <div class="ps3-clock-box">
+        <span class="clock-dot"></span>
+        <span id="ps3Clock">12/13 08:00</span>
       </div>
     </div>
   </header>
 
-  <main class="container">
-    <section class="hero">
-      <div class="hero-top">
-        <div class="hero-title">
-          <h2>Живой онлайн и достижимые платины на PlayStation 3</h2>
-          <p>Единый справочник фанатских серверов: актуальные DNS-адреса, совместимость со стоковой прошивкой (OFW) и реальный статус онлайн-трофеев.</p>
-          <div class="sync-badge" id="dataSourceStatus">
-            <span>⏳ Загрузка базы серверов...</span>
-          </div>
-        </div>
-        <div class="stats-row">
-          <div class="stat-box">
-            <span class="num" id="statTotal">0</span>
-            <span class="label">Игр в базе</span>
-          </div>
-          <div class="stat-box">
-            <span class="num" id="statOnline" style="color: var(--status-green);">0</span>
-            <span class="label">Серверов онлайн</span>
-          </div>
-          <div class="stat-box">
-            <span class="num" id="statPlatinum" style="color: #60a5fa;">0</span>
-            <span class="label">Платина достижима</span>
-          </div>
-        </div>
+  <!-- Main XrossMediaBar Interface -->
+  <main class="xmb-stage">
+    <section class="xmb-nav-area" aria-label="XMB Navigation">
+      <div class="xmb-categories-wrapper">
+        <div class="xmb-categories-track" id="xmbCategoriesTrack"></div>
       </div>
 
-      <div class="controls-panel">
-        <div class="search-row">
-          <div class="search-input-wrap">
-            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
-              <circle cx="11" cy="11" r="8"></circle>
-              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
-            </svg>
-            <input type="text" id="searchInput" class="search-input" placeholder="Поиск по названию, коду диска (BCES00081) или проекту..." />
-          </div>
-          <select id="projectFilter" class="select-filter">
-            <option value="all">Все проекты</option>
-          </select>
-        </div>
-
-        <div class="filter-pills">
-          <span class="filter-label">Фильтры:</span>
-          <button class="pill" data-filter="ofw">Только OFW (без прошивки)</button>
-          <button class="pill" data-filter="platinum">Платина достижима</button>
-          <button class="pill" data-filter="online">Сервер полностью онлайн</button>
-        </div>
+      <div class="xmb-items-viewport" id="xmbItemsViewport">
+        <div class="xmb-items-track" id="xmbItemsTrack"></div>
       </div>
     </section>
 
-    <section class="games-grid" id="gamesGrid"></section>
+    <aside class="xmb-inspector" id="inspectorContainer" aria-label="Selected Game Details"></aside>
   </main>
 
-  <div class="modal-backdrop" id="guideModal">
-    <div class="modal">
-      <div class="modal-header">
-        <h3>Как подключиться к возрожденным серверам PS3</h3>
-        <button class="close-modal" data-close="guideModal">&times;</button>
+  <!-- Controller Navigation Legend -->
+  <footer class="xmb-footer-legend">
+    <div class="legend-keys">
+      <span><span class="key-cap">←</span><span class="key-cap">→</span> Category</span>
+      <span><span class="key-cap">↑</span><span class="key-cap">↓</span> Select Title</span>
+      <span><span class="key-cap">Enter</span> Copy Primary DNS</span>
+    </div>
+    <div>Community Preservation Directory for PlayStation 3</div>
+  </footer>
+
+  <!-- DNS Setup Modal -->
+  <div class="modal-overlay" id="dnsGuideModal">
+    <div class="modal-window">
+      <div class="modal-top">
+        <h3>How to Connect to PS3 Revival Servers</h3>
+        <button class="modal-close" data-close-modal="dnsGuideModal">&times;</button>
       </div>
-      <div class="guide-steps">
-        <div class="guide-step">
-          <strong>Шаг 1. Откройте настройки сети на PS3</strong>
-          В меню XMB перейдите в <em>Настройки → Настройки сети → Настройки соединения с Интернетом</em> и выберите <em>Специальные</em>.
-        </div>
-        <div class="guide-step">
-          <strong>Шаг 2. Пропишите кастомный DNS</strong>
-          Оставьте IP-адрес, MTU и прокси-сервер по умолчанию (Автоматически / Не использовать). В пункте <strong>Настройка DNS</strong> выберите <em>Вручную</em> и введите Основной (Primary) и Дополнительный (Secondary) DNS из карточки нужной игры.
-        </div>
-        <div class="guide-step">
-          <strong>Шаг 3. Проверьте соединение</strong>
-          Сохраните настройки и запустите тест соединения. Вход в PSN должен пройти успешно. Если игра требует патч (помечена как <em>CFW / HEN</em>), перейдите по ссылке «Инструкция» на карточке игры.
-        </div>
+      <div class="step-card">
+        <strong>1. Open Network Settings on your PS3</strong>
+        On the XMB home menu, go to <em>Settings → Network Settings → Internet Connection Settings</em> and choose <em>Custom</em>.
+      </div>
+      <div class="step-card">
+        <strong>2. Configure DNS Manually</strong>
+        Keep IP Address, DHCP, MTU, and Proxy Server on default (Automatic / Do Not Use). Under <strong>DNS Setting</strong>, choose <em>Manual</em> and enter the Primary and Secondary DNS shown for your game.
+      </div>
+      <div class="step-card">
+        <strong>3. Test Connection &amp; Launch</strong>
+        Save settings and run <em>Test Connection</em>. Sign in to PSN and launch your game. Titles marked <em>CFW / HEN Required</em> need a patched EBOOT or plugin — follow the game's Setup Guide link.
       </div>
     </div>
   </div>
 
-  <div class="modal-backdrop" id="addModal">
-    <div class="modal">
-      <div class="modal-header">
-        <h3>Генератор записи для games.json</h3>
-        <button class="close-modal" data-close="addModal">&times;</button>
+  <!-- Submit Game JSON Generator Modal -->
+  <div class="modal-overlay" id="submitGameModal">
+    <div class="modal-window">
+      <div class="modal-top">
+        <h3>Generate Entry for data/games.json</h3>
+        <button class="modal-close" data-close-modal="submitGameModal">&times;</button>
       </div>
-      <form id="addGameForm" class="form-grid">
-        <div class="form-group">
-          <label>Название игры *</label>
-          <input type="text" class="form-control" id="fTitle" placeholder="Например: Resistance 2" required />
+      <form id="submitGameForm" class="form-grid">
+        <div class="field">
+          <label>Game Title *</label>
+          <input type="text" id="gTitle" placeholder="e.g. Resistance 2" required />
         </div>
-        <div class="form-group">
-          <label>Коды дисков (через запятую)</label>
-          <input type="text" class="form-control" id="fSerials" placeholder="BCES00226, BCUS98120" />
+        <div class="field">
+          <label>Disc Title IDs (comma-separated)</label>
+          <input type="text" id="gSerials" placeholder="BCES00226, BCUS98120" />
         </div>
-        <div class="form-group">
-          <label>Проект возрождения *</label>
-          <input type="text" class="form-control" id="fProject" placeholder="PSONE / Rewired / Beacon" required />
+        <div class="field">
+          <label>Revival Project *</label>
+          <input type="text" id="gProject" placeholder="PSONE / PS Rewired / Beacon" required />
         </div>
-        <div class="form-group">
-          <label>Прошивка</label>
-          <select class="form-control" id="fCfw">
-            <option value="false">OFW (работает на стоке)</option>
-            <option value="true">Требуется CFW / HEN</option>
+        <div class="field">
+          <label>Firmware Requirement</label>
+          <select id="gCfw">
+            <option value="false">Stock OFW Compatible</option>
+            <option value="true">CFW / HEN Required</option>
           </select>
         </div>
-        <div class="form-group">
-          <label>Основной DNS (Primary)</label>
-          <input type="text" class="form-control" id="fDns1" placeholder="185.194.142.4" required />
+        <div class="field">
+          <label>Primary DNS *</label>
+          <input type="text" id="gDns1" placeholder="185.194.142.4" required />
         </div>
-        <div class="form-group">
-          <label>Дополнительный DNS (Secondary)</label>
-          <input type="text" class="form-control" id="fDns2" value="1.1.1.1" />
+        <div class="field">
+          <label>Secondary DNS</label>
+          <input type="text" id="gDns2" value="1.1.1.1" />
         </div>
-        <div class="form-group">
-          <label>Тестовый домен (для автопроверки)</label>
-          <input type="text" class="form-control" id="fDomain" placeholder="game.online.scee.com" />
-        </div>
-        <div class="form-group">
-          <label>Статус трофеев</label>
-          <select class="form-control" id="fTrophyStatus">
-            <option value="full">Платина полностью достижима</option>
-            <option value="partial">Частично (часть трофеев работает)</option>
-            <option value="none">Онлайн-трофеи пока не работают</option>
+        <div class="field">
+          <label>Trophy Status</label>
+          <select id="gTrophies">
+            <option value="full">Platinum Obtainable</option>
+            <option value="partial">Partial Trophies</option>
+            <option value="none">Trophies Unavailable</option>
           </select>
         </div>
-        <div class="form-group">
-          <label>Ссылка на гайд / Discord</label>
-          <input type="url" class="form-control" id="fUrl" placeholder="https://..." />
+        <div class="field">
+          <label>Setup Guide / Discord URL</label>
+          <input type="url" id="gUrl" placeholder="https://..." />
         </div>
-        <div class="form-group full">
-          <label>Примечание по трофеям и нюансам</label>
-          <input type="text" class="form-control" id="fNotes" placeholder="Какие режимы работают, нужны ли доп. условия..." />
+        <div class="field full">
+          <label>Trophy &amp; Gameplay Notes</label>
+          <input type="text" id="gNotes" placeholder="Working modes, trophy requirements, matchmaking tips..." />
         </div>
-        <div class="form-group full" style="flex-direction: row; gap: 10px; margin-top: 6px;">
-          <button type="submit" class="btn btn-primary" style="flex: 1;">Сгенерировать JSON и добавить в список</button>
+        <div class="field full" style="margin-top: 4px;">
+          <button type="submit" class="xmb-btn" style="justify-content: center; padding: 10px;">
+            Preview in XMB &amp; Generate JSON
+          </button>
         </div>
       </form>
-      <div id="jsonResultWrap" style="display: none;">
+
+      <div id="generatedJsonWrap" style="display: none;">
         <div style="display:flex; justify-content:space-between; align-items:center; margin-top:14px;">
-          <span style="font-size:12px; color:var(--text-secondary);">Готовый объект для вставки в <code>data/games.json</code>:</span>
-          <button class="copy-btn" id="copyJsonBtn">Скопировать JSON</button>
+          <span style="font-size:12px; color:var(--text-dim);">Paste this object into <code>data/games.json</code>:</span>
+          <button class="xmb-btn" id="copyGeneratedJsonBtn">Copy JSON</button>
         </div>
-        <pre class="json-output" id="jsonOutput"></pre>
+        <pre class="code-preview" id="generatedJsonBox"></pre>
       </div>
     </div>
   </div>
 
-  <script>
-    const FALLBACK_GAMES = [
-      {
-        id: "killzone-2",
-        title: "Killzone 2",
-        serials: ["BCES00081", "BCUS98116"],
-        project: "PSONE",
-        dns_primary: "185.194.142.4",
-        dns_secondary: "1.1.1.1",
-        requires_cfw: false,
-        online_status: "online",
-        trophies_status: "full",
-        trophies_notes: "Все онлайн-трофеи и платина полностью достижимы. Статистика и ранги сохраняются.",
-        last_checked: "2026-12-13T06:00:00Z",
-        guide_url: "https://psone.online"
-      },
-      {
-        id: "motorstorm-pacific-rift",
-        title: "MotorStorm: Pacific Rift",
-        serials: ["BCES00129", "BCUS98155"],
-        project: "PSONE",
-        dns_primary: "185.194.142.4",
-        dns_secondary: "1.1.1.1",
-        requires_cfw: false,
-        online_status: "partial",
-        trophies_status: "partial",
-        trophies_notes: "Работает подбор игроков, ранговые гонки и основные онлайн-трофеи; часть лидербордов в разработке.",
-        last_checked: "2026-12-13T06:00:00Z",
-        guide_url: "https://psone.online"
-      },
-      {
-        id: "warhawk",
-        title: "Warhawk",
-        serials: ["BCES00008", "BCUS98117"],
-        project: "PSONE",
-        dns_primary: "185.194.142.4",
-        dns_secondary: "1.1.1.1",
-        requires_cfw: false,
-        online_status: "online",
-        trophies_status: "full",
-        trophies_notes: "Платина полностью достижима, работают ранги, кланы и пользовательские серверы.",
-        last_checked: "2026-12-13T06:00:00Z",
-        guide_url: "https://psone.online"
-      },
-      {
-        id: "littlebigplanet-2",
-        title: "LittleBigPlanet 2",
-        serials: ["BCES00850", "BCUS98245"],
-        project: "Beacon / Project Lighthouse",
-        dns_primary: "Custom Patch",
-        dns_secondary: "—",
-        requires_cfw: true,
-        online_status: "online",
-        trophies_status: "full",
-        trophies_notes: "Требуется патч EBOOT.BIN (CFW/HEN). Все сетевые трофеи, уровни сообщества и платина работают.",
-        last_checked: "2026-12-13T06:00:00Z",
-        guide_url: "https://www.lbpunion.com/beacon"
-      },
-      {
-        id: "demons-souls",
-        title: "Demon's Souls",
-        serials: ["BLES00932", "BLUS30443", "BCJS30022"],
-        project: "The Archstones",
-        dns_primary: "142.93.245.186",
-        dns_secondary: "1.1.1.1",
-        requires_cfw: false,
-        online_status: "online",
-        trophies_status: "full",
-        trophies_notes: "В игре нет чисто онлайн-трофеев, но сервер позволяет менять тенденцию мира и играть в коопе/PvP.",
-        last_checked: "2026-12-13T06:00:00Z",
-        guide_url: "https://thearchstones.com"
-      }
-    ];
-
-    let GAMES_DATA = [];
-
-    const state = {
-      search: '',
-      project: 'all',
-      ofwOnly: false,
-      platinumOnly: false,
-      onlineOnly: false
-    };
-
-    const gamesGrid = document.getElementById('gamesGrid');
-    const searchInput = document.getElementById('searchInput');
-    const projectFilter = document.getElementById('projectFilter');
-    const pills = document.querySelectorAll('.pill');
-    const dataSourceStatus = document.getElementById('dataSourceStatus');
-
-    function formatDate(dateStr) {
-      if (!dateStr) return '—';
-      const date = new Date(dateStr);
-      if (isNaN(date.getTime())) return dateStr;
-      return date.toLocaleString('ru-RU', {
-        day: '2-digit',
-        month: '2-digit',
-        year: 'numeric',
-        hour: '2-digit',
-        minute: '2-digit'
-      });
-    }
-
-    function initProjectsSelect() {
-      projectFilter.innerHTML = '<option value="all">Все проекты</option>';
-      const projects = [...new Set(GAMES_DATA.map(g => g.project))].sort();
-      projects.forEach(proj => {
-        const opt = document.createElement('option');
-        opt.value = proj;
-        opt.textContent = proj;
-        projectFilter.appendChild(opt);
-      });
-    }
-
-    function updateStats() {
-      document.getElementById('statTotal').textContent = GAMES_DATA.length;
-      document.getElementById('statOnline').textContent = GAMES_DATA.filter(g => g.online_status === 'online').length;
-      document.getElementById('statPlatinum').textContent = GAMES_DATA.filter(g => g.trophies_status === 'full').length;
-    }
-
-    function getStatusBadge(status) {
-      if (status === 'online') {
-        return `<span class="status-badge status-online"><span class="status-dot"></span>Онлайн</span>`;
-      }
-      if (status === 'partial') {
-        return `<span class="status-badge status-partial"><span class="status-dot"></span>Частично</span>`;
-      }
-      return `<span class="status-badge status-offline"><span class="status-dot"></span>Офлайн</span>`;
-    }
-
-    function getTrophyChip(status) {
-      if (status === 'full') {
-        return `<span class="info-chip chip-trophy-full">🏆 Платина достижима</span>`;
-      }
-      if (status === 'partial') {
-        return `<span class="info-chip chip-trophy-partial">🏆 Трофеи частично</span>`;
-      }
-      return `<span class="info-chip chip-trophy-none">🔒 Трофеи недоступны</span>`;
-    }
-
-    function renderGames() {
-      const q = state.search.trim().toLowerCase();
-
-      const filtered = GAMES_DATA.filter(game => {
-        const matchesSearch =
-          !q ||
-          game.title.toLowerCase().includes(q) ||
-          game.project.toLowerCase().includes(q) ||
-          (game.serials && game.serials.some(s => s.toLowerCase().includes(q)));
-
-        const matchesProject = state.project === 'all' || game.project === state.project;
-        const matchesOfw = !state.ofwOnly || !game.requires_cfw;
-        const matchesPlatinum = !state.platinumOnly || game.trophies_status === 'full';
-        const matchesOnline = !state.onlineOnly || game.online_status === 'online';
-
-        return matchesSearch && matchesProject && matchesOfw && matchesPlatinum && matchesOnline;
-      });
-
-      if (filtered.length === 0) {
-        gamesGrid.innerHTML = `
-          <div class="empty-state">
-            <h3>Игры по заданным фильтрам не найдены</h3>
-            <p style="margin-top:6px;">Попробуйте сбросить фильтры или изменить поисковый запрос.</p>
-          </div>
-        `;
-        return;
-      }
-
-      gamesGrid.innerHTML = filtered.map(game => {
-        const isIpDns = /^\d+\.\d+\.\d+\.\d+$/.test(game.dns_primary);
-        const serialsHtml = (game.serials || [])
-          .map(s => `<span class="serial-tag">${s}</span>`)
-          .join('');
-
-        return `
-          <article class="game-card">
-            <div>
-              <div class="card-header">
-                <div>
-                  <h3 class="game-title">${game.title}</h3>
-                  <div class="game-meta">
-                    <span>Проект: <strong>${game.project}</strong></span>
-                    ${serialsHtml}
-                  </div>
-                </div>
-                ${getStatusBadge(game.online_status)}
-              </div>
-
-              <div class="badges-row" style="margin-top: 14px;">
-                ${game.requires_cfw
-                  ? `<span class="info-chip chip-cfw">🛠️ Требуется CFW / HEN</span>`
-                  : `<span class="info-chip chip-ofw">✅ Работает на OFW (Сток)</span>`
-                }
-                ${getTrophyChip(game.trophies_status)}
-              </div>
-
-              <p class="trophy-notes" style="margin-top: 12px;">
-                ${game.trophies_notes || 'Нет дополнительных примечаний.'}
-              </p>
-            </div>
-
-            <div>
-              <div class="dns-box">
-                <div class="dns-row">
-                  <div>
-                    <div class="dns-label">Primary DNS / Метод</div>
-                    <div class="dns-value">${game.dns_primary}</div>
-                  </div>
-                  ${isIpDns
-                    ? `<button class="copy-btn" data-copy="${game.dns_primary}">Копировать</button>`
-                    : `<span style="font-size:11px; color:var(--text-muted);">Патч игры</span>`
-                  }
-                </div>
-                ${game.dns_secondary && game.dns_secondary !== '—' ? `
-                  <div class="dns-row" style="border-top: 1px solid var(--border); padding-top: 6px;">
-                    <div>
-                      <div class="dns-label">Secondary DNS</div>
-                      <div class="dns-value">${game.dns_secondary}</div>
-                    </div>
-                    <button class="copy-btn" data-copy="${game.dns_secondary}">Копировать</button>
-                  </div>
-                ` : ''}
-              </div>
-
-              <div class="card-footer" style="margin-top: 12px;">
-                <span>Проверено: ${formatDate(game.last_checked)}</span>
-                ${game.guide_url
-                  ? `<a href="${game.guide_url}" target="_blank" rel="noopener" class="guide-link">Инструкция ↗</a>`
-                  : ''
-                }
-              </div>
-            </div>
-          </article>
-        `;
-      }).join('');
-    }
-
-    async function loadGamesData() {
-      try {
-        const res = await fetch(`./data/games.json?t=${Date.now()}`);
-        if (!res.ok) throw new Error('HTTP ' + res.status);
-        const data = await res.json();
-        if (!Array.isArray(data) || data.length === 0) throw new Error('Empty data');
-        GAMES_DATA = data;
-        dataSourceStatus.innerHTML = `<span style="color: var(--status-green);">● Подключено к data/games.json (автообновление статусов)</span>`;
-      } catch (err) {
-        GAMES_DATA = [...FALLBACK_GAMES];
-        dataSourceStatus.innerHTML = `<span style="color: var(--status-yellow);">● Локальный режим (используется резервный список)</span>`;
-      }
-      initProjectsSelect();
-      updateStats();
-      renderGames();
-    }
-
-    searchInput.addEventListener('input', (e) => {
-      state.search = e.target.value;
-      renderGames();
-    });
-
-    projectFilter.addEventListener('change', (e) => {
-      state.project = e.target.value;
-      renderGames();
-    });
-
-    pills.forEach(pill => {
-      pill.addEventListener('click', () => {
-        const type = pill.dataset.filter;
-        pill.classList.toggle('active');
-        if (type === 'ofw') state.ofwOnly = pill.classList.contains('active');
-        if (type === 'platinum') state.platinumOnly = pill.classList.contains('active');
-        if (type === 'online') state.onlineOnly = pill.classList.contains('active');
-        renderGames();
-      });
-    });
-
-    document.addEventListener('click', (e) => {
-      const copyBtn = e.target.closest('[data-copy]');
-      if (copyBtn) {
-        const text = copyBtn.dataset.copy;
-        navigator.clipboard.writeText(text).then(() => {
-          const orig = copyBtn.textContent;
-          copyBtn.textContent = 'Скопировано!';
-          copyBtn.classList.add('copied');
-          setTimeout(() => {
-            copyBtn.textContent = orig;
-            copyBtn.classList.remove('copied');
-          }, 1500);
-        });
-      }
-
-      const closeTarget = e.target.dataset.close;
-      if (closeTarget) {
-        document.getElementById(closeTarget).classList.remove('open');
-      }
-      if (e.target.classList.contains('modal-backdrop')) {
-        e.target.classList.remove('open');
-      }
-    });
-
-    document.getElementById('openGuideBtn').addEventListener('click', () => {
-      document.getElementById('guideModal').classList.add('open');
-    });
-
-    document.getElementById('openAddBtn').addEventListener('click', () => {
-      document.getElementById('addModal').classList.add('open');
-    });
-
-    document.getElementById('addGameForm').addEventListener('submit', (e) => {
-      e.preventDefault();
-      const title = document.getElementById('fTitle').value.trim();
-      const serialsRaw = document.getElementById('fSerials').value.trim();
-      const project = document.getElementById('fProject').value.trim();
-      const requiresCfw = document.getElementById('fCfw').value === 'true';
-      const dns1 = document.getElementById('fDns1').value.trim();
-      const dns2 = document.getElementById('fDns2').value.trim() || '1.1.1.1';
-      const testDomain = document.getElementById('fDomain').value.trim();
-      const trophyStatus = document.getElementById('fTrophyStatus').value;
-      const url = document.getElementById('fUrl').value.trim();
-      const notes = document.getElementById('fNotes').value.trim();
-
-      const newObj = {
-        id: title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/(^-|-$)/g, ''),
-        title,
-        serials: serialsRaw ? serialsRaw.split(',').map(s => s.trim().toUpperCase()).filter(Boolean) : [],
-        project,
-        dns_primary: dns1,
-        dns_secondary: dns2,
-        test_domain: testDomain,
-        requires_cfw: requiresCfw,
-        online_status: 'online',
-        trophies_status: trophyStatus,
-        trophies_notes: notes || 'Добавлено пользователем.',
-        last_checked: new Date().toISOString(),
-        guide_url: url
-      };
-
-      GAMES_DATA.unshift(newObj);
-      initProjectsSelect();
-      updateStats();
-      renderGames();
-
-      const jsonStr = JSON.stringify(newObj, null, 2);
-      document.getElementById('jsonOutput').textContent = jsonStr;
-      document.getElementById('jsonResultWrap').style.display = 'block';
-    });
-
-    document.getElementById('copyJsonBtn').addEventListener('click', function () {
-      const text = document.getElementById('jsonOutput').textContent;
-      navigator.clipboard.writeText(text).then(() => {
-        this.textContent = 'Скопировано!';
-        this.classList.add('copied');
-        setTimeout(() => {
-          this.textContent = 'Скопировать JSON';
-          this.classList.remove('copied');
-        }, 1500);
-      });
-    });
-
-    loadGamesData();
-  </script>
+  <script type="module" src="./assets/js/app.js"></script>
 </body>
 </html>
