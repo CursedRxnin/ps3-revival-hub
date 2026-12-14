@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PS3 Revival &amp; Trophy Hub</title>
+  <meta name="description" content="Verified PlayStation 3 server status and Platinum trophy guide: official servers, fan-restored DNS projects, active restorations, and unobtainable titles." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/archive.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"><div class="xmb-wave xmb-wave-a"></div><div class="xmb-wave xmb-wave-b"></div><div class="xmb-wave xmb-wave-c"></div></div>
+
+  <div class="page">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="ps-mark">PS3</span>
+        <div>
+          <div class="brand-name">Revival &amp; Trophy Hub</div>
+          <div class="brand-sub">Server preservation &amp; Platinum index</div>
+        </div>
+      </a>
+
+      <div class="topbar-actions">
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" aria-current="page" data-i18n="catalog">Catalog</a>
+          <a href="guide.html" data-i18n="guide">Setup Guide</a>
+          <a href="projects.html" data-i18n="projects">Projects</a>
+        </nav>
+        <a class="btn" href="monitoring.html" data-i18n="monitoring">Monitoring</a>
+        <button class="btn btn-accent" id="langToggle" type="button" aria-label="Switch language">RU</button>
+        <button class="btn btn-accent" id="addGameBtn" type="button">+ Add Title</button>
+      </div>
+    </header>
+
+    <section class="hero">
+      <div class="hero-kicker" data-i18n="heroKicker">PlayStation 3 Network Preservation · Community archive</div>
+      <h1><span class="hl" data-i18n="heroTitle">Which PS3 servers are still alive?</span></h1>
+      <p data-i18n="heroLead">A community-maintained snapshot of PlayStation 3 online services: official endpoints, fan-run revivals, projects in testing, and games whose online trophies are currently blocked.</p>
+    </section>
+
+    <section class="stats" id="stats" aria-label="Database summary"></section>
+    <section class="live-summary" id="liveSummary" aria-label="Restoration statistics"></section>
+    <aside class="catalog-note"><strong data-i18n="archiveTitle">How to read this archive</strong><span data-i18n="archiveDesc">Playable = an operator lists a connection route. Testing = limited playtests or unfinished features. Offline = no public replacement is currently confirmed.</span></aside>
+
+    <nav class="section-tabs" id="sectionTabs" aria-label="Server status categories"></nav>
+
+    <section class="toolbar" aria-label="Search and filters">
+      <div class="search-wrap">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <circle cx="11" cy="11" r="8"></circle>
+          <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+        </svg>
+        <input type="text" id="searchInput" data-i18n="searchPlaceholder" data-i18n-attr="placeholder" placeholder="Search title, serial code (e.g. BCES00081), or revival project..." autocomplete="off" />
+      </div>
+
+      <button class="filter-chip" id="ofwChip" type="button">Stock OFW Only</button>
+      <div class="chip-row" id="projectChips"></div>
+    </section>
+
+    <main class="ledger" id="folioPanel"></main>
+
+    <footer class="site-foot">
+      Community-maintained PlayStation 3 preservation index. Not affiliated with Sony Interactive Entertainment. Always double-check DNS addresses against the linked project guide. Press <kbd>/</kbd> to search.
+    </footer>
+  </div>
+
+  <!-- Add Title JSON Generator Modal -->
+  <div class="modal-backdrop" id="addGameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <h2 id="modalTitle">Generate Entry for data/games.json</h2>
+        <button class="modal-close" data-close="addGameModal" type="button" aria-label="Close modal">&times;</button>
+      </div>
+
+      <form id="addGameForm" class="form-grid">
+        <div class="field">
+          <label for="fTitle">Game Title *</label>
+          <input type="text" id="fTitle" placeholder="e.g. Warhawk" required />
+        </div>
+
+        <div class="field">
+          <label for="fCategory">Category *</label>
+          <select id="fCategory">
+            <option value="official">Official Servers</option>
+            <option value="restored" selected>Restored Servers</option>
+            <option value="restoring">In Restoration</option>
+            <option value="unobtainable">Unobtainable Platinum</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fSerials">Disc Serials (comma-separated)</label>
+          <input type="text" id="fSerials" placeholder="BCES00008, BCUS98117" />
+        </div>
+
+        <div class="field">
+          <label for="fProject">Server / Project *</label>
+          <input type="text" id="fProject" placeholder="PSONE / Official (Sony)" required />
+        </div>
+
+        <div class="field">
+          <label for="fDns1">Primary DNS / Status *</label>
+          <input type="text" id="fDns1" placeholder="185.194.142.4 or Automatic" required />
+        </div>
+
+        <div class="field">
+          <label for="fDns2">Secondary DNS</label>
+          <input type="text" id="fDns2" placeholder="1.1.1.1 or —" />
+        </div>
+
+        <div class="field">
+          <label for="fCfw">Firmware Requirement</label>
+          <select id="fCfw">
+            <option value="false" selected>Stock OFW (No Mod Needed)</option>
+            <option value="true">CFW / HEN Required</option>
+          </select>
+        </div>
+
+        <div class="field">
+          <label for="fTrophies">Platinum Status</label>
+          <select id="fTrophies">
+            <option value="full" selected>Platinum Obtainable</option>
+            <option value="partial">Partial Trophies</option>
+            <option value="none">Platinum Unobtainable</option>
+            <option value="unknown">Unconfirmed</option>
+          </select>
+        </div>
+
+        <div class="field full">
+          <label for="fUrl">Project Guide URL</label>
+          <input type="url" id="fUrl" placeholder="https://..." />
+        </div>
+
+        <div class="field full">
+          <label for="fCover">Custom Cover Image URL (optional)</label>
+          <input type="url" id="fCover" placeholder="https://... (leave blank for auto-generated PS3 Blu-ray case art)" />
+        </div>
+
+        <div class="field full">
+          <label for="fNotes">Trophy &amp; Server Notes</label>
+          <input type="text" id="fNotes" placeholder="Details on modes, boosting, or shutdown dates..." />
+        </div>
+
+        <div class="field full">
+          <button type="submit" class="btn btn-accent" style="width:100%">Generate JSON &amp; Preview</button>
+        </div>
+      </form>
+
+      <div id="jsonWrap" style="display:none; margin-top:16px;">
+        <div style="display:flex; justify-content:space-between; align-items:center;">
+          <span style="font-size:12.5px; color:var(--ink2); font-weight:600;">Paste into data/games.json:</span>
+          <button type="button" class="copy-btn" id="copyJsonBtn">Copy JSON</button>
+        </div>
+        <pre class="json-pre" id="jsonOut"></pre>
+      </div>
+    </div>
+  </div>
+
+  <script type="module" src="./assets/js/app.js"></script>
+</body>
+</html>
