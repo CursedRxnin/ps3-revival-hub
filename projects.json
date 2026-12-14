@@ -1,0 +1,187 @@
+{
+  "Official (Rockstar Games)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Peer-to-peer matchmaking and Social Club/stat services still maintained by Rockstar Games on PlayStation 3."
+  },
+  "Official (Bungie)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Legacy Destiny servers on PS3 still active for Strikes, Crucible, and Raids."
+  },
+  "Official (Activision)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Official Call of Duty matchmaking servers on PS3. Still online, though unmoderated and subject to legacy PSN account quirks."
+  },
+  "Official (Bandai Namco)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Official servers maintained by Bandai Namco for Dark Souls and Tekken titles on PS3."
+  },
+  "Official (Sony)": {
+    "type": "Official",
+    "url": "",
+    "desc": "First-party PlayStation titles whose multiplayer or cross-play servers remain operational."
+  },
+  "Official (Capcom)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Official P2P co-op and multiplayer matchmaking still live on PlayStation Network."
+  },
+  "Official (2K / Gearbox)": {
+    "type": "Official",
+    "url": "",
+    "desc": "Official SHiFT and PSN co-op matchmaking services still active on PS3."
+  },
+  "PS Rewired": {
+    "type": "Revival",
+    "url": "https://psrewired.com/guides/ps3",
+    "desc": "Major preservation group emulating online servers for Killzone 2/3, MotorStorm Pacific Rift/Apocalypse, Resistance 2, and Battlefield: Bad Company 2 via DNS 67.222.156.250 on stock OFW."
+  },
+  "PSONE": {
+    "type": "Revival",
+    "url": "https://www.psone.online/getting-started",
+    "desc": "PlayStation Online Network Emulated (DNS 185.194.142.4). Restores Warhawk, SOCOM: Confrontation, MotorStorm, and WipEout HD on unmodified consoles."
+  },
+  "Uncharted Reloaded": {
+    "type": "Revival",
+    "url": "https://www.reddit.com/r/unchartedmultiplayer/comments/1wrnpkt/uncharted_reloaded/",
+    "desc": "Community revival restoring Uncharted 2, Uncharted 3, and The Last of Us (Factions MP) on stock PS3 consoles via DNS 51.255.40.74."
+  },
+  "The Archstones": {
+    "type": "Revival",
+    "url": "https://thearchstones.com/serverinfo.html",
+    "desc": "Dedicated Demon's Souls private server (DNS 142.93.245.186) featuring cross-region play and user-selectable World Tendency."
+  },
+  "Beacon / Project Lighthouse": {
+    "type": "Revival",
+    "url": "https://www.lbpunion.com/beacon",
+    "desc": "LBP Union's open-source server replacement for LittleBigPlanet 1 & 2, requiring a patched game on CFW or HEN."
+  },
+  "PSONE / PS Rewired": {
+    "type": "In Restoration",
+    "url": "https://psrewired.com/guides/ps3",
+    "desc": "Collaborative reverse-engineering effort bringing 40-player Resistance: Fall of Man lobbies back online."
+  },
+  "Destination Home + PSONE": {
+    "type": "In Restoration",
+    "url": "https://www.psone.online/getting-started",
+    "desc": "Non-profit preservation project restoring PlayStation Home spaces, mini-games, and avatars on modded PS3 consoles."
+  },
+  "No active revival": {
+    "type": "Inactive",
+    "url": "",
+    "desc": "Official servers are shut down and no public fan revival exists yet, making online trophies unobtainable."
+  },
+  "PS3 Reborn": {
+    "type": "Revival network",
+    "url": "https://ps3.world/online",
+    "desc": "Community server directory lists a broad catalogue of PS3 titles under PS3 Reborn, with a shared DNS endpoint. Treat the listing as an operator-published route, not a promise of 24/7 uptime or active lobbies."
+  },
+  "Warehouse": {
+    "type": "Revival network",
+    "url": "https://ps3.world/online",
+    "desc": "Partner network listed for several PS3 Reborn titles, including Blur and multiple Transformers games. Check the directory and community channels for current connection instructions."
+  },
+  "Project Nexus": {
+    "type": "Revival network",
+    "url": "https://ps3.world/online",
+    "desc": "Community revival listing includes WWE titles and Need for Speed Rivals. The directory notes that some games may require patches in addition to DNS."
+  },
+  "PS Online (PSONE)": {
+    "type": "Revival",
+    "url": "https://www.psone.online/getting-started",
+    "desc": "Fan-run PlayStation online preservation project. Its public game list includes several PS3 titles; current uptime and exact supported features should be confirmed with the operator."
+  },
+  "PSORG": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community server operator listed for a range of PS3 titles. Some entries are available while others, such as SOCOM 4, are still marked in development."
+  },
+  "MAG Live": {
+    "type": "Playtest / restoration",
+    "url": "https://discord.gg/mag-live-645729198807318558",
+    "desc": "Community team has run public MAG server playtests. This is an active testing effort, not confirmation of a permanently available 24/7 server or a fixed release date."
+  },
+  "GameSpy revival": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community efforts bring selected legacy GameSpy-based PS3 games back through replacement services. Availability and feature coverage differ by title."
+  },
+  "Gran Turismo Online": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community directory lists DNS-based revival endpoints for Gran Turismo 5 and 6. Check the project’s own status and feature notes before connecting."
+  },
+  "Project Neptune": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community server endpoint listed for Medal of Honor (2010). Consult the operator for live status and setup."
+  },
+  "Antigravity Foundation": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community operator listed for WipEout HD/Fury and F1 2006. Check the project for current supported modes and server availability."
+  },
+  "Buzz! Revival": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Community revival effort for Buzz! titles, currently listed as in development. No stable public release is confirmed by the directory."
+  },
+  "RBC (Rock Band)": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Community work on Rock Band 2 is listed as in development. No stable public PS3 service or launch date is confirmed."
+  },
+  "Thirteen": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Community effort for PES 2013 and PES 2018 is listed as in development. Follow project announcements for confirmed progress."
+  },
+  "Rocket Net": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Community revival effort for Supersonic Acrobatic Rocket-Powered Battle-Cars is listed as in development."
+  },
+  "EA Skate Modding": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Patch-based community work for Skate and Skate 2 is listed as in development; check operator instructions for compatibility."
+  },
+  "MP3: Reloaded": {
+    "type": "In development",
+    "url": "https://ps3.world/online",
+    "desc": "Patch-based community revival effort for Max Payne 3 is listed as in development; no stable public release is confirmed."
+  },
+  "RE:V": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community revival entry for Grand Theft Auto V, listed as requiring project files/patching rather than DNS-only setup."
+  },
+  "SaveMGO": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community preservation project for Metal Gear Online. Directory indicates project files are required; follow the operator guide."
+  },
+  "Saints Row 2 Reborn": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Patch-based community revival for Saints Row 2. Verify supported game files and setup with the project."
+  },
+  "TDU World": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community operator listed for Test Drive Unlimited 2. Consult its own status and setup information."
+  },
+  "Starhawk / Warhawk community": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Community endpoint listed for Starhawk and Warhawk. Check the relevant community for current status and player sessions."
+  },
+  "Armored Core 4 community": {
+    "type": "Revival",
+    "url": "https://ps3.world/online",
+    "desc": "Dedicated community endpoint listed for Armored Core 4. Availability and player activity should be verified with the operator."
+  }
+}

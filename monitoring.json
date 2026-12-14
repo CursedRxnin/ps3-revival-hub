@@ -1,0 +1,690 @@
+{
+  "updated_at": null,
+  "scope": "DNS/network reachability only; no gameplay claims",
+  "games": {
+    "grand-theft-auto-iv": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "red-dead-redemption": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "destiny": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "call-of-duty-black-ops-ii": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "dark-souls": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "god-of-war-ascension": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "resident-evil-5": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "helldivers": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "borderlands-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "tekken-tag-tournament-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "killzone-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "killzone-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "demons-souls": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "warhawk": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "motorstorm-pacific-rift": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "motorstorm-apocalypse": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "resistance-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "battlefield-bad-company-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "uncharted-2-among-thieves": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "uncharted-3-drakes-deception": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "the-last-of-us": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "littlebigplanet-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "littlebigplanet-1": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "socom-confrontation": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "motorstorm": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "wipeout-hd": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "resistance-fall-of-man": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "playstation-home": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "battlefield-1943": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "syndicate-2012": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "infamous-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "battlefield-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "battlefield-4": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "plants-vs-zombies-garden-warfare": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "mag": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "resistance-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "driver-san-francisco": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "far-cry-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "far-cry-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "need-for-speed-carbon": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "blur": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "transformers-war-for-cybertron": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "transformers-fall-of-cybertron": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "transformers-dark-of-the-moon": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "wwe-2k14": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "wwe-13": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "wwe-smackdown-vs-raw-2011": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "ratchet-clank-up-your-arsenal-hd": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "twisted-metal-black-online": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "pain": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "burnout-paradise": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "dirt-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "f1-2010": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "starhawk": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "marvel-ultimate-alliance": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "beijing-2008": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "full-auto-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "gran-turismo-5": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "gran-turismo-6": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "medal-of-honor-2010": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "armored-core-4": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "test-drive-unlimited-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "unreal-tournament-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "buzz-quiz-tv": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "rock-band-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "crysis-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "pes-2013": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "pes-2018": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "soccer-rocket-powered-battle-cars": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "soccom-4": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "skate-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "max-payne-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "littlebigplanet-3": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "metal-gear-online": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "grand-theft-auto-v": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    },
+    "saints-row-2": {
+      "dns": {
+        "status": "not_tested",
+        "method": "No automated check has run yet",
+        "checked_at": null
+      },
+      "gameplay_status": "not_tested",
+      "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
+    }
+  }
+}

@@ -1,0 +1,1796 @@
+[
+  {
+    "id": "grand-theft-auto-iv",
+    "title": "Grand Theft Auto IV",
+    "serials": [
+      "BLES00229",
+      "BLUS30127",
+      "BLJM60110"
+    ],
+    "project": "Official (Rockstar Games)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1e293b",
+      "#f59e0b"
+    ],
+    "trophies_notes": "Official Rockstar peer-to-peer matchmaking and ranked modes remain online on PS3. Full Platinum (including 'Auf Wiedersehen Petrovic' and 'Wanted') is 100% obtainable, though boosting partners are recommended due to low public player counts.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "red-dead-redemption",
+    "title": "Red Dead Redemption",
+    "serials": [
+      "BLES00680",
+      "BLUS30418",
+      "BLJM60220"
+    ],
+    "project": "Official (Rockstar Games)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#7f1d1d",
+      "#dc2626"
+    ],
+    "trophies_notes": "Official Rockstar multiplayer servers remain active on PS3. Free Roam, Gang Hideouts, and competitive modes work on stock firmware, making the Platinum and DLC multiplayer trophies fully obtainable.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "destiny",
+    "title": "Destiny",
+    "serials": [
+      "BLES01857",
+      "BLUS31181",
+      "BLJM61162"
+    ],
+    "project": "Official (Bungie)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#0f172a",
+      "#38bdf8"
+    ],
+    "trophies_notes": "Bungie's legacy PS3 servers remain online (content stopped at The Taken King). Strikes, Crucible, and Raids work, and the Platinum trophy is still obtainable with a dedicated fireteam.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "call-of-duty-black-ops-ii",
+    "title": "Call of Duty: Black Ops II",
+    "serials": [
+      "BLES01717",
+      "BLUS31011"
+    ],
+    "project": "Official (Activision)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#18181b",
+      "#ea580c"
+    ],
+    "trophies_notes": "Public matchmaking and Zombies still run on Activision's servers, but the 'Big Leagues' trophy has been permanently unobtainable since League Play seasons were discontinued. Also note boot freeze bugs on newer PSN accounts unless launching offline first.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "dark-souls",
+    "title": "Dark Souls",
+    "serials": [
+      "BLES01396",
+      "BLUS30782",
+      "BLJM60349"
+    ],
+    "project": "Official (Bandai Namco)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1c1917",
+      "#b45309"
+    ],
+    "trophies_notes": "Unlike Dark Souls II (shut down in March 2024), the original Dark Souls on PS3 still has active P2P summoning, invasions, and bloodstains. Full Platinum is obtainable both online and offline.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "god-of-war-ascension",
+    "title": "God of War: Ascension",
+    "serials": [
+      "BCES01741",
+      "BCUS98232"
+    ],
+    "project": "Official (Sony)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#450a0a",
+      "#f97316"
+    ],
+    "trophies_notes": "Official multiplayer servers remain operational. Only one online trophy ('Blood Oath' for completing the multiplayer tutorial) is required for the Platinum; note that the Network Pass is required.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "resident-evil-5",
+    "title": "Resident Evil 5",
+    "serials": [
+      "BLES00485",
+      "BLUS30270"
+    ],
+    "project": "Official (Capcom)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1a2e05",
+      "#84cc16"
+    ],
+    "trophies_notes": "Capcom's P2P co-op campaign and Versus DLC modes still function normally on official PSN matchmaking. Full Platinum and 100% DLC completion remain obtainable.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "helldivers",
+    "title": "Helldivers",
+    "serials": [
+      "NPEA00520",
+      "NPUA81213"
+    ],
+    "project": "Official (Sony)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1e293b",
+      "#eab308"
+    ],
+    "trophies_notes": "Galactic Campaign servers remain active with full cross-play across PS3, PS4, and PS Vita. Active player base and 100% obtainable Platinum.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "borderlands-2",
+    "title": "Borderlands 2",
+    "serials": [
+      "BLES01684",
+      "BLUS30982"
+    ],
+    "project": "Official (2K / Gearbox)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#422006",
+      "#facc15"
+    ],
+    "trophies_notes": "Online co-op matchmaking and friend invites still work via PSN. The co-op revive trophy ('Friendship Rules') and full Platinum remain obtainable.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "tekken-tag-tournament-2",
+    "title": "Tekken Tag Tournament 2",
+    "serials": [
+      "BLES01702",
+      "BLUS31002"
+    ],
+    "project": "Official (Bandai Namco)",
+    "category": "official",
+    "dns_primary": "Automatic",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#31102f",
+      "#ec4899"
+    ],
+    "trophies_notes": "Ranked and Player Match lobbies are still live on official servers. Note that an Online Pass is required for full online trophy access before the PS3 Store closes in July 2027.",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No fan restoration is indicated in this entry because the title is listed under official services. If the publisher closes the service, a future revival would depend on independent community research; no specific plan is confirmed here."
+  },
+  {
+    "id": "killzone-2",
+    "title": "Killzone 2",
+    "serials": [
+      "BCES00081",
+      "BCUS98116",
+      "BCJS30032"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#27272a",
+      "#ef4444"
+    ],
+    "trophies_notes": "Fully restored Warzone multiplayer, stats, clans, and Valor ranks on stock OFW via PS Rewired DNS. All online trophies and the Platinum are obtainable (check PSNProfiles custom server rules if competing on leaderboards).",
+    "last_checked": "2026-12-14T02:58:33.858Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "killzone-3",
+    "title": "Killzone 3",
+    "serials": [
+      "BCES01007",
+      "BCUS98234",
+      "BCJS30066"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1e1b4b",
+      "#f97316"
+    ],
+    "trophies_notes": "Multiplayer matchmaking and progression restored by PS Rewired on stock OFW. All base-game online trophies and the Platinum are obtainable.",
+    "last_checked": "2026-12-14T02:58:33.895Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "demons-souls",
+    "title": "Demon's Souls",
+    "serials": [
+      "BLES00932",
+      "BLUS30443",
+      "BCJS30022"
+    ],
+    "project": "The Archstones",
+    "category": "restored",
+    "dns_primary": "142.93.245.186",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#0f172a",
+      "#38bdf8"
+    ],
+    "trophies_notes": "Cross-region private server on stock OFW with no level-range restrictions and custom World Tendency message controls. Note: Demon's Souls has no online-only trophies, so Platinum works both online and offline.",
+    "last_checked": "2026-12-14T02:58:33.928Z",
+    "guide_url": "https://thearchstones.com/serverinfo.html",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "warhawk",
+    "title": "Warhawk",
+    "serials": [
+      "BCES00008",
+      "BCUS98117",
+      "NPEA03017"
+    ],
+    "project": "PSONE",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#172554",
+      "#60a5fa"
+    ],
+    "trophies_notes": "Full ranked server emulation, medals, badges, and General rank progression restored on stock OFW via PSONE DNS. Platinum trophy is fully obtainable.",
+    "last_checked": "2026-12-14T02:58:33.936Z",
+    "guide_url": "https://www.psone.online/getting-started",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "motorstorm-pacific-rift",
+    "title": "MotorStorm: Pacific Rift",
+    "serials": [
+      "BCES00129",
+      "BCUS98155",
+      "BCJS30026"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#064e3b",
+      "#10b981"
+    ],
+    "trophies_notes": "Online racing, ranked progression, and ghost leaderboards restored via PS Rewired on stock OFW. All online ranked trophies and the Platinum are obtainable.",
+    "last_checked": "2026-12-14T02:58:34.029Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "motorstorm-apocalypse",
+    "title": "MotorStorm: Apocalypse",
+    "serials": [
+      "BCES00484",
+      "BCUS98156",
+      "BCJS30070"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#292524",
+      "#f59e0b"
+    ],
+    "trophies_notes": "Multiplayer lobbies, chips/betting, and rank progression restored by PS Rewired on stock OFW. Full Platinum obtainable.",
+    "last_checked": "2026-12-14T02:58:34.065Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "resistance-2",
+    "title": "Resistance 2",
+    "serials": [
+      "BCES00226",
+      "BCUS98120",
+      "BCJS30029"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#27272a",
+      "#d97706"
+    ],
+    "trophies_notes": "Revived in late 2026 by PS Rewired & VGFury on stock OFW! Both Competitive ('Killing Machine' 10,000 kills) and 8-player Cooperative modes work, restoring Platinum obtainability.",
+    "last_checked": "2026-12-14T02:58:34.098Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "battlefield-bad-company-2",
+    "title": "Battlefield: Bad Company 2",
+    "serials": [
+      "BLES00773",
+      "BLUS30517"
+    ],
+    "project": "PS Rewired",
+    "category": "restored",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1c1917",
+      "#eab308"
+    ],
+    "trophies_notes": "After EA shut down official servers in Dec 2023, PS Rewired and Battlefield Reborn brought back PS3 multiplayer and stats in 2026 on stock OFW. Full Platinum obtainable.",
+    "last_checked": "2026-12-14T02:58:34.133Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "uncharted-2-among-thieves",
+    "title": "Uncharted 2: Among Thieves",
+    "serials": [
+      "BCES00509",
+      "BCUS98123",
+      "BCES00757"
+    ],
+    "project": "Uncharted Reloaded",
+    "category": "restored",
+    "dns_primary": "51.255.40.74",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#451a03",
+      "#f59e0b"
+    ],
+    "trophies_notes": "Competitive and Co-op Arena restored on stock OFW via Uncharted Reloaded DNS (updated to 51.255.40.74 in late 2026). Unlocks 'Thrillseeker' and 'Buddy System' for the Platinum.",
+    "last_checked": "2026-12-14T02:58:34.168Z",
+    "guide_url": "https://www.reddit.com/r/unchartedmultiplayer/comments/1wrnpkt/uncharted_reloaded/",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "uncharted-3-drakes-deception",
+    "title": "Uncharted 3: Drake's Deception",
+    "serials": [
+      "BCES01175",
+      "BCUS98233"
+    ],
+    "project": "Uncharted Reloaded",
+    "category": "restored",
+    "dns_primary": "51.255.40.74",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#78350f",
+      "#fbbf24"
+    ],
+    "trophies_notes": "Multiplayer and Co-op Adventure restored on stock OFW via Uncharted Reloaded DNS (51.255.40.74). Base Platinum online trophies ('Thrillseeker' and 'Buddy System') work.",
+    "last_checked": "2026-12-14T02:58:34.256Z",
+    "guide_url": "https://www.reddit.com/r/unchartedmultiplayer/comments/1wrnpkt/uncharted_reloaded/",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "the-last-of-us",
+    "title": "The Last of Us",
+    "serials": [
+      "BCES01584",
+      "BCUS98174"
+    ],
+    "project": "Uncharted Reloaded",
+    "category": "restored",
+    "dns_primary": "51.255.40.74",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#14532d",
+      "#4ade80"
+    ],
+    "trophies_notes": "Factions MP (Supply Raid, Survivors, Interrogation) restored on stock OFW via Uncharted/Factions Reloaded DNS (51.255.40.74). Hunter and Firefly 12-week journeys are playable.",
+    "last_checked": "2026-12-14T02:58:34.344Z",
+    "guide_url": "https://www.reddit.com/r/unchartedmultiplayer/comments/1wrnpkt/uncharted_reloaded/",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "littlebigplanet-2",
+    "title": "LittleBigPlanet 2",
+    "serials": [
+      "BCES00850",
+      "BCUS98245"
+    ],
+    "project": "Beacon / Project Lighthouse",
+    "category": "restored",
+    "dns_primary": "Custom Patch",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#1e1b4b",
+      "#a855f7"
+    ],
+    "trophies_notes": "Full community level archive, Dive In, and multiplayer restored via LBP Union's Beacon server. Requires CFW or HEN with a patched EBOOT.",
+    "last_checked": "2026-12-14T02:58:34.431Z",
+    "guide_url": "https://www.lbpunion.com/beacon",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "littlebigplanet-1",
+    "title": "LittleBigPlanet",
+    "serials": [
+      "BCES00141",
+      "BCUS98148"
+    ],
+    "project": "Beacon / Project Lighthouse",
+    "category": "restored",
+    "dns_primary": "Custom Patch",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#3b0764",
+      "#c084fc"
+    ],
+    "trophies_notes": "Community levels, hearts, and 4-player online sessions restored via Beacon on CFW/HEN. All online trophies ('Create', 'Share', 'Party Person') and Platinum are obtainable.",
+    "last_checked": "2026-12-14T02:58:34.431Z",
+    "guide_url": "https://www.lbpunion.com/beacon",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "socom-confrontation",
+    "title": "SOCOM: Confrontation",
+    "serials": [
+      "BCES00173",
+      "BCUS98152",
+      "NPUA80243"
+    ],
+    "project": "PSONE",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#052e16",
+      "#22c55e"
+    ],
+    "trophies_notes": "Online-only tactical shooter fully revived on stock OFW via PSONE DNS. Clan matches, leaderboards, and all trophies including Platinum are obtainable.",
+    "last_checked": "2026-12-14T02:58:34.431Z",
+    "guide_url": "https://www.psone.online/getting-started",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "motorstorm",
+    "title": "MotorStorm",
+    "serials": [
+      "BCES00006",
+      "BCUS98137"
+    ],
+    "project": "PSONE",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#431407",
+      "#f97316"
+    ],
+    "trophies_notes": "Multiplayer lobbies and ranking restored via PSONE on stock OFW. Note: MotorStorm (2007) predates PSN trophies and does not have a trophy list.",
+    "last_checked": "2026-12-14T02:58:34.524Z",
+    "guide_url": "https://www.psone.online/getting-started",
+    "verified": true,
+    "community_plan": "A community operator is listed for this title. Maintenance, matchmaking population and future feature work are controlled by volunteers; check the linked project for announcements. A listing is not a guarantee of 24/7 uptime."
+  },
+  {
+    "id": "wipeout-hd",
+    "title": "WipEout HD",
+    "serials": [
+      "NPEA00057",
+      "NPUA80105",
+      "BCES00664"
+    ],
+    "project": "PSONE",
+    "category": "restoring",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "partial",
+    "cover_accent": [
+      "#0c4a6e",
+      "#38bdf8"
+    ],
+    "trophies_notes": "Active testing across PSONE (185.194.142.4) and PS Rewired. Basic online races work in test builds, while 'Bling Brigade' (8 players with campaign skins) requires coordinated lobbies.",
+    "last_checked": "2026-12-14T02:58:34.614Z",
+    "guide_url": "https://www.psone.online/getting-started",
+    "verified": true,
+    "community_plan": "The project is in a testing/restoration phase. Community members may be reverse-engineering protocols, testing builds or coordinating playtests; only milestones announced by the operator should be treated as confirmed."
+  },
+  {
+    "id": "resistance-fall-of-man",
+    "title": "Resistance: Fall of Man",
+    "serials": [
+      "BCES00001",
+      "BCUS98107"
+    ],
+    "project": "PSONE / PS Rewired",
+    "category": "restoring",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#27272a",
+      "#94a3b8"
+    ],
+    "trophies_notes": "40-player multiplayer server emulation is in public/staging testing. Note: Resistance: Fall of Man launched in 2006 without PSN trophy support.",
+    "last_checked": "2026-12-14T02:58:34.705Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "The project is in a testing/restoration phase. Community members may be reverse-engineering protocols, testing builds or coordinating playtests; only milestones announced by the operator should be treated as confirmed."
+  },
+  {
+    "id": "playstation-home",
+    "title": "PlayStation Home",
+    "serials": [
+      "NPEA00013",
+      "NPUA80015"
+    ],
+    "project": "Destination Home + PSONE",
+    "category": "restoring",
+    "dns_primary": "52.86.120.101",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "partial",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#1e3a8a",
+      "#60a5fa"
+    ],
+    "trophies_notes": "Playable via Destination Home client/cache restoration on CFW/HEN (or RPCS3). Public spaces and mini-games are expanding; PSN Home trophies are unobtainable on official PSN.",
+    "last_checked": "2026-12-14T02:58:34.738Z",
+    "guide_url": "https://www.psone.online/getting-started",
+    "verified": true,
+    "community_plan": "The project is in a testing/restoration phase. Community members may be reverse-engineering protocols, testing builds or coordinating playtests; only milestones announced by the operator should be treated as confirmed."
+  },
+  {
+    "id": "battlefield-1943",
+    "title": "Battlefield 1943",
+    "serials": [
+      "NPEB00077",
+      "NPUB30077"
+    ],
+    "project": "PS Rewired",
+    "category": "restoring",
+    "dns_primary": "67.222.156.250",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#3f6212",
+      "#a3e635"
+    ],
+    "trophies_notes": "EA closed official servers in Dec 2023. PS Rewired is actively reverse-engineering Frostbite Blaze/FESL authentication for PS3.",
+    "last_checked": "2026-12-14T02:58:34.741Z",
+    "guide_url": "https://psrewired.com/guides/ps3",
+    "verified": true,
+    "community_plan": "The project is in a testing/restoration phase. Community members may be reverse-engineering protocols, testing builds or coordinating playtests; only milestones announced by the operator should be treated as confirmed."
+  },
+  {
+    "id": "syndicate-2012",
+    "title": "Syndicate (2012)",
+    "serials": [
+      "BLES01371",
+      "BLUS30760"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#09090b",
+      "#e11d48"
+    ],
+    "trophies_notes": "EA shut down the mandatory EA Nation/Origin login servers on June 15, 2023. Even though 4-player Co-op is peer-to-peer, the menu blocks access without authentication, locking all 14 Co-op trophies and the Platinum.",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "infamous-2",
+    "title": "inFAMOUS 2",
+    "serials": [
+      "BCES01143",
+      "BCUS98125"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#1e3a8a",
+      "#38bdf8"
+    ],
+    "trophies_notes": "Sony permanently shut down the User-Generated Content (UGC) servers on August 31, 2026. The 4 UGC trophies ('UGC Veteran', 'Trail Blazer', etc.) are no longer obtainable, blocking the Platinum.",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "battlefield-3",
+    "title": "Battlefield 3",
+    "serials": [
+      "BLES01275",
+      "BLUS30762"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#172554",
+      "#f97316"
+    ],
+    "trophies_notes": "EA closed official PS3 servers on November 7, 2024. While experimental community server research exists, there is no public stock-OFW DNS revival for PS3 yet; multiplayer and Co-op trophies remain unobtainable.",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "battlefield-4",
+    "title": "Battlefield 4",
+    "serials": [
+      "BLES01832",
+      "BLUS31162"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#1e293b",
+      "#fb923c"
+    ],
+    "trophies_notes": "EA shut down the PS3 servers on November 7, 2024 (PS4 servers remain online separately). All PS3 multiplayer trophies and the Platinum are unobtainable.",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "plants-vs-zombies-garden-warfare",
+    "title": "Plants vs. Zombies: Garden Warfare",
+    "serials": [
+      "BLES02032",
+      "BLUS31410"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#14532d",
+      "#84cc16"
+    ],
+    "trophies_notes": "PopCap/EA sunset the PS3 online services on April 28, 2026. Because the game is online-only, all trophies and the Platinum are unobtainable on PS3 (PS4 remains unaffected).",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "mag",
+    "title": "MAG",
+    "serials": [
+      "BCES00558",
+      "BCUS98110"
+    ],
+    "project": "MAG Live",
+    "category": "restoring",
+    "dns_primary": "51.79.41.185",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#18181b",
+      "#71717a"
+    ],
+    "trophies_notes": "MAG Live has held public server playtests, including a community test reported on 13 Dec 2026. This is not evidence of uninterrupted public uptime: access, patch delivery and matchmaking may be limited to announced test windows. Follow the MAG Live community for the next test; no permanent 24/7 service or Platinum status is confirmed.",
+    "last_checked": "2026-12-14T02:58:34.774Z",
+    "guide_url": "https://discord.gg/mag-live-645729198807318558",
+    "verified": false,
+    "community_plan": "The MAG Live team is actively testing a revival. Future public test windows and technical changes are announced by the team; no fixed launch date is confirmed."
+  },
+  {
+    "id": "resistance-3",
+    "title": "Resistance 3",
+    "serials": [
+      "BCES01118",
+      "BCUS98176"
+    ],
+    "project": "No active revival",
+    "category": "unobtainable",
+    "dns_primary": "Offline",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "offline",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#27272a",
+      "#dc2626"
+    ],
+    "trophies_notes": "Official servers closed in March 2014. Although most trophies are campaign/split-screen co-op, the 'Juggler' / online-dependent trophy requirements block the Platinum without a revival server.",
+    "last_checked": "2026-12-14T02:58:34.775Z",
+    "guide_url": "",
+    "verified": true,
+    "community_plan": "No active public revival is confirmed in this catalogue. This does not prove that nobody is researching the game privately; there is no verified public release or schedule to report."
+  },
+  {
+    "id": "driver-san-francisco",
+    "title": "Driver: San Francisco",
+    "serials": [],
+    "project": "PS3 Reborn",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "full",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed as supported by PS3 Reborn. Community DNS routes the title to replacement services; check the operator page for current availability and region notes.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "far-cry-2",
+    "title": "Far Cry 2",
+    "serials": [],
+    "project": "PS3 Reborn",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed in the PS3 Reborn supported-games catalogue. A directory listing indicates a revival route, not guaranteed live players or continuous uptime.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "far-cry-3",
+    "title": "Far Cry 3",
+    "serials": [],
+    "project": "PS3 Reborn",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed as supported by PS3 Reborn. Confirm the current game build, region and DNS instructions with the operator before attempting online play.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "need-for-speed-carbon",
+    "title": "Need for Speed: Carbon",
+    "serials": [],
+    "project": "PS3 Reborn / Warehouse",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PS3 Reborn and its Warehouse partner. Community-hosted service availability and player population can vary.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "blur",
+    "title": "Blur",
+    "serials": [],
+    "project": "Warehouse",
+    "category": "restored",
+    "dns_primary": "209.38.53.69",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Warehouse lists Blur as supported. This is a community revival endpoint, not an official Activision service; check the operator community for live sessions.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "transformers-war-for-cybertron",
+    "title": "Transformers: War for Cybertron",
+    "serials": [],
+    "project": "PS3 Reborn / Warehouse",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PS3 Reborn and Warehouse. Matchmaking and active lobbies are community-dependent.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "transformers-fall-of-cybertron",
+    "title": "Transformers: Fall of Cybertron",
+    "serials": [],
+    "project": "PS3 Reborn / Warehouse",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PS3 Reborn and Warehouse. Check the community for compatible regions and scheduled player sessions.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "transformers-dark-of-the-moon",
+    "title": "Transformers: Dark of the Moon",
+    "serials": [],
+    "project": "PS3 Reborn / Warehouse",
+    "category": "restored",
+    "dns_primary": "146.190.205.197",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PS3 Reborn and Warehouse. Public server listing does not guarantee players are online at all times.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "wwe-2k14",
+    "title": "WWE 2K14",
+    "serials": [],
+    "project": "Project Nexus",
+    "category": "restored",
+    "dns_primary": "192.236.168.216",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Project Nexus lists WWE 2K14 among its supported titles. Consult its own setup notes; server access and player activity may vary.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "wwe-13",
+    "title": "WWE 13",
+    "serials": [],
+    "project": "Project Nexus",
+    "category": "restored",
+    "dns_primary": "192.236.168.216",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Project Nexus lists WWE 13 among supported titles. Community matchmaking depends on active players and current operator uptime.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "wwe-smackdown-vs-raw-2011",
+    "title": "WWE SmackDown vs. Raw 2011",
+    "serials": [],
+    "project": "Project Nexus",
+    "category": "restored",
+    "dns_primary": "192.236.168.216",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Project Nexus lists this title as supported. Check the project community for connection guidance and available opponents.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "ratchet-clank-up-your-arsenal-hd",
+    "title": "Ratchet & Clank: Up Your Arsenal HD",
+    "serials": [],
+    "project": "PS Online (PSONE) / PSORG",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PSONE and PSORG. Check the relevant operator guide for the supported release and current connection details.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "twisted-metal-black-online",
+    "title": "Twisted Metal: Black Online",
+    "serials": [],
+    "project": "PS Online (PSONE)",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "PSONE lists the title in its supported catalogue. Availability is community-operated and not an official Sony service.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "pain",
+    "title": "PAIN",
+    "serials": [],
+    "project": "PS Online (PSONE)",
+    "category": "restored",
+    "dns_primary": "185.194.142.4",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by PSONE. Confirm current service status and supported regions with the project before changing DNS.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "burnout-paradise",
+    "title": "Burnout Paradise",
+    "serials": [],
+    "project": "PSORG",
+    "category": "restored",
+    "dns_primary": "51.79.41.185",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "PSORG lists the game among its community-supported titles. Live population and feature coverage are not independently guaranteed.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "dirt-2",
+    "title": "DiRT 2",
+    "serials": [],
+    "project": "PSORG",
+    "category": "restored",
+    "dns_primary": "51.79.41.185",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "PSORG lists DiRTNeT support for this title. Check project notes for supported modes and current availability.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "f1-2010",
+    "title": "F1 2010",
+    "serials": [],
+    "project": "PSORG",
+    "category": "restored",
+    "dns_primary": "51.79.41.185",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed in the PSORG catalogue. This is a community service; active lobbies depend on player coordination.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "starhawk",
+    "title": "Starhawk",
+    "serials": [],
+    "project": "Starhawk / Warhawk community",
+    "category": "restored",
+    "dns_primary": "198.100.158.95",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The PS3 multiplayer directory lists a community server endpoint for Starhawk and Warhawk. Check the operator community for current status and setup.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "marvel-ultimate-alliance",
+    "title": "Marvel: Ultimate Alliance",
+    "serials": [],
+    "project": "GameSpy revival",
+    "category": "restored",
+    "dns_primary": "47.233.98.90",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Community GameSpy revival listing supports online co-op/arcade modes, with cross-play reported with RPCS3. No official publisher service is involved.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "beijing-2008",
+    "title": "Beijing 2008",
+    "serials": [],
+    "project": "GameSpy revival",
+    "category": "restored",
+    "dns_primary": "47.233.98.90",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Community GameSpy revival listing reports online competition modes and RPCS3 cross-play. Confirm current lobbies with the community.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "full-auto-2",
+    "title": "Full Auto 2: Battlelines",
+    "serials": [],
+    "project": "Community revival",
+    "category": "restored",
+    "dns_primary": "51.210.15.204",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Reported revived in October 2026 using community DNS, with RPCS3 support. Check the operator page for the latest connection notes.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "gran-turismo-5",
+    "title": "Gran Turismo 5",
+    "serials": [],
+    "project": "Gran Turismo Online",
+    "category": "restored",
+    "dns_primary": "5.61.32.177",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by the community directory as a custom-DNS revival. Check project documentation for supported features, builds and current uptime.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "gran-turismo-6",
+    "title": "Gran Turismo 6",
+    "serials": [],
+    "project": "Gran Turismo Online",
+    "category": "restored",
+    "dns_primary": "5.61.32.177",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed by the community directory as a custom-DNS revival. Check project documentation for supported features, builds and current uptime.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "medal-of-honor-2010",
+    "title": "Medal of Honor (2010)",
+    "serials": [],
+    "project": "Project Neptune",
+    "category": "restored",
+    "dns_primary": "128.140.0.23",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Listed as a community server by the PS3 multiplayer directory. Consult Project Neptune for connection details and live status.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "armored-core-4",
+    "title": "Armored Core 4",
+    "serials": [],
+    "project": "Armored Core 4 community",
+    "category": "restored",
+    "dns_primary": "160.251.171.125",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "A dedicated community endpoint is listed for this title. Verify the current operator instructions and player activity before relying on it.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "test-drive-unlimited-2",
+    "title": "Test Drive Unlimited 2",
+    "serials": [],
+    "project": "TDU World",
+    "category": "restored",
+    "dns_primary": "194.164.90.135",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "TDU World is listed as the community operator. Use its own guide for current server status and any required configuration.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "unreal-tournament-3",
+    "title": "Unreal Tournament 3",
+    "serials": [],
+    "project": "Community revival",
+    "category": "restored",
+    "dns_primary": "15.204.233.35",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "A community server endpoint is listed. Public lobbies and uptime can fluctuate; check the community before scheduling matches.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "buzz-quiz-tv",
+    "title": "Buzz!: Quiz TV",
+    "serials": [],
+    "project": "Buzz! Revival",
+    "category": "restoring",
+    "dns_primary": "57.131.197.223",
+    "dns_secondary": "1.1.1.1",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The Buzz! Revival project is marked as in development. The listing is not a claim of a stable public release; expect testing and incomplete features.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "rock-band-2",
+    "title": "Rock Band 2",
+    "serials": [],
+    "project": "RBC (Rock Band)",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The Rock Band community project is listed as in development. No public, stable PS3 server endpoint is confirmed in the directory.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "crysis-3",
+    "title": "Crysis 3",
+    "serials": [],
+    "project": "Community revival research",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "none",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The community directory labels this revival as in development. No stable public server or confirmed online trophy route is listed.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "pes-2013",
+    "title": "Pro Evolution Soccer 2013",
+    "serials": [],
+    "project": "Thirteen",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The Thirteen project is listed as in development. No stable public release is confirmed; follow its community for progress.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "pes-2018",
+    "title": "Pro Evolution Soccer 2018",
+    "serials": [],
+    "project": "Thirteen",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "The Thirteen project is listed as in development. No stable public release is confirmed; follow its community for progress.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "soccer-rocket-powered-battle-cars",
+    "title": "Supersonic Acrobatic Rocket-Powered Battle-Cars",
+    "serials": [],
+    "project": "Rocket Net",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Rocket Net is listed as developing a revival. Treat this as work in progress, not a currently playable public service.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "soccom-4",
+    "title": "SOCOM 4: U.S. Navy SEALs",
+    "serials": [],
+    "project": "PSORG",
+    "category": "restoring",
+    "dns_primary": "In development",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": false,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "PSORG lists SOCOM 4 as in development. No stable public service is confirmed in the directory.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "skate-2",
+    "title": "Skate 2",
+    "serials": [],
+    "project": "EA Skate Modding",
+    "category": "restoring",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "EA Skate Modding is listed as working on a patch-based revival. The project is marked in development; HEN/CFW patching may be required.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "max-payne-3",
+    "title": "Max Payne 3",
+    "serials": [],
+    "project": "MP3: Reloaded",
+    "category": "restoring",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "partial",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "MP3: Reloaded is listed as in development and patch-based. No stable public release is confirmed.",
+    "community_plan": "The community directory currently marks this work as in development. Follow the named project for confirmed milestones; no launch date or guaranteed feature set is published.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "littlebigplanet-3",
+    "title": "LittleBigPlanet 3",
+    "serials": [],
+    "project": "LBP Union / Beacon",
+    "category": "restored",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "partial",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "LBP Union lists community replacement services for the series. Requires project files/patching on supported setups; check the current guide for exact game version and platform.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "metal-gear-online",
+    "title": "Metal Gear Online",
+    "serials": [],
+    "project": "SaveMGO",
+    "category": "restored",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "SaveMGO is listed as a community replacement. The directory indicates files are required rather than DNS-only setup; consult the project instructions.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "grand-theft-auto-v",
+    "title": "Grand Theft Auto V",
+    "serials": [],
+    "project": "RE:V",
+    "category": "restored",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "RE:V is listed as a community revival requiring project files. Follow the operator instructions; do not assume stock, unmodified game installs will connect.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  },
+  {
+    "id": "saints-row-2",
+    "title": "Saints Row 2",
+    "serials": [],
+    "project": "Saints Row 2 Reborn",
+    "category": "restored",
+    "dns_primary": "Patch required",
+    "dns_secondary": "—",
+    "test_domain": "",
+    "requires_cfw": true,
+    "online_status": "online",
+    "trophies_status": "unknown",
+    "cover_accent": [
+      "#111827",
+      "#0ea5e9"
+    ],
+    "trophies_notes": "Saints Row 2 Reborn is listed as a patch-based community revival. Follow the project guide for compatible files and setup.",
+    "community_plan": "The operator lists this title as part of its current revival catalogue. Future fixes, feature coverage and maintenance are controlled by the volunteer team; no release schedule is implied.",
+    "last_checked": "2026-12-14",
+    "guide_url": "https://ps3.world/online",
+    "verified": false
+  }
+]
