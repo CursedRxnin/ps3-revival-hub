@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Setup Guide · PS3 Revival &amp; Trophy Hub</title>
+  <meta name="description" content="Step-by-step guide to connecting a PlayStation 3 console to fan-revived servers using custom DNS." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./assets/css/archive.css" />
+</head>
+<body>
+  <div class="ambient-glow" aria-hidden="true"></div>
+
+  <div class="page">
+    <header class="topbar">
+      <a href="index.html" class="brand">
+        <span class="ps-mark">PS3</span>
+        <div>
+          <div class="brand-name">Revival &amp; Trophy Hub</div>
+          <div class="brand-sub">Server preservation &amp; Platinum index</div>
+        </div>
+      </a>
+
+      <div class="topbar-actions">
+        <nav class="nav" aria-label="Main navigation">
+          <a href="index.html" data-i18n="catalog">Catalog</a>
+          <a href="guide.html" aria-current="page" data-i18n="guide">Setup Guide</a>
+          <a href="projects.html">Projects</a>
+        <a href="monitoring.html" data-i18n="monitoring">Monitoring</a></nav>
+        <button class="btn btn-accent" id="langToggle">RU</button>
+      </div>
+    </header>
+
+    <main class="prose">
+      <h1 data-i18n="guideHeading">Connect your PS3 to a revived server</h1>
+      <p class="lead" data-i18n="guideLead">Most revival networks work through a custom DNS address. An unmodified PS3 on Official Firmware (OFW) is usually enough; only some titles require CFW or HEN patches.</p>
+
+      <h2>Configure Custom DNS on XMB</h2>
+      <ol>
+        <li>
+          <strong>Open Network Settings</strong>
+          On the XMB home menu, go to <code>Settings → Network Settings → Internet Connection Settings</code> and choose <strong>Custom</strong>.
+        </li>
+        <li>
+          <strong>Keep Default IP &amp; MTU Settings</strong>
+          Select Wired or Wireless, then leave IP Address (Automatic), DHCP (Do Not Set), MTU (Automatic), and Proxy Server (Do Not Use) at their default values.
+        </li>
+        <li>
+          <strong>Enter Primary &amp; Secondary DNS</strong>
+          Under <em>DNS Setting</em> select <strong>Manual</strong>, then enter the Primary DNS (and Secondary DNS, usually <code>1.1.1.1</code>) shown on the game's card in the Catalog.
+        </li>
+        <li>
+          <strong>Save, Test &amp; Launch</strong>
+          Enable UPnP, save your configuration, run <em>Test Connection</em>, and launch the game. Titles tagged <strong>CFW / HEN</strong> also require installing the project's EBOOT/patch first.
+        </li>
+      </ol>
+
+      <div class="callout warn">
+        <strong>Security &amp; Official Servers:</strong> Only enter DNS addresses published by trusted preservation teams. When switching back to games that still run on official Sony/publisher servers (such as GTA IV or Red Dead Redemption), set DNS back to <strong>Automatic</strong>.
+      </div>
+
+      <h2>Troubleshooting Checklist</h2>
+      <ul>
+        <li>Verify every digit of the Primary DNS and ensure <strong>Manual</strong> DNS is active.</li>
+        <li>Check that your disc region serial (e.g., <code>BCES</code> vs <code>BCUS</code>) is supported by the target revival server.</li>
+        <li>Some games (like <em>Call of Duty: World at War</em> or <em>Black Ops II</em>) behave better if Secondary DNS is left at <code>0.0.0.0</code> or if you sign into PSN after reaching the main menu.</li>
+        <li>If PSN login fails during maintenance, test your internet connection in XMB first to refresh the DNS cache.</li>
+      </ul>
+
+      <h2>Frequently Asked Questions</h2>
+      <details>
+        <summary>Do I need to jailbreak or install HEN on my PS3?</summary>
+        <p>No. DNS-based servers like PS Rewired, PSONE, Uncharted Reloaded, and The Archstones work on 100% stock consoles running Official Firmware (OFW).</p>
+      </details>
+      <details>
+        <summary>Do online trophies unlock normally?</summary>
+        <p>Yes, trophies unlock directly on your console and sync to PSN as usual. However, if you participate in competitive trophy leaderboards (such as PSNProfiles), check their custom server whitelist rules before syncing.</p>
+      </details>
+      <details>
+        <summary>Why do some games show "Automatic" under Primary DNS?</summary>
+        <p>Those games still have live official servers maintained by their original publishers, so no custom DNS redirection is required.</p>
+      </details>
+    </main>
+
+    <footer class="site-foot">
+      Community-maintained PlayStation 3 preservation index. Not affiliated with Sony Interactive Entertainment.
+    </footer>
+  </div>
+<script type="module">import {bindLanguage} from './assets/js/i18n.js'; bindLanguage();</script></body>
+</html>
