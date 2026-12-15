@@ -1,9 +1,14 @@
 {
-  "updated_at": null,
+  "updated_at": "2026-12-15T13:34:29.707Z",
   "scope": "DNS/network reachability only; no gameplay claims",
   "games": {
     "grand-theft-auto-iv": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.157Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -14,6 +19,11 @@
     "red-dead-redemption": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.159Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -22,6 +32,11 @@
     },
     "destiny": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -32,6 +47,11 @@
     "call-of-duty-black-ops-ii": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -40,6 +60,11 @@
     },
     "dark-souls": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -50,6 +75,11 @@
     "god-of-war-ascension": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -58,6 +88,11 @@
     },
     "resident-evil-5": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -68,6 +103,11 @@
     "helldivers": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -76,6 +116,11 @@
     },
     "borderlands-2": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -86,6 +131,11 @@
     "tekken-tag-tournament-2": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -94,6 +144,11 @@
     },
     "killzone-2": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.160Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -103,6 +158,11 @@
     },
     "killzone-3": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.189Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -112,6 +172,11 @@
     },
     "demons-souls": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.215Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -121,6 +186,11 @@
     },
     "warhawk": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.243Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -130,6 +200,11 @@
     },
     "motorstorm-pacific-rift": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.355Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -139,6 +214,11 @@
     },
     "motorstorm-apocalypse": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.381Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -148,6 +228,11 @@
     },
     "resistance-2": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.408Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -157,6 +242,11 @@
     },
     "battlefield-bad-company-2": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.433Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -166,6 +256,11 @@
     },
     "uncharted-2-among-thieves": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.459Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -175,6 +270,11 @@
     },
     "uncharted-3-drakes-deception": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.561Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -184,6 +284,11 @@
     },
     "the-last-of-us": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.664Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -194,6 +299,11 @@
     "littlebigplanet-2": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.768Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -203,6 +313,11 @@
     "littlebigplanet-1": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:21.768Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -211,6 +326,11 @@
     },
     "socom-confrontation": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.768Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -220,6 +340,11 @@
     },
     "motorstorm": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.878Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -229,6 +354,11 @@
     },
     "wipeout-hd": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:21.992Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -238,6 +368,11 @@
     },
     "resistance-fall-of-man": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:22.101Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -247,6 +382,11 @@
     },
     "playstation-home": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:22.129Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -256,6 +396,11 @@
     },
     "battlefield-1943": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:22.147Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -266,6 +411,11 @@
     "syndicate-2012": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:22.173Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -274,6 +424,11 @@
     },
     "infamous-2": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:22.173Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -284,6 +439,11 @@
     "battlefield-3": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:22.173Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -292,6 +452,11 @@
     },
     "battlefield-4": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:22.173Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -302,6 +467,11 @@
     "plants-vs-zombies-garden-warfare": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:22.173Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -310,6 +480,11 @@
     },
     "mag": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:22.174Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -320,6 +495,11 @@
     "resistance-3": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:33:25.675Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -328,6 +508,11 @@
     },
     "driver-san-francisco": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:25.675Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -337,6 +522,11 @@
     },
     "far-cry-2": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:29.178Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -346,6 +536,11 @@
     },
     "far-cry-3": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:32.682Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -355,6 +550,11 @@
     },
     "need-for-speed-carbon": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:36.187Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -364,6 +564,11 @@
     },
     "blur": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:39.690Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -373,6 +578,11 @@
     },
     "transformers-war-for-cybertron": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:43.194Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -382,6 +592,11 @@
     },
     "transformers-fall-of-cybertron": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:46.696Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -391,6 +606,11 @@
     },
     "transformers-dark-of-the-moon": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:50.200Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -400,6 +620,11 @@
     },
     "wwe-2k14": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:53.704Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -409,6 +634,11 @@
     },
     "wwe-13": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:33:57.209Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -418,6 +648,11 @@
     },
     "wwe-smackdown-vs-raw-2011": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:00.712Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -427,6 +662,11 @@
     },
     "ratchet-clank-up-your-arsenal-hd": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:04.216Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -436,6 +676,11 @@
     },
     "twisted-metal-black-online": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:04.328Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -445,6 +690,11 @@
     },
     "pain": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:04.437Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -454,6 +704,11 @@
     },
     "burnout-paradise": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:04.551Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -463,6 +718,11 @@
     },
     "dirt-2": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:08.052Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -472,6 +732,11 @@
     },
     "f1-2010": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:11.556Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -481,6 +746,11 @@
     },
     "starhawk": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:15.061Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -490,6 +760,11 @@
     },
     "marvel-ultimate-alliance": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:15.084Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -499,6 +774,11 @@
     },
     "beijing-2008": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:18.584Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -508,6 +788,11 @@
     },
     "full-auto-2": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.089Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -517,6 +802,11 @@
     },
     "gran-turismo-5": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.201Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -526,6 +816,11 @@
     },
     "gran-turismo-6": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.312Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -535,6 +830,11 @@
     },
     "medal-of-honor-2010": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.424Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -544,6 +844,11 @@
     },
     "armored-core-4": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.536Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -553,6 +858,11 @@
     },
     "test-drive-unlimited-2": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:22.688Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -562,6 +872,11 @@
     },
     "unreal-tournament-3": {
       "dns": {
+        "status": "reachable",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:26.189Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -571,6 +886,11 @@
     },
     "buzz-quiz-tv": {
       "dns": {
+        "status": "failed",
+        "method": "TCP port 53 reachability only",
+        "checked_at": "2026-12-15T13:34:26.206Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -581,6 +901,11 @@
     "rock-band-2": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -589,6 +914,11 @@
     },
     "crysis-3": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -599,6 +929,11 @@
     "pes-2013": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -607,6 +942,11 @@
     },
     "pes-2018": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -617,6 +957,11 @@
     "soccer-rocket-powered-battle-cars": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -625,6 +970,11 @@
     },
     "soccom-4": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -635,6 +985,11 @@
     "skate-2": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -643,6 +998,11 @@
     },
     "max-payne-3": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -653,6 +1013,11 @@
     "littlebigplanet-3": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -661,6 +1026,11 @@
     },
     "metal-gear-online": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
@@ -671,6 +1041,11 @@
     "grand-theft-auto-v": {
       "dns": {
         "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
+        "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
       },
@@ -679,6 +1054,11 @@
     },
     "saints-row-2": {
       "dns": {
+        "status": "not_tested",
+        "method": "No numeric DNS server configured",
+        "checked_at": "2026-12-15T13:34:29.707Z"
+      },
+      "previous_dns": {
         "status": "not_tested",
         "method": "No automated check has run yet",
         "checked_at": null
