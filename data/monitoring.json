@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-22T22:37:51.956Z",
+  "updated_at": "2026-12-23T03:55:23.931Z",
   "scope": "DNS/network reachability only; no gameplay claims",
   "games": {
     "grand-theft-auto-iv": {
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.810Z"
+        "checked_at": "2026-12-23T03:54:15.213Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.195Z"
+        "checked_at": "2026-12-22T22:36:42.810Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -20,12 +20,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.196Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -34,12 +34,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.196Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -48,12 +48,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.196Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -62,12 +62,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.196Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -76,12 +76,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.196Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -90,12 +90,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.197Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -104,12 +104,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.197Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -118,12 +118,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.197Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -132,12 +132,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:39.197Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -146,12 +146,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:42.812Z"
+        "checked_at": "2026-12-23T03:54:15.214Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.197Z"
+        "checked_at": "2026-12-22T22:36:42.812Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -160,12 +160,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:42.843Z"
+        "checked_at": "2026-12-23T03:54:15.243Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.244Z"
+        "checked_at": "2026-12-22T22:36:42.843Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -174,12 +174,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:42.871Z"
+        "checked_at": "2026-12-23T03:54:15.270Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.290Z"
+        "checked_at": "2026-12-22T22:36:42.871Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -188,12 +188,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:42.929Z"
+        "checked_at": "2026-12-23T03:54:15.311Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.377Z"
+        "checked_at": "2026-12-22T22:36:42.929Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -202,12 +202,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.070Z"
+        "checked_at": "2026-12-23T03:54:15.429Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.540Z"
+        "checked_at": "2026-12-22T22:36:43.070Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -216,12 +216,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.099Z"
+        "checked_at": "2026-12-23T03:54:15.456Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.586Z"
+        "checked_at": "2026-12-22T22:36:43.099Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -230,12 +230,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.125Z"
+        "checked_at": "2026-12-23T03:54:15.483Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.632Z"
+        "checked_at": "2026-12-22T22:36:43.125Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -244,12 +244,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.153Z"
+        "checked_at": "2026-12-23T03:54:15.511Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.678Z"
+        "checked_at": "2026-12-22T22:36:43.153Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -258,12 +258,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.182Z"
+        "checked_at": "2026-12-23T03:54:15.538Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.725Z"
+        "checked_at": "2026-12-22T22:36:43.182Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -272,12 +272,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.329Z"
+        "checked_at": "2026-12-23T03:54:15.647Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:39.879Z"
+        "checked_at": "2026-12-22T22:36:43.329Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -286,12 +286,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.471Z"
+        "checked_at": "2026-12-23T03:54:15.761Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.036Z"
+        "checked_at": "2026-12-22T22:36:43.471Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -300,12 +300,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:43.615Z"
+        "checked_at": "2026-12-23T03:54:15.877Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.193Z"
+        "checked_at": "2026-12-22T22:36:43.615Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -314,12 +314,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:43.615Z"
+        "checked_at": "2026-12-23T03:54:15.877Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.193Z"
+        "checked_at": "2026-12-22T22:36:43.615Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -328,12 +328,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.615Z"
+        "checked_at": "2026-12-23T03:54:15.877Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.193Z"
+        "checked_at": "2026-12-22T22:36:43.615Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -342,12 +342,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.750Z"
+        "checked_at": "2026-12-23T03:54:15.989Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.356Z"
+        "checked_at": "2026-12-22T22:36:43.750Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -356,12 +356,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:43.890Z"
+        "checked_at": "2026-12-23T03:54:16.105Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.523Z"
+        "checked_at": "2026-12-22T22:36:43.890Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -370,12 +370,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:44.030Z"
+        "checked_at": "2026-12-23T03:54:16.233Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.688Z"
+        "checked_at": "2026-12-22T22:36:44.030Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -384,12 +384,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:44.058Z"
+        "checked_at": "2026-12-23T03:54:16.265Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.735Z"
+        "checked_at": "2026-12-22T22:36:44.058Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -398,12 +398,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:44.111Z"
+        "checked_at": "2026-12-23T03:54:16.297Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.800Z"
+        "checked_at": "2026-12-22T22:36:44.111Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -412,12 +412,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -426,12 +426,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -440,12 +440,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -454,12 +454,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -468,12 +468,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -482,12 +482,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:44.140Z"
+        "checked_at": "2026-12-23T03:54:16.324Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:40.847Z"
+        "checked_at": "2026-12-22T22:36:44.140Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -496,12 +496,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:36:47.642Z"
+        "checked_at": "2026-12-23T03:54:19.825Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:07:44.348Z"
+        "checked_at": "2026-12-22T22:36:47.642Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -510,12 +510,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:47.642Z"
+        "checked_at": "2026-12-23T03:54:19.825Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:44.348Z"
+        "checked_at": "2026-12-22T22:36:47.642Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -524,12 +524,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:51.146Z"
+        "checked_at": "2026-12-23T03:54:23.329Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:47.853Z"
+        "checked_at": "2026-12-22T22:36:51.146Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -538,12 +538,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:54.650Z"
+        "checked_at": "2026-12-23T03:54:26.833Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:51.357Z"
+        "checked_at": "2026-12-22T22:36:54.650Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -552,12 +552,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:36:58.154Z"
+        "checked_at": "2026-12-23T03:54:30.337Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:54.861Z"
+        "checked_at": "2026-12-22T22:36:58.154Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -566,12 +566,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:01.659Z"
+        "checked_at": "2026-12-23T03:54:33.839Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:07:58.365Z"
+        "checked_at": "2026-12-22T22:37:01.659Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -580,12 +580,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:05.163Z"
+        "checked_at": "2026-12-23T03:54:37.343Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:01.869Z"
+        "checked_at": "2026-12-22T22:37:05.163Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -594,12 +594,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:08.667Z"
+        "checked_at": "2026-12-23T03:54:40.846Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:05.374Z"
+        "checked_at": "2026-12-22T22:37:08.667Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -608,12 +608,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:12.171Z"
+        "checked_at": "2026-12-23T03:54:44.348Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:08.878Z"
+        "checked_at": "2026-12-22T22:37:12.171Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -622,12 +622,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:15.675Z"
+        "checked_at": "2026-12-23T03:54:47.852Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:12.382Z"
+        "checked_at": "2026-12-22T22:37:15.675Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -636,12 +636,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:19.180Z"
+        "checked_at": "2026-12-23T03:54:51.356Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:15.886Z"
+        "checked_at": "2026-12-22T22:37:19.180Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -650,12 +650,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:22.684Z"
+        "checked_at": "2026-12-23T03:54:54.860Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:19.391Z"
+        "checked_at": "2026-12-22T22:37:22.684Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -664,12 +664,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:26.187Z"
+        "checked_at": "2026-12-23T03:54:58.363Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:22.895Z"
+        "checked_at": "2026-12-22T22:37:26.187Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -678,12 +678,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:26.327Z"
+        "checked_at": "2026-12-23T03:54:58.479Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:23.062Z"
+        "checked_at": "2026-12-22T22:37:26.327Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -692,12 +692,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:26.463Z"
+        "checked_at": "2026-12-23T03:54:58.596Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:23.228Z"
+        "checked_at": "2026-12-22T22:37:26.463Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -706,12 +706,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:26.603Z"
+        "checked_at": "2026-12-23T03:54:58.713Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:23.391Z"
+        "checked_at": "2026-12-22T22:37:26.603Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -720,12 +720,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:30.104Z"
+        "checked_at": "2026-12-23T03:55:02.213Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:26.892Z"
+        "checked_at": "2026-12-22T22:37:30.104Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -734,12 +734,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:33.608Z"
+        "checked_at": "2026-12-23T03:55:05.716Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:30.396Z"
+        "checked_at": "2026-12-22T22:37:33.608Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -748,12 +748,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:37.111Z"
+        "checked_at": "2026-12-23T03:55:09.217Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:33.898Z"
+        "checked_at": "2026-12-22T22:37:37.111Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -762,12 +762,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:37.192Z"
+        "checked_at": "2026-12-23T03:55:09.251Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:33.974Z"
+        "checked_at": "2026-12-22T22:37:37.192Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -776,12 +776,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:40.693Z"
+        "checked_at": "2026-12-23T03:55:12.750Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:37.475Z"
+        "checked_at": "2026-12-22T22:37:40.693Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -790,12 +790,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.197Z"
+        "checked_at": "2026-12-23T03:55:16.255Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:40.979Z"
+        "checked_at": "2026-12-22T22:37:44.197Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -804,12 +804,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.356Z"
+        "checked_at": "2026-12-23T03:55:16.377Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:41.151Z"
+        "checked_at": "2026-12-22T22:37:44.356Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -818,12 +818,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.491Z"
+        "checked_at": "2026-12-23T03:55:16.494Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:41.304Z"
+        "checked_at": "2026-12-22T22:37:44.491Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -832,12 +832,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.625Z"
+        "checked_at": "2026-12-23T03:55:16.609Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:41.458Z"
+        "checked_at": "2026-12-22T22:37:44.625Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -846,12 +846,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.761Z"
+        "checked_at": "2026-12-23T03:55:16.736Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:41.626Z"
+        "checked_at": "2026-12-22T22:37:44.761Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -860,12 +860,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:44.885Z"
+        "checked_at": "2026-12-23T03:55:16.900Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:41.758Z"
+        "checked_at": "2026-12-22T22:37:44.885Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -874,12 +874,12 @@
       "dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:48.386Z"
+        "checked_at": "2026-12-23T03:55:20.400Z"
       },
       "previous_dns": {
         "status": "reachable",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:45.260Z"
+        "checked_at": "2026-12-22T22:37:48.386Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -888,12 +888,12 @@
       "dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T22:37:48.455Z"
+        "checked_at": "2026-12-23T03:55:20.430Z"
       },
       "previous_dns": {
         "status": "failed",
         "method": "TCP port 53 reachability only",
-        "checked_at": "2026-12-22T13:08:45.338Z"
+        "checked_at": "2026-12-22T22:37:48.455Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -902,12 +902,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.930Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -916,12 +916,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.930Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -930,12 +930,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.930Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -944,12 +944,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.930Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -958,12 +958,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.930Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -972,12 +972,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -986,12 +986,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -1000,12 +1000,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -1014,12 +1014,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -1028,12 +1028,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.955Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.955Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -1042,12 +1042,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.956Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.956Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
@@ -1056,12 +1056,12 @@
       "dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T22:37:51.956Z"
+        "checked_at": "2026-12-23T03:55:23.931Z"
       },
       "previous_dns": {
         "status": "not_tested",
         "method": "No numeric DNS server configured",
-        "checked_at": "2026-12-22T13:08:48.838Z"
+        "checked_at": "2026-12-22T22:37:51.956Z"
       },
       "gameplay_status": "not_tested",
       "note": "DNS reachability is not proof of game authentication, matchmaking, session hosting or trophy synchronization."
